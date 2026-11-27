@@ -1,0 +1,51 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--noir);
+  background: var(--creme);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --creme: #F2EBDD;
+  --noir: #151515;
+  --sapin: #76513B;
+  --chene: #A4774F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--creme);
+  color: var(--noir);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: var(--sapin);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--chene);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--sapin);
+  color: var(--creme);
+}
