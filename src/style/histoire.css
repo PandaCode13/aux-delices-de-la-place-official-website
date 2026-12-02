@@ -1,0 +1,40 @@
+.histoire {
+  position: relative;
+  padding: clamp(72px, 10vw, 128px) 24px;
+  background:
+    linear-gradient(180deg, rgb(164 119 79 / 9%), transparent 220px),
+    var(--creme);
+}
+
+.histoire h2 {
+  margin: 0 auto 40px;
+  color: var(--noir);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.histoire h2::after {
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin: 20px auto 0;
+  background: var(--chene);
+  content: "";
+}
+
+.histoire p {
+  max-width: 760px;
+  margin: 0 auto 20px;
+  color: var(--noir);
+  font-size: clamp(16px, 1.7vw, 18px);
+  line-height: 1.85;
+}
+
+.histoire p:last-child {
+  margin-bottom: 0;
+}
