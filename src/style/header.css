@@ -1,0 +1,60 @@
+.entete {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 16px clamp(20px, 7vw, 104px);
+  background: var(--noir);
+  color: var(--creme);
+}
+
+.marque {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 12px;
+  color: var(--creme);
+  text-decoration: none;
+}
+
+.marque-symbole {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid var(--chene);
+  border-radius: 50%;
+  color: var(--creme);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.marque-nom {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+@media (max-width: 760px) {
+  .entete {
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 20px;
+  }
+}
+
+@media (max-width: 460px) {
+  .entete {
+    gap: 12px;
+  }
+
+  .marque-nom {
+    max-width: 150px;
+    font-size: 14px;
+  }
+}
