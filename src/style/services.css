@@ -1,0 +1,140 @@
+.services {
+  padding: var(--section-space) var(--page-gutter);
+  background:
+    radial-gradient(circle at 50% 0, rgb(164 119 79 / 12%), transparent 280px),
+    var(--sapin);
+  color: var(--creme);
+}
+
+.services__header {
+  max-width: 720px;
+  margin: 0 auto var(--space-6);
+  text-align: center;
+}
+
+.services__eyebrow {
+  margin: 0 0 var(--space-2);
+  color: var(--chene);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.services h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.services h2::after {
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin: var(--space-4) auto 0;
+  background: var(--chene);
+  content: "";
+}
+
+.services__intro {
+  max-width: 620px;
+  margin: var(--space-4) auto 0;
+  color: rgb(245 241 231 / 78%);
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.7;
+  text-wrap: balance;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  max-width: 1280px;
+  margin: 0 auto;
+  border-top: 1px solid rgb(245 241 231 / 16%);
+  border-left: 1px solid rgb(245 241 231 / 16%);
+}
+
+.service-card {
+  min-height: 240px;
+  padding: var(--space-5) var(--space-4);
+  border-right: 1px solid rgb(245 241 231 / 16%);
+  border-bottom: 1px solid rgb(245 241 231 / 16%);
+  text-align: center;
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.service-card:hover {
+  background: rgb(245 241 231 / 5%);
+  transform: translateY(-4px);
+}
+
+.service-card__icon {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto var(--space-4);
+  place-items: center;
+  border: 1px solid rgb(164 119 79 / 56%);
+  border-radius: 50%;
+  background: rgb(164 119 79 / 12%);
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.service-card:hover .service-card__icon {
+  background: rgb(164 119 79 / 22%);
+  transform: scale(1.06);
+}
+
+.service-card__icon span {
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.service-card h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--creme);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.service-card p {
+  margin: 0;
+  color: rgb(245 241 231 / 70%);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+@media (max-width: 980px) {
+  .services__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card,
+  .service-card:last-child {
+    grid-column: auto;
+  }
+
+  .service-card {
+    min-height: 0;
+  }
+}
