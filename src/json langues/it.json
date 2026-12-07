@@ -17,7 +17,13 @@
       "contact": "Contatti",
       "selectLanguage": "Seleziona la lingua"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Panetteria · Pasticceria · Dolciumi",
+      "title": "Aux Délices De La Place",
+      "description": "Un luogo goloso nel cuore di Aulnay-sous-Bois",
+      "discoverProducts": "Scopri i nostri prodotti",
+      "findUs": "Dove trovarci"
+    },
     "histoire": {},
     "services": {},
     "products": {},

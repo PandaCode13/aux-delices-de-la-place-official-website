@@ -17,7 +17,13 @@
       "contact": "Contact",
       "selectLanguage": "Selectați limba"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Brutărie · Cofetărie · Dulciuri",
+      "title": "Aux Délices De La Place",
+      "description": "Un loc delicios în inima orașului Aulnay-sous-Bois",
+      "discoverProducts": "Descoperiți produsele noastre",
+      "findUs": "Unde ne găsiți"
+    },
     "histoire": {},
     "services": {},
     "products": {},

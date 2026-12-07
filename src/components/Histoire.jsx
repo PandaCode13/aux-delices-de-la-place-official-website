@@ -16,19 +16,23 @@ function Histoire() {
         </figure>
         <div className="histoire__text">
           <p>
-            Depuis 1990, Aux Délices de la Place vous accueille avec le sourire
-            au cœur d’Aulnay-sous-Bois. 😊
+            Depuis la fin de Novembre 2017, Rachid et Doriane crée leur propre
+            boulangerie à l'adresse 3 Jean claude Abrioux 93600
+            Aulnay-sous-Bois. Ils ont commencé avec un petit local et une équipe
+            passionnée, déterminée à offrir des produits de qualité à leurs
+            clients.
           </p>
           <p>
-            Baguette tradition, viennoiseries croustillantes, brioche et
-            pâtisseries maison : sans oublier le flan et les créations
-            trompe-l’œil qui font plaisir aux gourmands. 🥖🥐🍰
+            Au fil des années, cette boulangerie vous propose une large gamme de
+            produits, allant des pains & venoisseries aux pâtisseries et
+            créations gourmandes. Chaque produit est préparé avec soin, en
+            utilisant des ingrédients frais et de qualité, pour garantir une
+            expérience gustative exceptionnelle.
           </p>
           <p>
-            Et pour une surprise anti-gaspi, retrouvez aussi nos paniers Too
-            Good To Go. 📦
-            <br />
-            📍 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois
+            Venez découvrir notre histoire et nos produits, et laissez-vous
+            séduire par la passion et le savoir-faire qui se cachent derrière
+            chaque création.
           </p>
         </div>
       </div>

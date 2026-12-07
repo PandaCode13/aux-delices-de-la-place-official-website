@@ -1,3 +1,4 @@
+import ar from "./json langues/ar.json";
 import cs from "./json langues/cs.json";
 import de from "./json langues/de.json";
 import en from "./json langues/en.json";
@@ -15,9 +16,10 @@ import sk from "./json langues/sk.json";
 import tr from "./json langues/tr.json";
 import uk from "./json langues/uk.json";
 
-export const languageResources = { cs, de, en, es, fr, hr, it, hu, nl, pl, pt, ro, ru, sk, tr, uk };
+export const languageResources = { ar, cs, de, en, es, fr, hr, it, hu, nl, pl, pt, ro, ru, sk, tr, uk };
 
 const flagByLanguage = {
+  ar: "/flags/AR.svg",
   cs: "CZ",
   de: "DE",
   en: "GB",
@@ -39,5 +41,5 @@ const flagByLanguage = {
 export const languageOptions = Object.values(languageResources).map(({ code, name }) => ({
   code,
   name,
-  flag: `/flags/${flagByLanguage[code]}.png`,
+  flag: code === "ar" ? flagByLanguage[code] : `/flags/${flagByLanguage[code]}.png`,
 }));

@@ -5,10 +5,10 @@ import { useLanguage } from "../useLanguage.js";
 
 function Header() {
     const [menuOpen, setMenuOpen] = useState(false);
-    const { translate } = useLanguage();
+    const { language, translate } = useLanguage();
 
     return (
-        <header className="entete">
+        <header className="entete" dir={language === "ar" ? "rtl" : "ltr"}>
             <a
                 className="marque"
                 href="#accueil"
@@ -16,7 +16,7 @@ function Header() {
                 data-i18n-aria-label="header.brand"
             >
                 <span className="marque-symbole" aria-hidden="true">ADP</span>
-                <span className="marque-nom" data-i18n="header.brand">
+                <span className="marque-nom" dir="ltr" data-i18n="header.brand">
                     {translate("header.brand")}
                 </span>
             </a>
