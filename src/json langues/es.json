@@ -24,7 +24,14 @@
       "discoverProducts": "Descubre nuestros productos",
       "findUs": "Cómo llegar"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "Nuestra historia",
+      "imageAlt": "Fachada de la panadería Aux Délices De La Place",
+      "imageCaption": "La fachada de nuestra panadería",
+      "paragraph1": "A finales de noviembre de 2017, Rachid y Doriane abrieron su propia panadería en el número 3 de la place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Empezaron en un pequeño local con un equipo apasionado y decidido a ofrecer productos de calidad a sus clientes.",
+      "paragraph2": "Con los años, la panadería ha ofrecido una amplia variedad de productos, desde panes y bollería hasta pasteles y creaciones deliciosas. Cada producto se prepara con cuidado y con ingredientes frescos y de calidad para garantizar una experiencia de sabor excepcional.",
+      "paragraph3": "Descubre nuestra historia y nuestros productos, y déjate seducir por la pasión y el saber hacer artesanal que hay detrás de cada creación."
+    },
     "services": {},
     "products": {},
     "testimonials": {},

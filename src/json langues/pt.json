@@ -24,7 +24,14 @@
       "discoverProducts": "Descubra os nossos produtos",
       "findUs": "Encontre-nos"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "A nossa história",
+      "imageAlt": "Fachada da padaria Aux Délices De La Place",
+      "imageCaption": "A fachada da nossa padaria",
+      "paragraph1": "No final de novembro de 2017, Rachid e Doriane abriram a sua própria padaria no número 3 da place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Começaram num pequeno espaço com uma equipa apaixonada e determinada a oferecer produtos de qualidade aos clientes.",
+      "paragraph2": "Ao longo dos anos, a padaria passou a oferecer uma vasta gama de produtos, desde pão e pastelaria a bolos e criações deliciosas. Cada produto é preparado com cuidado e ingredientes frescos e de qualidade, para garantir uma experiência de sabor excecional.",
+      "paragraph3": "Venha conhecer a nossa história e os nossos produtos e deixe-se conquistar pela paixão e pelo saber-fazer artesanal por detrás de cada criação."
+    },
     "services": {},
     "products": {},
     "testimonials": {},

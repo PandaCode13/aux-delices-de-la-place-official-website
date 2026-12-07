@@ -24,7 +24,14 @@
       "discoverProducts": "Descoperiți produsele noastre",
       "findUs": "Unde ne găsiți"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "Povestea noastră",
+      "imageAlt": "Fațada brutăriei Aux Délices De La Place",
+      "imageCaption": "Fațada brutăriei noastre",
+      "paragraph1": "La sfârșitul lunii noiembrie 2017, Rachid și Doriane și-au deschis propria brutărie la adresa 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Au început într-un spațiu mic, alături de o echipă pasionată și hotărâtă să le ofere clienților produse de calitate.",
+      "paragraph2": "De-a lungul anilor, brutăria a oferit o gamă largă de produse, de la pâine și produse de patiserie la prăjituri și creații delicioase. Fiecare produs este pregătit cu grijă, folosind ingrediente proaspete și de calitate, pentru o experiență gustativă deosebită.",
+      "paragraph3": "Descoperiți povestea și produsele noastre și lăsați-vă cuceriți de pasiunea și măiestria artizanală din spatele fiecărei creații."
+    },
     "services": {},
     "products": {},
     "testimonials": {},
