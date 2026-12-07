@@ -1,0 +1,36 @@
+{
+  "code": "hr",
+  "name": "Hrvatski",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Glavna navigacija",
+      "openMenu": "Otvori izbornik",
+      "closeMenu": "Zatvori izbornik",
+      "home": "Početna",
+      "history": "Povijest",
+      "services": "Usluge",
+      "products": "Proizvodi",
+      "payment": "Plaćanje",
+      "testimonials": "Recenzije kupaca",
+      "practicalInformation": "Praktične informacije",
+      "contact": "Kontakt",
+      "selectLanguage": "Odaberite jezik"
+    },
+    "heroPage": {
+      "eyebrow": "Pekarnica · Slastičarnica · Slatkiši",
+      "title": "Aux Délices De La Place",
+      "description": "Mjesto za uživanje u srcu Aulnay-sous-Boisa",
+      "discoverProducts": "Otkrijte naše proizvode",
+      "findUs": "Pronađite nas"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

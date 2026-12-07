@@ -1,0 +1,36 @@
+{
+  "code": "hu",
+  "name": "Magyar",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Fő navigáció",
+      "openMenu": "Menü megnyitása",
+      "closeMenu": "Menü bezárása",
+      "home": "Kezdőlap",
+      "history": "Történetünk",
+      "services": "Szolgáltatások",
+      "products": "Termékek",
+      "payment": "Fizetés",
+      "testimonials": "Vásárlói vélemények",
+      "practicalInformation": "Hasznos információk",
+      "contact": "Kapcsolat",
+      "selectLanguage": "Nyelv kiválasztása"
+    },
+    "heroPage": {
+      "eyebrow": "Pékség · Cukrászda · Édességbolt",
+      "title": "Aux Délices De La Place",
+      "description": "Ínyenc hely Aulnay-sous-Bois szívében",
+      "discoverProducts": "Fedezze fel termékeinket",
+      "findUs": "Így talál meg minket"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

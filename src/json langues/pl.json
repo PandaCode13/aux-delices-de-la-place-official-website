@@ -1,0 +1,36 @@
+{
+  "code": "pl",
+  "name": "Polski",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Nawigacja główna",
+      "openMenu": "Otwórz menu",
+      "closeMenu": "Zamknij menu",
+      "home": "Strona główna",
+      "history": "Historia",
+      "services": "Usługi",
+      "products": "Produkty",
+      "payment": "Płatność",
+      "testimonials": "Opinie klientów",
+      "practicalInformation": "Informacje praktyczne",
+      "contact": "Kontakt",
+      "selectLanguage": "Wybierz język"
+    },
+    "heroPage": {
+      "eyebrow": "Piekarnia · Cukiernia · Słodycze",
+      "title": "Aux Délices De La Place",
+      "description": "Smaczne miejsce w sercu Aulnay-sous-Bois",
+      "discoverProducts": "Odkryj nasze produkty",
+      "findUs": "Znajdź nas"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

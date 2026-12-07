@@ -1,0 +1,36 @@
+{
+  "code": "ro",
+  "name": "Română",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Navigare principală",
+      "openMenu": "Deschide meniul",
+      "closeMenu": "Închide meniul",
+      "home": "Acasă",
+      "history": "Istoric",
+      "services": "Servicii",
+      "products": "Produse",
+      "payment": "Plată",
+      "testimonials": "Recenziile clienților",
+      "practicalInformation": "Informații practice",
+      "contact": "Contact",
+      "selectLanguage": "Selectați limba"
+    },
+    "heroPage": {
+      "eyebrow": "Brutărie · Cofetărie · Dulciuri",
+      "title": "Aux Délices De La Place",
+      "description": "Un loc delicios în inima orașului Aulnay-sous-Bois",
+      "discoverProducts": "Descoperiți produsele noastre",
+      "findUs": "Unde ne găsiți"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

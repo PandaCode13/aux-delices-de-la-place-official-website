@@ -1,0 +1,36 @@
+{
+  "code": "sk",
+  "name": "Slovensky",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Hlavná navigácia",
+      "openMenu": "Otvoriť ponuku",
+      "closeMenu": "Zavrieť ponuku",
+      "home": "Domov",
+      "history": "História",
+      "services": "Služby",
+      "products": "Produkty",
+      "payment": "Platba",
+      "testimonials": "Recenzie zákazníkov",
+      "practicalInformation": "Praktické informácie",
+      "contact": "Kontakt",
+      "selectLanguage": "Vybrať jazyk"
+    },
+    "heroPage": {
+      "eyebrow": "Pekáreň · Cukráreň · Cukrovinky",
+      "title": "Aux Délices De La Place",
+      "description": "Miesto plné dobrôt v srdci Aulnay-sous-Bois",
+      "discoverProducts": "Objavte naše produkty",
+      "findUs": "Kde nás nájdete"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

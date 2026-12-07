@@ -1,0 +1,36 @@
+{
+  "code": "ru",
+  "name": "Русский",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Главная навигация",
+      "openMenu": "Открыть меню",
+      "closeMenu": "Закрыть меню",
+      "home": "Главная",
+      "history": "История",
+      "services": "Услуги",
+      "products": "Продукция",
+      "payment": "Оплата",
+      "testimonials": "Отзывы клиентов",
+      "practicalInformation": "Практическая информация",
+      "contact": "Контакты",
+      "selectLanguage": "Выберите язык"
+    },
+    "heroPage": {
+      "eyebrow": "Пекарня · Кондитерская · Сладости",
+      "title": "Aux Délices De La Place",
+      "description": "Вкусное место в самом сердце Ольне-су-Буа",
+      "discoverProducts": "Откройте для себя наши продукты",
+      "findUs": "Как нас найти"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

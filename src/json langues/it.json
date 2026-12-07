@@ -1,0 +1,36 @@
+{
+  "code": "it",
+  "name": "Italiano",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Navigazione principale",
+      "openMenu": "Apri il menu",
+      "closeMenu": "Chiudi il menu",
+      "home": "Home",
+      "history": "Storia",
+      "services": "Servizi",
+      "products": "Prodotti",
+      "payment": "Pagamenti",
+      "testimonials": "Recensioni dei clienti",
+      "practicalInformation": "Informazioni pratiche",
+      "contact": "Contatti",
+      "selectLanguage": "Seleziona la lingua"
+    },
+    "heroPage": {
+      "eyebrow": "Panetteria · Pasticceria · Dolciumi",
+      "title": "Aux Délices De La Place",
+      "description": "Un luogo goloso nel cuore di Aulnay-sous-Bois",
+      "discoverProducts": "Scopri i nostri prodotti",
+      "findUs": "Dove trovarci"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

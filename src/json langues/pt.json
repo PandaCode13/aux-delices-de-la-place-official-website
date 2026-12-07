@@ -1,0 +1,36 @@
+{
+  "code": "pt",
+  "name": "Português",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Navegação principal",
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu",
+      "home": "Início",
+      "history": "História",
+      "services": "Serviços",
+      "products": "Produtos",
+      "payment": "Pagamento",
+      "testimonials": "Avaliações dos clientes",
+      "practicalInformation": "Informações práticas",
+      "contact": "Contacto",
+      "selectLanguage": "Selecionar idioma"
+    },
+    "heroPage": {
+      "eyebrow": "Padaria · Pastelaria · Confeitaria",
+      "title": "Aux Délices De La Place",
+      "description": "Um lugar delicioso no coração de Aulnay-sous-Bois",
+      "discoverProducts": "Descubra os nossos produtos",
+      "findUs": "Encontre-nos"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

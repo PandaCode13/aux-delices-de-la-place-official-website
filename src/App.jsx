@@ -9,21 +9,24 @@ import Testimonials from "./components/testimonials.jsx";
 import Contact from "./components/Contact.jsx";
 import OptionsPayments from "./components/options-payments.jsx";
 import Footer from "./components/footer.jsx";
+import { LanguageProvider } from "./i18n.jsx";
 
 function App() {
   return (
-    <div className="App">
-      <Header />
-      <HeroPage />
-      <Histoire />
-      <Services />
-      <Products />
-      <Testimonials />
-      <InfosPratiques />
-      <OptionsPayments />
-      <Contact />
-      <Footer />
-    </div>
+    <LanguageProvider>
+      <div className="App">
+        <Header />
+        <HeroPage />
+        <Histoire />
+        <Services />
+        <Products />
+        <Testimonials />
+        <InfosPratiques />
+        <OptionsPayments />
+        <Contact />
+        <Footer />
+      </div>
+    </LanguageProvider>
   );
 }
 
