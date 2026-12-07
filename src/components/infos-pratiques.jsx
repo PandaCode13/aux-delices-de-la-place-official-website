@@ -52,10 +52,10 @@ function InfosPratiques() {
               </a>
               <a
                 className="infos-pratiques__contact"
-                href="mailto:contact@auxdelicesdelaplace.fr"
+                href="mailto:douioubourges@gmail.com"
               >
                 <span className="infos-pratiques__contact-label">E-mail</span>
-                <span>contact@auxdelicesdelaplace.fr</span>
+                <span>douioubourges@gmail.com</span>
                 <span className="infos-pratiques__contact-action">Nous écrire</span>
               </a>
             </address>

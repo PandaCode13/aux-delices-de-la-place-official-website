@@ -1,0 +1,128 @@
+.contact {
+  padding: var(--section-space) var(--page-gutter);
+  background:
+    radial-gradient(ellipse at 50% 0, rgb(164 119 79 / 16%), transparent 34rem),
+    var(--noir);
+  color: var(--creme);
+  scroll-margin-top: var(--space-4);
+}
+
+.contact__title {
+  margin: 0 auto var(--space-6);
+  color: var(--creme);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.contact__title::after {
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin: var(--space-4) auto 0;
+  background: var(--chene);
+  content: "";
+}
+
+.contact__form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  width: min(100%, 800px);
+  margin: 0 auto;
+  padding: clamp(var(--space-4), 4vw, var(--space-6));
+  border: 1px solid rgb(245 241 231 / 14%);
+  background: rgb(245 241 231 / 4%);
+}
+
+.contact__field {
+  display: grid;
+  min-width: 0;
+  gap: var(--space-1);
+}
+
+.contact__field--wide,
+.contact__submit {
+  grid-column: 1 / -1;
+}
+
+.contact__field label {
+  color: var(--creme);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact__field input,
+.contact__field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgb(245 241 231 / 22%);
+  border-radius: 2px;
+  background: rgb(0 0 0 / 16%);
+  color: var(--creme);
+  font: inherit;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.contact__field textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.contact__field input:focus,
+.contact__field textarea:focus {
+  border-color: var(--chene);
+  outline: 2px solid rgb(164 119 79 / 35%);
+  outline-offset: 2px;
+  background: rgb(0 0 0 / 24%);
+}
+
+.contact__submit {
+  justify-self: start;
+  min-width: 160px;
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 1px solid var(--chene);
+  border-radius: 2px;
+  background: var(--chene);
+  color: var(--noir);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.contact__submit:hover {
+  background: transparent;
+  color: var(--creme);
+}
+
+@media (max-width: 600px) {
+  .contact__form {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+
+  .contact__field--wide,
+  .contact__submit {
+    grid-column: auto;
+  }
+
+  .contact__submit {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact__field input,
+  .contact__field textarea,
+  .contact__submit {
+    transition: none;
+  }
+}
