@@ -24,13 +24,193 @@
       "discoverProducts": "Otkrijte naše proizvode",
       "findUs": "Pronađite nas"
     },
-    "histoire": {},
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "histoire": {
+      "title": "Naša priča",
+      "imageAlt": "Pročelje pekarnice Aux Délices De La Place",
+      "imageCaption": "Pročelje naše pekarnice",
+      "paragraph1": "Krajem studenoga 2017. Rachid i Doriane otvorili su vlastitu pekarnicu na adresi 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Počeli su u malom prostoru s predanim timom odlučnim svojim kupcima ponuditi kvalitetne proizvode.",
+      "paragraph2": "Tijekom godina pekarnica je ponudila širok izbor proizvoda, od kruha i peciva do kolača i slatkih kreacija. Svaki se proizvod pažljivo priprema od svježih i kvalitetnih sastojaka kako bi pružio izniman okus.",
+      "paragraph3": "Upoznajte našu priču i proizvode te uživajte u strasti i umijeću koji stoje iza svake kreacije."
+    },
+    "services": {
+      "eyebrow": "Na usluzi smo vam",
+      "title": "Naše usluge",
+      "intro": "Usluge osmišljene kako bismo vas srdačno dočekali, bili vam podrška u svakodnevici i uljepšali vaše posebne trenutke.",
+      "items": {
+        "takeaway": {
+          "title": "Za ponijeti",
+          "text": "Preuzmite kruh, peciva i kolače izravno u našoj trgovini."
+        },
+        "parking": {
+          "title": "Parkiralište",
+          "text": "Parkiralište za samostalno korištenje olakšava vaš dolazak."
+        },
+        "accessibility": {
+          "title": "Pristupačnost",
+          "text": "Naš objekt dostupan je osobama smanjene pokretljivosti."
+        },
+        "privateEvents": {
+          "title": "Privatna događanja",
+          "text": "Naše slasne kreacije uljepšat će vaše sastanke i privatne proslave."
+        },
+        "receptions": {
+          "title": "Proslave vjenčanja",
+          "text": "Kolači, slastice i svadbene torte za vaše vjenčanje."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Pripremljeno s ljubavlju",
+      "title": "Naši proizvodi",
+      "intro": "Otkrijte kućne specijalitete pripremljene za sve vaše gurmanske trenutke.",
+      "viewMore": "Saznajte više",
+      "cataloguePrompt": "Želite li otkriti baš sve?",
+      "catalogueLink": "Pogledajte katalog",
+      "categories": {
+        "bread": {
+          "title": "Kruh i baguette",
+          "description": "Uživajte u svježem kruhu, pažljivo pripremljenom svakoga dana.",
+          "imageAlt": "Obrtnički kruh i klasovi pšenice"
+        },
+        "viennoiseries": {
+          "title": "Peciva",
+          "description": "Zlatne slastice za doručak ili poslijepodnevni zalogaj.",
+          "imageAlt": "Zlatni kroasani upravo izvađeni iz pećnice"
+        },
+        "pastries": {
+          "title": "Kolači",
+          "description": "Ukusne kreacije za male i velike prigode.",
+          "imageAlt": "Čokoladna torta ukrašena kremom"
+        },
+        "sweetCreations": {
+          "title": "Slasne kreacije",
+          "description": "Originalne slastice koje će iznenaditi sve ljubitelje slatkog.",
+          "imageAlt": "Smrznuti desert preliven voćnim umakom"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Imaju povjerenja u nas",
+      "title": "Recenzije naših kupaca",
+      "intro": "Vaše su nam riječi najveća nagrada.",
+      "ratingLabel": "5 od 5 zvjezdica",
+      "reviews": {
+        "review1": "Prava kvartovska pekarnica s rijetkim umijećem. Ovo su najbolji kroasani koje sam ikad jela!",
+        "review2": "Seoski kruh je izvanredan. Osjete se obrtnički rad i prirodni kvasac. Toplo preporučujem.",
+        "review3": "Srdačna dobrodošlica i uvijek svježi proizvodi. Torta od jagoda za moj rođendan bila je božanstvena.",
+        "review4": "U svakom zalogaju osjeti se autentičan okus nekadašnjih pekarnica. Hvala na ovoj kvaliteti!",
+        "review5": "Peciva s maslacem kojima nema ravnih. Osoblje je ljubazno i vrlo profesionalno."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Rado vas dočekujemo",
+      "title": "Praktične informacije",
+      "intro": "Posjetite nas u srcu Aulnay-sous-Boisa i svratite u našu trgovinu.",
+      "findUs": "Kako do nas",
+      "contact": {
+        "address": "Adresa",
+        "viewDirections": "Prikaži put",
+        "phone": "Telefon",
+        "callUs": "Nazovite nas",
+        "email": "E-pošta",
+        "writeUs": "Pišite nam"
+      },
+      "hours": {
+        "title": "Radno vrijeme",
+        "status": "Od ponedjeljka do subote",
+        "days": {
+          "monday": "Ponedjeljak",
+          "tuesday": "Utorak",
+          "wednesday": "Srijeda",
+          "thursday": "Četvrtak",
+          "friday": "Petak",
+          "saturday": "Subota",
+          "sunday": "Nedjelja"
+        },
+        "open": "6:30–20:30",
+        "closed": "Zatvoreno"
+      }
+    },
+    "optionsPayments": {
+      "title": "Mogućnosti plaćanja",
+      "available": "na raspolaganju",
+      "cash": "Gotovina",
+      "cheque": "Ček",
+      "contactless": "Beskontaktno plaćanje",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Bon za obrok",
+      "visa": "VISA",
+      "restaurantCard": "Kartica za obroke",
+      "debitCard": "Debitna kartica"
+    },
+    "contact": {
+      "title": "Kontaktni obrazac",
+      "fields": {
+        "name": "Prezime",
+        "firstName": "Ime",
+        "email": "Adresa e-pošte",
+        "reason": "Predmet",
+        "message": "Poruka"
+      },
+      "submit": "Pošalji",
+      "emailSubject": "Poruka",
+      "validation": {
+        "required": "Molimo ispunite sva polja.",
+        "invalidName": "Posebni znakovi nisu dopušteni u imenu i prezimenu.",
+        "invalidEmail": "Unesite valjanu adresu e-pošte."
+      }
+    },
+    "footer": {
+      "tagline": "Pekarnica · Slastičarnica · Slastice",
+      "socialLabel": "Društvene mreže",
+      "contactHeading": "Kontaktirajte nas",
+      "servicesHeading": "Naše usluge",
+      "services": {
+        "takeaway": "Za ponijeti",
+        "parking": "Samoposlužno parkiralište",
+        "accessibility": "Pristup osobama smanjene pokretljivosti",
+        "privateEvents": "Privatni događaji",
+        "weddingReceptions": "Svadbene svečanosti"
+      },
+      "paymentHeading": "Plaćanje",
+      "payments": {
+        "cash": "Gotovina",
+        "cheque": "Ček",
+        "contactless": "Beskontaktno",
+        "debitCard": "Debitna kartica"
+      },
+      "allRightsReserved": "Sva prava pridržana.",
+      "legalNavLabel": "Pravne informacije",
+      "legalNotice": "Pravne napomene",
+      "privacyLink": "Zaštita podataka",
+      "backToTop": "Povratak na vrh",
+      "legal": {
+        "nameForm": "Naziv i pravni oblik tvrtke",
+        "phone": "Telefonski broj",
+        "email": "Adresa e-pošte",
+        "taxNumber": "Lokalni porezni broj",
+        "registrationAuthority": "Tijelo za registraciju",
+        "manager": "Odgovorna osoba",
+        "address": "Adresa",
+        "shareCapital": "Temeljni kapital"
+      },
+      "close": "Zatvori",
+      "privacy": {
+        "generalHeading": "Opće informacije",
+        "generalText": "Ovom stranicom upravlja Aux Délices De La Place, na adresi 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francuska. Za pitanja o zaštiti podataka možete nam se obratiti na",
+        "verification": "Informacije i podaci na ovoj stranici mogu se provjeriti izravno kod vlasnika objekta.",
+        "dataHeading": "Podaci koji se obrađuju",
+        "hostingData": "Tijekom posjeta stranici pružatelj usluge hostinga može obrađivati tehničke podatke potrebne za sigurnost i rad usluge, kao što su IP adresa, datum i vrijeme zahtjeva, preglednik, operacijski sustav i pregledane stranice. Naziv i kontaktni podaci pružatelja hostinga trebaju biti navedeni u ovoj izjavi.",
+        "formData": "Ako koristite kontaktni obrazac, uneseni podaci (prezime, ime, adresa e-pošte, razlog i poruka) stavljaju se u Gmail adresu za sastavljanje poruke kako bi se pripremio vaš upit. Google prima te podatke kada se ova stranica otvori, čak i ako ne pošaljete poruku. Ako je pošaljete, Google obrađuje poruku i putem usluge Gmail.",
+        "googlePrivacy": "Pogledajte Googleova pravila o privatnosti",
+        "dataUse": "Dostavljeni podaci koriste se za odgovor na vaš upit i ne čuvaju se dulje nego što je potrebno, uz primjenu važećih zakonskih obveza.",
+        "cookiesHeading": "Kolačići i usluge mjerenja posjećenosti",
+        "cookiesServices": "Stranica trenutačno ne koristi Adobe Analytics, Google Analytics ni Facebook Pixel te nema banner za privolu za kolačiće. Učitava font Pacifico s Google Fontsa; taj vanjski resurs može primiti tehničke podatke o povezivanju, primjerice vašu IP adresu.",
+        "cookiesBrowser": "Preglednik možete postaviti tako da blokira ili briše kolačiće. Blokiranje nekih vanjskih resursa može utjecati na njihov prikaz.",
+        "rightsHeading": "Vaša prava",
+        "rightsText": "U skladu s GDPR-om možete zatražiti pristup svojim podacima, njihov ispravak ili brisanje, ograničenje obrade ili prenosivost. Ako se obrada temelji na vašoj privoli, možete je povući u bilo kojem trenutku. Također se možete usprotiviti određenim obradama i podnijeti pritužbu nadležnom nadzornom tijelu.",
+        "rightsContact": "Za ostvarivanje svojih prava ili postavljanje pitanja obratite nam se na"
+      }
+    }
   }
 }

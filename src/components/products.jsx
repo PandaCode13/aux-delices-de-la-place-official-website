@@ -3,62 +3,64 @@ import breadImage from "../photos/Hero-section.jpg";
 import viennoiseriesImage from "../photos/Viennoiseries.jpg";
 import pastriesImage from "../photos/Patisseries.jpg";
 import treatsImage from "../photos/Gourmandises.jpg";
+import { useLanguage } from "../useLanguage.js";
 
 const catalogueUrl = "./catalogue.jsx";
 
 const categories = [
   {
-    title: "Pains & baguettes",
-    description: "Le plaisir du pain frais, préparé avec soin chaque jour.",
+    key: "bread",
     image: breadImage,
-    imageAlt: "Pain artisanal et épis de blé",
     lienUrl: catalogueUrl,
   },
   {
-    title: "Viennoiseries",
-    description: "Des douceurs dorées à savourer au petit-déjeuner ou au goûter.",
+    key: "viennoiseries",
     image: viennoiseriesImage,
-    imageAlt: "Croissants dorés sortis du four",
     lienUrl: catalogueUrl,
   },
   {
-    title: "Pâtisseries",
-    description: "Des créations gourmandes pour vos petites et grandes occasions.",
+    key: "pastries",
     image: pastriesImage,
-    imageAlt: "Gâteau au chocolat décoré de crème",
     lienUrl: catalogueUrl,
   },
   {
-    title: "Créations gourmandes",
-    description: "Des douceurs originales pour surprendre les plus gourmands.",
+    key: "sweetCreations",
     image: treatsImage,
-    imageAlt: "Dessert glacé nappé de coulis",
     lienUrl: catalogueUrl,
   },
 ];
 
 function Products() {
+  const { language, translate } = useLanguage();
+
   return (
-    <section className="products" id="products" aria-labelledby="products-title">
+    <section
+      className="products"
+      id="products"
+      aria-labelledby="products-title"
+      dir={language === "ar" ? "rtl" : "ltr"}
+    >
       <header className="products__header">
-        <p className="products__eyebrow">Fait avec gourmandise</p>
+        <p className="products__eyebrow" data-i18n="products.eyebrow">
+          {translate("products.eyebrow")}
+        </p>
         <h2 className="products__title" id="products-title">
-          Nos produits
+          <span data-i18n="products.title">{translate("products.title")}</span>
         </h2>
-        <p className="products__intro">
-          Découvrez les spécialités de la maison, préparées pour accompagner
-          tous vos moments gourmands.
+        <p className="products__intro" data-i18n="products.intro">
+          {translate("products.intro")}
         </p>
       </header>
 
       <div className="products__grid" id="catalogue">
-        {categories.map((category, index) => (
-          <article className="product-card" key={category.title}>
+        {categories.map(({ key, image, lienUrl }, index) => (
+          <article className="product-card" key={key}>
             <div className="product-card__image-wrap">
               <img
                 className="product-card__image"
-                src={category.image}
-                alt={category.imageAlt}
+                src={image}
+                alt={translate(`products.categories.${key}.imageAlt`)}
+                data-i18n-alt={`products.categories.${key}.imageAlt`}
                 loading="lazy"
               />
               <span className="product-card__number">
@@ -66,10 +68,14 @@ function Products() {
               </span>
             </div>
             <div className="product-card__content">
-              <h3 className="product-card__title">{category.title}</h3>
-              <p className="product-card__description">{category.description}</p>
-              <a className="product-card__more" href={category.lienUrl}>
-                <span>Voir plus</span>
+              <h3 className="product-card__title" data-i18n={`products.categories.${key}.title`}>
+                {translate(`products.categories.${key}.title`)}
+              </h3>
+              <p className="product-card__description" data-i18n={`products.categories.${key}.description`}>
+                {translate(`products.categories.${key}.description`)}
+              </p>
+              <a className="product-card__more" href={lienUrl}>
+                <span data-i18n="products.viewMore">{translate("products.viewMore")}</span>
                 <span className="product-card__more-icon" aria-hidden="true">
                   +
                 </span>
@@ -80,9 +86,9 @@ function Products() {
       </div>
 
       <div className="products__catalogue-cta">
-        <p>Envie de tout découvrir ?</p>
+        <p data-i18n="products.cataloguePrompt">{translate("products.cataloguePrompt")}</p>
         <a className="products__catalogue-link" href={catalogueUrl}>
-          Allez dans le catalogue
+          <span data-i18n="products.catalogueLink">{translate("products.catalogueLink")}</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>

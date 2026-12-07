@@ -24,13 +24,193 @@
       "discoverProducts": "Découvrir nos produits",
       "findUs": "Nous trouver"
     },
-    "histoire": {},
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "histoire": {
+      "title": "Notre Histoire",
+      "imageAlt": "Façade de la boulangerie Aux Délices De La Place",
+      "imageCaption": "La façade de notre boulangerie",
+      "paragraph1": "À la fin du mois de novembre 2017, Rachid et Doriane créent leur propre boulangerie au 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Ils commencent dans un petit local avec une équipe passionnée, déterminée à offrir des produits de qualité à ses clients.",
+      "paragraph2": "Au fil des années, la boulangerie propose une large gamme de produits, du pain et des viennoiseries aux pâtisseries et créations gourmandes. Chaque produit est préparé avec soin à partir d’ingrédients frais et de qualité, pour garantir une expérience gustative exceptionnelle.",
+      "paragraph3": "Venez découvrir notre histoire et nos produits, et laissez-vous séduire par la passion et le savoir-faire qui se cachent derrière chaque création."
+    },
+    "services": {
+      "eyebrow": "À votre service",
+      "title": "Nos services",
+      "intro": "Des services pensés pour vous accueillir simplement, vous accompagner au quotidien et rendre vos événements mémorables.",
+      "items": {
+        "takeaway": {
+          "title": "À emporter",
+          "text": "Retirez vos pains, viennoiseries et pâtisseries directement en boutique."
+        },
+        "parking": {
+          "title": "Parking",
+          "text": "Un parking en libre-service facilite votre passage dans notre quartier."
+        },
+        "accessibility": {
+          "title": "Accessibilité PMR",
+          "text": "Notre établissement accueille les personnes à mobilité réduite."
+        },
+        "privateEvents": {
+          "title": "Événements privés",
+          "text": "Un savoir-faire gourmand pour accompagner vos réunions et moments privés."
+        },
+        "receptions": {
+          "title": "Réceptions",
+          "text": "Pâtisseries, douceurs et pièces montées pour vos réceptions de mariage."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Fait avec gourmandise",
+      "title": "Nos produits",
+      "intro": "Découvrez les spécialités de la maison, préparées pour accompagner tous vos moments gourmands.",
+      "viewMore": "Voir plus",
+      "cataloguePrompt": "Envie de tout découvrir ?",
+      "catalogueLink": "Allez dans le catalogue",
+      "categories": {
+        "bread": {
+          "title": "Pains & baguettes",
+          "description": "Le plaisir du pain frais, préparé avec soin chaque jour.",
+          "imageAlt": "Pain artisanal et épis de blé"
+        },
+        "viennoiseries": {
+          "title": "Viennoiseries",
+          "description": "Des douceurs dorées à savourer au petit-déjeuner ou au goûter.",
+          "imageAlt": "Croissants dorés sortis du four"
+        },
+        "pastries": {
+          "title": "Pâtisseries",
+          "description": "Des créations gourmandes pour vos petites et grandes occasions.",
+          "imageAlt": "Gâteau au chocolat décoré de crème"
+        },
+        "sweetCreations": {
+          "title": "Créations gourmandes",
+          "description": "Des douceurs originales pour surprendre les plus gourmands.",
+          "imageAlt": "Dessert glacé nappé de coulis"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Ils nous font confiance",
+      "title": "Avis de nos clients",
+      "intro": "Vos mots sont notre plus belle récompense.",
+      "ratingLabel": "5 étoiles sur 5",
+      "reviews": {
+        "review1": "Une vraie boulangerie de quartier avec un savoir-faire rare. Les croissants sont les meilleurs que j’aie mangés !",
+        "review2": "Le pain de campagne est exceptionnel. On sent le travail artisanal et le levain naturel. Je recommande vivement.",
+        "review3": "Accueil chaleureux et produits toujours frais. La tarte aux fraises de mon anniversaire était divine.",
+        "review4": "On retrouve dans chaque bouchée le goût authentique des boulangeries d’antan. Merci pour cette qualité !",
+        "review5": "Des viennoiseries au beurre incomparables. Le personnel est adorable et très professionnel."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "On vous accueille",
+      "title": "Informations pratiques",
+      "intro": "Retrouvez-nous au cœur d’Aulnay-sous-Bois et passez nous voir en boutique.",
+      "findUs": "Nous trouver",
+      "contact": {
+        "address": "Adresse",
+        "viewDirections": "Voir l’itinéraire",
+        "phone": "Téléphone",
+        "callUs": "Nous appeler",
+        "email": "E-mail",
+        "writeUs": "Nous écrire"
+      },
+      "hours": {
+        "title": "Horaires d’ouverture",
+        "status": "Du lundi au samedi",
+        "days": {
+          "monday": "Lundi",
+          "tuesday": "Mardi",
+          "wednesday": "Mercredi",
+          "thursday": "Jeudi",
+          "friday": "Vendredi",
+          "saturday": "Samedi",
+          "sunday": "Dimanche"
+        },
+        "open": "6h30 – 20h30",
+        "closed": "Fermé"
+      }
+    },
+    "optionsPayments": {
+      "title": "Options de paiement",
+      "available": "disponibles",
+      "cash": "Espèces",
+      "cheque": "Chèque",
+      "contactless": "Paiement sans contact",
+      "mastercard": "MasterCard",
+      "restaurantVoucher": "Ticket Restaurant",
+      "visa": "VISA",
+      "restaurantCard": "Carte ticket restaurant",
+      "debitCard": "Carte de débit"
+    },
+    "contact": {
+      "title": "Formulaire de contact",
+      "fields": {
+        "name": "Nom",
+        "firstName": "Prénom",
+        "email": "Email",
+        "reason": "Motif",
+        "message": "Message"
+      },
+      "submit": "Envoyer",
+      "emailSubject": "Message",
+      "validation": {
+        "required": "Veuillez remplir tous les champs.",
+        "invalidName": "Les caractères spéciaux sont interdits dans le nom et le prénom.",
+        "invalidEmail": "Veuillez entrer une adresse email valide."
+      }
+    },
+    "footer": {
+      "tagline": "Boulangerie · Pâtisserie · Confiserie",
+      "socialLabel": "Réseaux sociaux",
+      "contactHeading": "Nous contacter",
+      "servicesHeading": "Nos services",
+      "services": {
+        "takeaway": "À emporter",
+        "parking": "Parking en libre-service",
+        "accessibility": "Accès mobilité réduite",
+        "privateEvents": "Événements privés",
+        "weddingReceptions": "Réceptions de mariage"
+      },
+      "paymentHeading": "Paiement",
+      "payments": {
+        "cash": "Espèces",
+        "cheque": "Chèque",
+        "contactless": "Sans contact",
+        "debitCard": "Carte de débit"
+      },
+      "allRightsReserved": "Tous droits réservés.",
+      "legalNavLabel": "Informations légales",
+      "legalNotice": "Mentions légales",
+      "privacyLink": "Protection des données",
+      "backToTop": "Retour en haut",
+      "legal": {
+        "nameForm": "Nom et forme juridique de l’entreprise",
+        "phone": "Numéro de téléphone",
+        "email": "Adresse e-mail",
+        "taxNumber": "Numéro fiscal local",
+        "registrationAuthority": "Autorité d’enregistrement",
+        "manager": "Responsable",
+        "address": "Adresse",
+        "shareCapital": "Capital social"
+      },
+      "close": "Fermer",
+      "privacy": {
+        "generalHeading": "Informations générales",
+        "generalText": "Ce site est exploité par Aux Délices De La Place, située au 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, France. Pour toute question relative à la protection des données, vous pouvez nous contacter à",
+        "verification": "Les informations et données présentées sur ce site peuvent être vérifiées directement auprès des propriétaires de l’établissement.",
+        "dataHeading": "Données traitées",
+        "hostingData": "Lors de la consultation du site, l’hébergeur peut traiter des données techniques nécessaires à la sécurité et au fonctionnement du service, comme l’adresse IP, la date et l’heure de la requête, le navigateur, le système d’exploitation et les pages consultées. Le nom et les coordonnées de l’hébergeur devront être précisés dans cette déclaration.",
+        "formData": "Si vous utilisez le formulaire de contact, les informations que vous saisissez (nom, prénom, adresse e-mail, motif et message) sont placées dans l’adresse de composition Gmail afin de préparer votre demande. Google reçoit ces informations lorsque cette page s’ouvre, même si vous n’envoyez pas le message. Si vous l’envoyez, Google traite également le message dans le cadre de son service Gmail.",
+        "googlePrivacy": "Consulter la politique de confidentialité de Google",
+        "dataUse": "Les données communiquées sont utilisées pour répondre à votre demande et ne sont pas conservées plus longtemps que nécessaire, sous réserve des obligations légales applicables.",
+        "cookiesHeading": "Cookies et services de mesure d’audience",
+        "cookiesServices": "Le site n’intègre actuellement ni Adobe Analytics, ni Google Analytics, ni Facebook Pixel, et ne dispose pas de bandeau de consentement aux cookies. Il charge la police d’écriture Pacifico depuis Google Fonts ; cette ressource externe peut recevoir des données techniques de connexion, comme votre adresse IP.",
+        "cookiesBrowser": "Vous pouvez configurer votre navigateur pour bloquer ou supprimer les cookies. Le blocage de certaines ressources externes peut modifier leur affichage.",
+        "rightsHeading": "Vos droits",
+        "rightsText": "Conformément au RGPD, vous pouvez demander l’accès à vos données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité. Lorsque le traitement repose sur votre consentement, vous pouvez le retirer à tout moment. Vous pouvez également vous opposer à certains traitements et déposer une réclamation auprès de l’autorité de contrôle compétente.",
+        "rightsContact": "Pour exercer vos droits ou poser une question, contactez-nous à"
+      }
+    }
   }
 }

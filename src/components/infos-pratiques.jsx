@@ -1,38 +1,43 @@
 import "../style/infos-pratiques.css";
+import { useLanguage } from "../useLanguage.js";
 
 const openingHours = [
-  ["Lundi", "6h30 – 20h30"],
-  ["Mardi", "6h30 – 20h30"],
-  ["Mercredi", "6h30 – 20h30"],
-  ["Jeudi", "6h30 – 20h30"],
-  ["Vendredi", "6h30 – 20h30"],
-  ["Samedi", "6h30 – 20h30"],
-  ["Dimanche", "Fermé"],
+  ["monday", true],
+  ["tuesday", true],
+  ["wednesday", true],
+  ["thursday", true],
+  ["friday", true],
+  ["saturday", true],
+  ["sunday", false],
 ];
 
 function InfosPratiques() {
+  const { language, translate } = useLanguage();
+
   return (
     <section
       className="infos-pratiques"
       id="infos-pratiques"
       aria-labelledby="infos-pratiques-title"
+      dir={language === "ar" ? "rtl" : "ltr"}
     >
       <div className="infos-pratiques__container">
         <header className="infos-pratiques__header">
-          <p className="infos-pratiques__eyebrow">On vous accueille</p>
+          <p className="infos-pratiques__eyebrow" data-i18n="infosPratiques.eyebrow">
+            {translate("infosPratiques.eyebrow")}
+          </p>
           <h2 className="infos-pratiques__title" id="infos-pratiques-title">
-            Informations pratiques
+            <span data-i18n="infosPratiques.title">{translate("infosPratiques.title")}</span>
           </h2>
-          <p className="infos-pratiques__intro">
-            Retrouvez-nous au cœur d’Aulnay-sous-Bois et passez nous voir en
-            boutique.
+          <p className="infos-pratiques__intro" data-i18n="infosPratiques.intro">
+            {translate("infosPratiques.intro")}
           </p>
         </header>
 
         <div className="infos-pratiques__grid">
           <section className="infos-pratiques__panel" aria-labelledby="contact-title">
-            <h3 className="infos-pratiques__panel-title" id="contact-title">
-              Nous trouver
+            <h3 className="infos-pratiques__panel-title" id="contact-title" data-i18n="infosPratiques.findUs">
+              {translate("infosPratiques.findUs")}
             </h3>
             <address className="infos-pratiques__contact-list">
               <a
@@ -41,22 +46,34 @@ function InfosPratiques() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <span className="infos-pratiques__contact-label">Adresse</span>
+                <span className="infos-pratiques__contact-label" data-i18n="infosPratiques.contact.address">
+                  {translate("infosPratiques.contact.address")}
+                </span>
                 <span>3 place Jean Claude Abrioux<br />93600 Aulnay-sous-Bois</span>
-                <span className="infos-pratiques__contact-action">Voir l’itinéraire ↗</span>
+                <span className="infos-pratiques__contact-action" data-i18n="infosPratiques.contact.viewDirections">
+                  {translate("infosPratiques.contact.viewDirections")} ↗
+                </span>
               </a>
               <a className="infos-pratiques__contact" href="tel:+33751587790">
-                <span className="infos-pratiques__contact-label">Téléphone</span>
+                <span className="infos-pratiques__contact-label" data-i18n="infosPratiques.contact.phone">
+                  {translate("infosPratiques.contact.phone")}
+                </span>
                 <span>07 51 58 77 90</span>
-                <span className="infos-pratiques__contact-action">Nous appeler</span>
+                <span className="infos-pratiques__contact-action" data-i18n="infosPratiques.contact.callUs">
+                  {translate("infosPratiques.contact.callUs")}
+                </span>
               </a>
               <a
                 className="infos-pratiques__contact"
                 href="mailto:douioubourges@gmail.com"
               >
-                <span className="infos-pratiques__contact-label">E-mail</span>
+                <span className="infos-pratiques__contact-label" data-i18n="infosPratiques.contact.email">
+                  {translate("infosPratiques.contact.email")}
+                </span>
                 <span>douioubourges@gmail.com</span>
-                <span className="infos-pratiques__contact-action">Nous écrire</span>
+                <span className="infos-pratiques__contact-action" data-i18n="infosPratiques.contact.writeUs">
+                  {translate("infosPratiques.contact.writeUs")}
+                </span>
               </a>
             </address>
           </section>
@@ -67,16 +84,24 @@ function InfosPratiques() {
           >
             <div className="infos-pratiques__hours-heading">
               <h3 className="infos-pratiques__panel-title" id="hours-title">
-                Horaires d’ouverture
+                <span data-i18n="infosPratiques.hours.title">
+                  {translate("infosPratiques.hours.title")}
+                </span>
               </h3>
-              <span className="infos-pratiques__status">Du lundi au samedi</span>
+              <span className="infos-pratiques__status" data-i18n="infosPratiques.hours.status">
+                {translate("infosPratiques.hours.status")}
+              </span>
             </div>
             <dl className="infos-pratiques__hours">
-              {openingHours.map(([day, hours]) => (
+              {openingHours.map(([day, isOpen]) => (
                 <div className="infos-pratiques__hours-row" key={day}>
-                  <dt>{day}</dt>
-                  <dd className={day === "Dimanche" ? "is-closed" : undefined}>
-                    {hours}
+                  <dt data-i18n={`infosPratiques.hours.days.${day}`}>
+                    {translate(`infosPratiques.hours.days.${day}`)}
+                  </dt>
+                  <dd className={isOpen ? undefined : "is-closed"}>
+                    <span data-i18n={`infosPratiques.hours.${isOpen ? "open" : "closed"}`}>
+                      {translate(`infosPratiques.hours.${isOpen ? "open" : "closed"}`)}
+                    </span>
                   </dd>
                 </div>
               ))}

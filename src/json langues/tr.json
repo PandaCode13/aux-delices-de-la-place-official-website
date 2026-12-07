@@ -24,13 +24,193 @@
       "discoverProducts": "Ürünlerimizi keşfedin",
       "findUs": "Bizi bulun"
     },
-    "histoire": {},
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "histoire": {
+      "title": "Hikâyemiz",
+      "imageAlt": "Aux Délices De La Place fırınının cephesi",
+      "imageCaption": "Fırınımızın cephesi",
+      "paragraph1": "Kasım 2017'nin sonunda Rachid ve Doriane, 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois adresinde kendi fırınlarını açtı. Müşterilerine kaliteli ürünler sunmaya kararlı, tutkulu bir ekiple küçük bir dükkânda işe başladılar.",
+      "paragraph2": "Yıllar içinde fırın; ekmek ve hamur işlerinden pastalara ve lezzetli özel ürünlere uzanan geniş bir ürün yelpazesi sundu. Her ürün, eşsiz bir lezzet deneyimi sunmak için taze ve kaliteli malzemelerle özenle hazırlanır.",
+      "paragraph3": "Hikâyemizi ve ürünlerimizi keşfedin; her ürünün ardındaki tutkuya ve ustalığa kendinizi bırakın."
+    },
+    "services": {
+      "eyebrow": "Hizmetinizdeyiz",
+      "title": "Hizmetlerimiz",
+      "intro": "Sizi içtenlikle karşılamak, günlük yaşamınızda yanınızda olmak ve özel anlarınızı unutulmaz kılmak için tasarlanmış hizmetler.",
+      "items": {
+        "takeaway": {
+          "title": "Paket servis",
+          "text": "Ekmek, hamur işi ve pastalarınızı doğrudan dükkânımızdan alabilirsiniz."
+        },
+        "parking": {
+          "title": "Otopark",
+          "text": "Kendi kendinize kullanabileceğiniz otopark ziyaretinizi kolaylaştırır."
+        },
+        "accessibility": {
+          "title": "Erişilebilirlik",
+          "text": "İşletmemiz hareket kabiliyeti kısıtlı misafirlerimizi de ağırlar."
+        },
+        "privateEvents": {
+          "title": "Özel etkinlikler",
+          "text": "Lezzetli ürünlerimiz toplantılarınıza ve özel kutlamalarınıza eşlik eder."
+        },
+        "receptions": {
+          "title": "Düğün davetleri",
+          "text": "Düğün davetiniz için pastalar, tatlılar ve özel tasarım düğün pastaları."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Özenle hazırlandı",
+      "title": "Ürünlerimiz",
+      "intro": "Lezzetli anlarınıza eşlik etmesi için hazırlanan evimizin spesiyallerini keşfedin.",
+      "viewMore": "Daha fazlası",
+      "cataloguePrompt": "Her şeyi keşfetmek ister misiniz?",
+      "catalogueLink": "Kataloğa göz atın",
+      "categories": {
+        "bread": {
+          "title": "Ekmek ve baget",
+          "description": "Her gün özenle hazırlanan taze ekmeğin tadını çıkarın.",
+          "imageAlt": "El yapımı ekmek ve buğday başakları"
+        },
+        "viennoiseries": {
+          "title": "Fransız hamur işleri",
+          "description": "Kahvaltıda veya ikindi atıştırmalığında keyifle yenebilecek altın renkli lezzetler.",
+          "imageAlt": "Fırından yeni çıkmış altın renkli kruvasanlar"
+        },
+        "pastries": {
+          "title": "Pastalar ve tatlılar",
+          "description": "Her türlü özel gün için lezzetli kreasyonlar.",
+          "imageAlt": "Kremayla süslenmiş çikolatalı pasta"
+        },
+        "sweetCreations": {
+          "title": "Özel tatlı kreasyonlar",
+          "description": "Tatlı severleri şaşırtacak özgün lezzetler.",
+          "imageAlt": "Meyve sosuyla kaplanmış dondurulmuş tatlı"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Müşterilerimiz bize güveniyor",
+      "title": "Müşteri yorumları",
+      "intro": "Güzel sözleriniz bizim için en büyük ödül.",
+      "ratingLabel": "5 üzerinden 5 yıldız",
+      "reviews": {
+        "review1": "Nadir bir ustalığa sahip, gerçek bir mahalle fırını. Hayatımda yediğim en iyi kruvasanlar!",
+        "review2": "Köy ekmeği olağanüstü. El emeği ve doğal ekşi maya hemen hissediliyor. Kesinlikle tavsiye ederim.",
+        "review3": "Samimi karşılama ve her zaman taze ürünler. Doğum günüm için aldığım çilekli tart harikaydı.",
+        "review4": "Her lokmada eski fırınların otantik tadı var. Bu kalite için teşekkürler!",
+        "review5": "Eşsiz tereyağlı hamur işleri. Personel çok sevimli ve son derece profesyonel."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Sizi ağırlamaktan mutluluk duyarız",
+      "title": "Pratik bilgiler",
+      "intro": "Aulnay-sous-Bois merkezindeki mağazamıza uğrayın.",
+      "findUs": "Bizi bulun",
+      "contact": {
+        "address": "Adres",
+        "viewDirections": "Yol tarifi al",
+        "phone": "Telefon",
+        "callUs": "Bizi arayın",
+        "email": "E-posta",
+        "writeUs": "Bize yazın"
+      },
+      "hours": {
+        "title": "Çalışma saatleri",
+        "status": "Pazartesi–Cumartesi",
+        "days": {
+          "monday": "Pazartesi",
+          "tuesday": "Salı",
+          "wednesday": "Çarşamba",
+          "thursday": "Perşembe",
+          "friday": "Cuma",
+          "saturday": "Cumartesi",
+          "sunday": "Pazar"
+        },
+        "open": "06.30–20.30",
+        "closed": "Kapalı"
+      }
+    },
+    "optionsPayments": {
+      "title": "Ödeme seçenekleri",
+      "available": "mevcut",
+      "cash": "Nakit",
+      "cheque": "Çek",
+      "contactless": "Temassız ödeme",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Yemek çeki",
+      "visa": "VISA",
+      "restaurantCard": "Yemek kartı",
+      "debitCard": "Banka kartı"
+    },
+    "contact": {
+      "title": "İletişim formu",
+      "fields": {
+        "name": "Soyadı",
+        "firstName": "Adı",
+        "email": "E-posta adresi",
+        "reason": "Konu",
+        "message": "Mesaj"
+      },
+      "submit": "Gönder",
+      "emailSubject": "Mesaj",
+      "validation": {
+        "required": "Lütfen tüm alanları doldurun.",
+        "invalidName": "Ad ve soyad alanlarında özel karakter kullanılamaz.",
+        "invalidEmail": "Lütfen geçerli bir e-posta adresi girin."
+      }
+    },
+    "footer": {
+      "tagline": "Fırın · Pastane · Şekerleme",
+      "socialLabel": "Sosyal medya",
+      "contactHeading": "Bize ulaşın",
+      "servicesHeading": "Hizmetlerimiz",
+      "services": {
+        "takeaway": "Paket servis",
+        "parking": "Self servis otopark",
+        "accessibility": "Hareket kısıtlılığı olanlar için erişim",
+        "privateEvents": "Özel etkinlikler",
+        "weddingReceptions": "Düğün davetleri"
+      },
+      "paymentHeading": "Ödeme",
+      "payments": {
+        "cash": "Nakit",
+        "cheque": "Çek",
+        "contactless": "Temassız",
+        "debitCard": "Banka kartı"
+      },
+      "allRightsReserved": "Tüm hakları saklıdır.",
+      "legalNavLabel": "Yasal bilgiler",
+      "legalNotice": "Yasal bildirim",
+      "privacyLink": "Veri koruma",
+      "backToTop": "Başa dön",
+      "legal": {
+        "nameForm": "Şirket adı ve yasal türü",
+        "phone": "Telefon numarası",
+        "email": "E-posta adresi",
+        "taxNumber": "Yerel vergi numarası",
+        "registrationAuthority": "Kayıt mercii",
+        "manager": "Sorumlu kişi",
+        "address": "Adres",
+        "shareCapital": "Sermaye"
+      },
+      "close": "Kapat",
+      "privacy": {
+        "generalHeading": "Genel bilgiler",
+        "generalText": "Bu web sitesi, 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Fransa adresinde bulunan Aux Délices De La Place tarafından işletilmektedir. Veri korumayla ilgili sorularınız için bize şu adresten ulaşabilirsiniz:",
+        "verification": "Bu web sitesinde sunulan bilgiler ve veriler doğrudan işletme sahiplerinden doğrulanabilir.",
+        "dataHeading": "İşlenen veriler",
+        "hostingData": "Web sitesini ziyaret ettiğinizde barındırma sağlayıcısı; IP adresi, isteğin tarih ve saati, tarayıcı, işletim sistemi ve ziyaret edilen sayfalar gibi hizmetin güvenliği ve çalışması için gerekli teknik verileri işleyebilir. Barındırma sağlayıcısının adı ve iletişim bilgileri bu bildirime eklenmelidir.",
+        "formData": "İletişim formunu kullanırsanız girdiğiniz bilgiler (soyadı, adı, e-posta adresi, konu ve mesaj) talebinizi hazırlamak için Gmail ileti oluşturma adresine eklenir. Mesajı göndermeseniz bile bu sayfa açıldığında Google bu bilgileri alır. Mesajı gönderirseniz Google, Gmail hizmeti kapsamında mesajı ayrıca işler.",
+        "googlePrivacy": "Google'ın gizlilik politikasını görüntüleyin",
+        "dataUse": "Paylaştığınız veriler talebinizi yanıtlamak için kullanılır ve geçerli yasal yükümlülükler saklı kalmak kaydıyla gerekenden uzun süre saklanmaz.",
+        "cookiesHeading": "Çerezler ve kitle ölçüm hizmetleri",
+        "cookiesServices": "Bu web sitesi şu anda Adobe Analytics, Google Analytics veya Facebook Pixel kullanmamakta ve çerez izin bandı içermemektedir. Pacifico yazı tipini Google Fonts üzerinden yükler; bu harici kaynak IP adresiniz gibi teknik bağlantı verilerini alabilir.",
+        "cookiesBrowser": "Tarayıcınızı çerezleri engelleyecek veya silecek şekilde ayarlayabilirsiniz. Bazı harici kaynakların engellenmesi görüntülenmelerini etkileyebilir.",
+        "rightsHeading": "Haklarınız",
+        "rightsText": "GDPR kapsamında verilerinize erişim, verilerinizin düzeltilmesi veya silinmesi, işlemenin kısıtlanması ya da verilerin taşınmasını talep edebilirsiniz. İşleme izninize dayanıyorsa izninizi istediğiniz zaman geri çekebilirsiniz. Ayrıca belirli işlemlere itiraz edebilir ve yetkili denetim makamına şikâyette bulunabilirsiniz.",
+        "rightsContact": "Haklarınızı kullanmak veya soru sormak için bize şu adresten ulaşın:"
+      }
+    }
   }
 }

@@ -1,38 +1,41 @@
 import facadeImage from "../photos/Façade.jpg";
 import "../style/histoire.css";
+import { useLanguage } from "../useLanguage.js";
 
 function Histoire() {
+  const { language, translate } = useLanguage();
+
   return (
-    <section className="histoire" id="histoire">
-      <h2>Notre Histoire</h2>
+    <section
+      className="histoire"
+      id="histoire"
+      aria-labelledby="histoire-title"
+      dir={language === "ar" ? "rtl" : "ltr"}
+    >
+      <h2 id="histoire-title" data-i18n="histoire.title">
+        {translate("histoire.title")}
+      </h2>
       <div className="histoire__content">
         <figure className="histoire__figure">
           <img
             src={facadeImage}
-            alt="Façade de la boulangerie Aux Délices De La Place"
+            alt={translate("histoire.imageAlt")}
+            data-i18n-alt="histoire.imageAlt"
             loading="lazy"
           />
-          <figcaption>La façade de notre boulangerie</figcaption>
+          <figcaption data-i18n="histoire.imageCaption">
+            {translate("histoire.imageCaption")}
+          </figcaption>
         </figure>
         <div className="histoire__text">
-          <p>
-            Depuis la fin de Novembre 2017, Rachid et Doriane crée leur propre
-            boulangerie à l'adresse 3 Jean claude Abrioux 93600
-            Aulnay-sous-Bois. Ils ont commencé avec un petit local et une équipe
-            passionnée, déterminée à offrir des produits de qualité à leurs
-            clients.
+          <p data-i18n="histoire.paragraph1">
+            {translate("histoire.paragraph1")}
           </p>
-          <p>
-            Au fil des années, cette boulangerie vous propose une large gamme de
-            produits, allant des pains & venoisseries aux pâtisseries et
-            créations gourmandes. Chaque produit est préparé avec soin, en
-            utilisant des ingrédients frais et de qualité, pour garantir une
-            expérience gustative exceptionnelle.
+          <p data-i18n="histoire.paragraph2">
+            {translate("histoire.paragraph2")}
           </p>
-          <p>
-            Venez découvrir notre histoire et nos produits, et laissez-vous
-            séduire par la passion et le savoir-faire qui se cachent derrière
-            chaque création.
+          <p data-i18n="histoire.paragraph3">
+            {translate("histoire.paragraph3")}
           </p>
         </div>
       </div>

@@ -24,13 +24,193 @@
       "discoverProducts": "Descoperiți produsele noastre",
       "findUs": "Unde ne găsiți"
     },
-    "histoire": {},
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "histoire": {
+      "title": "Povestea noastră",
+      "imageAlt": "Fațada brutăriei Aux Délices De La Place",
+      "imageCaption": "Fațada brutăriei noastre",
+      "paragraph1": "La sfârșitul lunii noiembrie 2017, Rachid și Doriane și-au deschis propria brutărie la adresa 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Au început într-un spațiu mic, alături de o echipă pasionată și hotărâtă să le ofere clienților produse de calitate.",
+      "paragraph2": "De-a lungul anilor, brutăria a oferit o gamă largă de produse, de la pâine și produse de patiserie la prăjituri și creații delicioase. Fiecare produs este pregătit cu grijă, folosind ingrediente proaspete și de calitate, pentru o experiență gustativă deosebită.",
+      "paragraph3": "Descoperiți povestea și produsele noastre și lăsați-vă cuceriți de pasiunea și măiestria artizanală din spatele fiecărei creații."
+    },
+    "services": {
+      "eyebrow": "La dispoziția dumneavoastră",
+      "title": "Serviciile noastre",
+      "intro": "Servicii gândite pentru a vă întâmpina cu drag, a vă fi alături zi de zi și a face de neuitat momentele speciale.",
+      "items": {
+        "takeaway": {
+          "title": "La pachet",
+          "text": "Ridicați pâinea, produsele de patiserie și prăjiturile direct din magazin."
+        },
+        "parking": {
+          "title": "Parcare",
+          "text": "Parcarea cu autoservire vă face vizita mai ușoară."
+        },
+        "accessibility": {
+          "title": "Accesibilitate",
+          "text": "Unitatea noastră îi primește și pe cei cu mobilitate redusă."
+        },
+        "privateEvents": {
+          "title": "Evenimente private",
+          "text": "Creațiile noastre delicioase vă însoțesc întâlnirile și evenimentele private."
+        },
+        "receptions": {
+          "title": "Recepții de nuntă",
+          "text": "Prăjituri, dulciuri și torturi pentru recepția dumneavoastră de nuntă."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Pregătit cu drag",
+      "title": "Produsele noastre",
+      "intro": "Descoperiți specialitățile casei, pregătite să vă însoțească în toate momentele delicioase.",
+      "viewMore": "Află mai multe",
+      "cataloguePrompt": "Doriți să descoperiți totul?",
+      "catalogueLink": "Accesați catalogul",
+      "categories": {
+        "bread": {
+          "title": "Pâine și baghete",
+          "description": "Bucurați-vă de pâine proaspătă, pregătită cu grijă în fiecare zi.",
+          "imageAlt": "Pâine artizanală și spice de grâu"
+        },
+        "viennoiseries": {
+          "title": "Produse de patiserie",
+          "description": "Delicii rumenite, perfecte la micul dejun sau la gustare.",
+          "imageAlt": "Croissante aurii, proaspăt scoase din cuptor"
+        },
+        "pastries": {
+          "title": "Prăjituri",
+          "description": "Creații delicioase pentru ocazii mici și mari.",
+          "imageAlt": "Prăjitură de ciocolată decorată cu cremă"
+        },
+        "sweetCreations": {
+          "title": "Creații delicioase",
+          "description": "Dulciuri originale care îi surprind pe iubitorii de deserturi.",
+          "imageAlt": "Desert înghețat acoperit cu sos de fructe"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Clienții au încredere în noi",
+      "title": "Recenziile clienților noștri",
+      "intro": "Cuvintele dumneavoastră sunt cea mai frumoasă răsplată.",
+      "ratingLabel": "5 din 5 stele",
+      "reviews": {
+        "review1": "O brutărie de cartier autentică, cu o măiestrie rară. Cei mai buni croasanți pe care i-am mâncat vreodată!",
+        "review2": "Pâinea rustică este excepțională. Se simt munca artizanală și maiaua naturală. O recomand cu drag.",
+        "review3": "Primire călduroasă și produse mereu proaspete. Tarta cu căpșuni de ziua mea a fost divină.",
+        "review4": "În fiecare îmbucătură regăsești gustul autentic al brutăriilor de odinioară. Vă mulțumesc pentru această calitate!",
+        "review5": "Produse de patiserie cu unt incomparabile. Personalul este minunat și foarte profesionist."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Vă întâmpinăm cu drag",
+      "title": "Informații practice",
+      "intro": "Ne găsiți în inima orașului Aulnay-sous-Bois. Vă așteptăm în magazin!",
+      "findUs": "Unde ne găsiți",
+      "contact": {
+        "address": "Adresă",
+        "viewDirections": "Vezi traseul",
+        "phone": "Telefon",
+        "callUs": "Sunați-ne",
+        "email": "E-mail",
+        "writeUs": "Scrieți-ne"
+      },
+      "hours": {
+        "title": "Program",
+        "status": "De luni până sâmbătă",
+        "days": {
+          "monday": "Luni",
+          "tuesday": "Marți",
+          "wednesday": "Miercuri",
+          "thursday": "Joi",
+          "friday": "Vineri",
+          "saturday": "Sâmbătă",
+          "sunday": "Duminică"
+        },
+        "open": "6:30–20:30",
+        "closed": "Închis"
+      }
+    },
+    "optionsPayments": {
+      "title": "Opțiuni de plată",
+      "available": "disponibile",
+      "cash": "Numerar",
+      "cheque": "Cec",
+      "contactless": "Plată fără contact",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Tichet de masă",
+      "visa": "VISA",
+      "restaurantCard": "Card pentru tichete de masă",
+      "debitCard": "Card de debit"
+    },
+    "contact": {
+      "title": "Formular de contact",
+      "fields": {
+        "name": "Nume",
+        "firstName": "Prenume",
+        "email": "Adresă de e-mail",
+        "reason": "Subiect",
+        "message": "Mesaj"
+      },
+      "submit": "Trimite",
+      "emailSubject": "Mesaj",
+      "validation": {
+        "required": "Vă rugăm să completați toate câmpurile.",
+        "invalidName": "Numele și prenumele nu pot conține caractere speciale.",
+        "invalidEmail": "Vă rugăm să introduceți o adresă de e-mail validă."
+      }
+    },
+    "footer": {
+      "tagline": "Brutărie · Patiserie · Cofetărie",
+      "socialLabel": "Rețele sociale",
+      "contactHeading": "Contactați-ne",
+      "servicesHeading": "Serviciile noastre",
+      "services": {
+        "takeaway": "La pachet",
+        "parking": "Parcare cu autoservire",
+        "accessibility": "Acces pentru persoanele cu mobilitate redusă",
+        "privateEvents": "Evenimente private",
+        "weddingReceptions": "Recepții de nuntă"
+      },
+      "paymentHeading": "Plată",
+      "payments": {
+        "cash": "Numerar",
+        "cheque": "Cec",
+        "contactless": "Fără contact",
+        "debitCard": "Card de debit"
+      },
+      "allRightsReserved": "Toate drepturile rezervate.",
+      "legalNavLabel": "Informații juridice",
+      "legalNotice": "Mențiuni legale",
+      "privacyLink": "Protecția datelor",
+      "backToTop": "Înapoi sus",
+      "legal": {
+        "nameForm": "Denumirea și forma juridică a companiei",
+        "phone": "Număr de telefon",
+        "email": "Adresă de e-mail",
+        "taxNumber": "Număr fiscal local",
+        "registrationAuthority": "Autoritatea de înregistrare",
+        "manager": "Responsabil",
+        "address": "Adresă",
+        "shareCapital": "Capital social"
+      },
+      "close": "Închide",
+      "privacy": {
+        "generalHeading": "Informații generale",
+        "generalText": "Acest site este administrat de Aux Délices De La Place, cu sediul la 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Franța. Pentru întrebări privind protecția datelor, ne puteți contacta la",
+        "verification": "Informațiile și datele prezentate pe acest site pot fi verificate direct la proprietarii unității.",
+        "dataHeading": "Date prelucrate",
+        "hostingData": "La accesarea site-ului, furnizorul de găzduire poate prelucra date tehnice necesare securității și funcționării serviciului, precum adresa IP, data și ora solicitării, browserul, sistemul de operare și paginile vizitate. Numele și datele de contact ale furnizorului de găzduire trebuie menționate în această declarație.",
+        "formData": "Dacă utilizați formularul de contact, informațiile introduse (nume, prenume, adresă de e-mail, motiv și mesaj) sunt incluse în adresa de compunere Gmail pentru pregătirea solicitării. Google primește aceste informații când se deschide această pagină, chiar dacă nu trimiteți mesajul. Dacă îl trimiteți, Google prelucrează mesajul și prin serviciul Gmail.",
+        "googlePrivacy": "Consultați politica de confidențialitate Google",
+        "dataUse": "Datele furnizate sunt utilizate pentru a răspunde solicitării și nu sunt păstrate mai mult decât este necesar, sub rezerva obligațiilor legale aplicabile.",
+        "cookiesHeading": "Cookie-uri și servicii de măsurare a audienței",
+        "cookiesServices": "În prezent, site-ul nu utilizează Adobe Analytics, Google Analytics sau Facebook Pixel și nu are un banner de consimțământ pentru cookie-uri. Încarcă fontul Pacifico din Google Fonts; această resursă externă poate primi date tehnice de conexiune, precum adresa IP.",
+        "cookiesBrowser": "Puteți configura browserul pentru a bloca sau șterge cookie-urile. Blocarea unor resurse externe poate modifica afișarea acestora.",
+        "rightsHeading": "Drepturile dumneavoastră",
+        "rightsText": "Conform RGPD, puteți solicita accesul la datele dumneavoastră, rectificarea sau ștergerea acestora, restricționarea prelucrării ori portabilitatea. Dacă prelucrarea se bazează pe consimțământ, îl puteți retrage oricând. De asemenea, vă puteți opune anumitor prelucrări și puteți depune o plângere la autoritatea de supraveghere competentă.",
+        "rightsContact": "Pentru a vă exercita drepturile sau pentru întrebări, contactați-ne la"
+      }
+    }
   }
 }

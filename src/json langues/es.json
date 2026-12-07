@@ -24,13 +24,193 @@
       "discoverProducts": "Descubre nuestros productos",
       "findUs": "Cómo llegar"
     },
-    "histoire": {},
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "histoire": {
+      "title": "Nuestra historia",
+      "imageAlt": "Fachada de la panadería Aux Délices De La Place",
+      "imageCaption": "La fachada de nuestra panadería",
+      "paragraph1": "A finales de noviembre de 2017, Rachid y Doriane abrieron su propia panadería en el número 3 de la place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Empezaron en un pequeño local con un equipo apasionado y decidido a ofrecer productos de calidad a sus clientes.",
+      "paragraph2": "Con los años, la panadería ha ofrecido una amplia variedad de productos, desde panes y bollería hasta pasteles y creaciones deliciosas. Cada producto se prepara con cuidado y con ingredientes frescos y de calidad para garantizar una experiencia de sabor excepcional.",
+      "paragraph3": "Descubre nuestra historia y nuestros productos, y déjate seducir por la pasión y el saber hacer artesanal que hay detrás de cada creación."
+    },
+    "services": {
+      "eyebrow": "A su servicio",
+      "title": "Nuestros servicios",
+      "intro": "Servicios pensados para recibirle con sencillez, acompañarle en el día a día y hacer inolvidables sus momentos especiales.",
+      "items": {
+        "takeaway": {
+          "title": "Para llevar",
+          "text": "Recoja panes, bollería y pasteles directamente en la tienda."
+        },
+        "parking": {
+          "title": "Aparcamiento",
+          "text": "El aparcamiento de autoservicio facilita su visita."
+        },
+        "accessibility": {
+          "title": "Accesibilidad",
+          "text": "Nuestro establecimiento recibe a personas con movilidad reducida."
+        },
+        "privateEvents": {
+          "title": "Eventos privados",
+          "text": "Nuestras deliciosas creaciones acompañan sus reuniones y celebraciones privadas."
+        },
+        "receptions": {
+          "title": "Celebraciones de boda",
+          "text": "Pasteles, dulces y tartas nupciales para su celebración."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Hecho con cariño",
+      "title": "Nuestros productos",
+      "intro": "Descubra las especialidades de la casa, preparadas para acompañar sus momentos más deliciosos.",
+      "viewMore": "Ver más",
+      "cataloguePrompt": "¿Quiere descubrirlo todo?",
+      "catalogueLink": "Ir al catálogo",
+      "categories": {
+        "bread": {
+          "title": "Panes y baguettes",
+          "description": "Disfrute del pan fresco, preparado con esmero cada día.",
+          "imageAlt": "Pan artesanal y espigas de trigo"
+        },
+        "viennoiseries": {
+          "title": "Bollería",
+          "description": "Delicias doradas para disfrutar en el desayuno o la merienda.",
+          "imageAlt": "Cruasanes dorados recién salidos del horno"
+        },
+        "pastries": {
+          "title": "Pastelería",
+          "description": "Creaciones deliciosas para cualquier ocasión, grande o pequeña.",
+          "imageAlt": "Pastel de chocolate decorado con crema"
+        },
+        "sweetCreations": {
+          "title": "Creaciones deliciosas",
+          "description": "Dulces originales para sorprender a los más golosos.",
+          "imageAlt": "Postre helado cubierto de coulis"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Confían en nosotros",
+      "title": "Opiniones de nuestros clientes",
+      "intro": "Sus palabras son nuestra mejor recompensa.",
+      "ratingLabel": "5 de 5 estrellas",
+      "reviews": {
+        "review1": "Una auténtica panadería de barrio con un saber hacer excepcional. ¡Los mejores cruasanes que he probado!",
+        "review2": "El pan de campo es excepcional. Se nota el trabajo artesanal y la masa madre natural. Muy recomendable.",
+        "review3": "Atención amable y productos siempre frescos. La tarta de fresas de mi cumpleaños estaba deliciosa.",
+        "review4": "Cada bocado tiene el sabor auténtico de las panaderías de antes. ¡Gracias por esta calidad!",
+        "review5": "Bollería de mantequilla incomparable. El personal es encantador y muy profesional."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Estamos aquí para recibirte",
+      "title": "Información práctica",
+      "intro": "Estamos en el corazón de Aulnay-sous-Bois. ¡Pásate por nuestra tienda!",
+      "findUs": "Cómo llegar",
+      "contact": {
+        "address": "Dirección",
+        "viewDirections": "Ver cómo llegar",
+        "phone": "Teléfono",
+        "callUs": "Llámanos",
+        "email": "Correo electrónico",
+        "writeUs": "Escríbenos"
+      },
+      "hours": {
+        "title": "Horario de apertura",
+        "status": "De lunes a sábado",
+        "days": {
+          "monday": "Lunes",
+          "tuesday": "Martes",
+          "wednesday": "Miércoles",
+          "thursday": "Jueves",
+          "friday": "Viernes",
+          "saturday": "Sábado",
+          "sunday": "Domingo"
+        },
+        "open": "6:30–20:30",
+        "closed": "Cerrado"
+      }
+    },
+    "optionsPayments": {
+      "title": "Opciones de pago",
+      "available": "disponibles",
+      "cash": "Efectivo",
+      "cheque": "Cheque",
+      "contactless": "Pago sin contacto",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Vale de comida",
+      "visa": "VISA",
+      "restaurantCard": "Tarjeta de vales de comida",
+      "debitCard": "Tarjeta de débito"
+    },
+    "contact": {
+      "title": "Formulario de contacto",
+      "fields": {
+        "name": "Apellido",
+        "firstName": "Nombre",
+        "email": "Correo electrónico",
+        "reason": "Asunto",
+        "message": "Mensaje"
+      },
+      "submit": "Enviar",
+      "emailSubject": "Mensaje",
+      "validation": {
+        "required": "Por favor, complete todos los campos.",
+        "invalidName": "No se permiten caracteres especiales en el nombre ni en los apellidos.",
+        "invalidEmail": "Por favor, introduzca una dirección de correo electrónico válida."
+      }
+    },
+    "footer": {
+      "tagline": "Panadería · Pastelería · Confitería",
+      "socialLabel": "Redes sociales",
+      "contactHeading": "Contacte con nosotros",
+      "servicesHeading": "Nuestros servicios",
+      "services": {
+        "takeaway": "Para llevar",
+        "parking": "Aparcamiento de autoservicio",
+        "accessibility": "Acceso para personas con movilidad reducida",
+        "privateEvents": "Eventos privados",
+        "weddingReceptions": "Celebraciones de bodas"
+      },
+      "paymentHeading": "Pago",
+      "payments": {
+        "cash": "Efectivo",
+        "cheque": "Cheque",
+        "contactless": "Pago sin contacto",
+        "debitCard": "Tarjeta de débito"
+      },
+      "allRightsReserved": "Todos los derechos reservados.",
+      "legalNavLabel": "Información legal",
+      "legalNotice": "Aviso legal",
+      "privacyLink": "Protección de datos",
+      "backToTop": "Volver arriba",
+      "legal": {
+        "nameForm": "Nombre y forma jurídica de la empresa",
+        "phone": "Número de teléfono",
+        "email": "Correo electrónico",
+        "taxNumber": "Número fiscal local",
+        "registrationAuthority": "Autoridad de registro",
+        "manager": "Responsable",
+        "address": "Dirección",
+        "shareCapital": "Capital social"
+      },
+      "close": "Cerrar",
+      "privacy": {
+        "generalHeading": "Información general",
+        "generalText": "Este sitio web está gestionado por Aux Délices De La Place, situada en 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francia. Si tiene preguntas sobre la protección de datos, puede escribirnos a",
+        "verification": "La información y los datos publicados en este sitio pueden verificarse directamente con los propietarios del establecimiento.",
+        "dataHeading": "Datos tratados",
+        "hostingData": "Al visitar el sitio, el proveedor de alojamiento puede tratar datos técnicos necesarios para la seguridad y el funcionamiento del servicio, como la dirección IP, la fecha y hora de la solicitud, el navegador, el sistema operativo y las páginas visitadas. En esta declaración deberán indicarse el nombre y los datos de contacto del proveedor de alojamiento.",
+        "formData": "Si utiliza el formulario de contacto, los datos que introduce (apellidos, nombre, correo electrónico, motivo y mensaje) se incluyen en la dirección de redacción de Gmail para preparar su solicitud. Google recibe estos datos cuando se abre esta página, aunque no envíe el mensaje. Si lo envía, Google también trata el mensaje mediante Gmail.",
+        "googlePrivacy": "Consultar la política de privacidad de Google",
+        "dataUse": "Los datos facilitados se utilizan para responder a su solicitud y no se conservan más tiempo del necesario, sin perjuicio de las obligaciones legales aplicables.",
+        "cookiesHeading": "Cookies y servicios de medición de audiencia",
+        "cookiesServices": "Actualmente, el sitio no utiliza Adobe Analytics, Google Analytics ni Facebook Pixel y no dispone de un aviso de consentimiento de cookies. Carga la fuente Pacifico desde Google Fonts; este recurso externo puede recibir datos técnicos de conexión, como su dirección IP.",
+        "cookiesBrowser": "Puede configurar su navegador para bloquear o eliminar las cookies. El bloqueo de algunos recursos externos puede afectar a su visualización.",
+        "rightsHeading": "Sus derechos",
+        "rightsText": "De conformidad con el RGPD, puede solicitar el acceso, la rectificación o la supresión de sus datos, la limitación de su tratamiento o su portabilidad. Si el tratamiento se basa en su consentimiento, puede retirarlo en cualquier momento. También puede oponerse a determinados tratamientos y presentar una reclamación ante la autoridad de control competente.",
+        "rightsContact": "Para ejercer sus derechos o plantear una pregunta, escríbanos a"
+      }
+    }
   }
 }
