@@ -24,7 +24,14 @@
       "discoverProducts": "Ürünlerimizi keşfedin",
       "findUs": "Bizi bulun"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "Hikâyemiz",
+      "imageAlt": "Aux Délices De La Place fırınının cephesi",
+      "imageCaption": "Fırınımızın cephesi",
+      "paragraph1": "Kasım 2017'nin sonunda Rachid ve Doriane, 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois adresinde kendi fırınlarını açtı. Müşterilerine kaliteli ürünler sunmaya kararlı, tutkulu bir ekiple küçük bir dükkânda işe başladılar.",
+      "paragraph2": "Yıllar içinde fırın; ekmek ve hamur işlerinden pastalara ve lezzetli özel ürünlere uzanan geniş bir ürün yelpazesi sundu. Her ürün, eşsiz bir lezzet deneyimi sunmak için taze ve kaliteli malzemelerle özenle hazırlanır.",
+      "paragraph3": "Hikâyemizi ve ürünlerimizi keşfedin; her ürünün ardındaki tutkuya ve ustalığa kendinizi bırakın."
+    },
     "services": {},
     "products": {},
     "testimonials": {},

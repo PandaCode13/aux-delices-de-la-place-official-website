@@ -24,7 +24,14 @@
       "discoverProducts": "Objevte naše produkty",
       "findUs": "Kde nás najdete"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "Náš příběh",
+      "imageAlt": "Fasáda pekárny Aux Délices De La Place",
+      "imageCaption": "Fasáda naší pekárny",
+      "paragraph1": "Na konci listopadu 2017 si Rachid a Doriane otevřeli vlastní pekárnu na adrese 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Začínali v malém provozu s nadšeným týmem odhodlaným nabízet zákazníkům kvalitní produkty.",
+      "paragraph2": "V průběhu let pekárna nabídla široký výběr produktů, od chleba a pečiva přes zákusky až po gurmánské speciality. Každý produkt se připravuje pečlivě z čerstvých a kvalitních surovin, aby přinesl výjimečný chuťový zážitek.",
+      "paragraph3": "Poznejte náš příběh i naše produkty a nechte se okouzlit vášní a řemeslným umem, které stojí za každým výtvorem."
+    },
     "services": {},
     "products": {},
     "testimonials": {},

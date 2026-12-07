@@ -24,7 +24,14 @@
       "discoverProducts": "Unsere Produkte entdecken",
       "findUs": "So finden Sie uns"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "Unsere Geschichte",
+      "imageAlt": "Fassade der Bäckerei Aux Délices De La Place",
+      "imageCaption": "Die Fassade unserer Bäckerei",
+      "paragraph1": "Ende November 2017 eröffneten Rachid und Doriane ihre eigene Bäckerei in der 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Sie begannen in einem kleinen Laden mit einem engagierten Team, das seinen Kundinnen und Kunden hochwertige Produkte anbieten wollte.",
+      "paragraph2": "Im Laufe der Jahre hat die Bäckerei ein vielfältiges Angebot entwickelt: von Brot und Feingebäck über Kuchen bis hin zu köstlichen Kreationen. Jedes Produkt wird sorgfältig aus frischen, hochwertigen Zutaten zubereitet und sorgt so für ein besonderes Geschmackserlebnis.",
+      "paragraph3": "Entdecken Sie unsere Geschichte und unsere Produkte und lassen Sie sich von der Leidenschaft und dem handwerklichen Können hinter jeder Kreation begeistern."
+    },
     "services": {},
     "products": {},
     "testimonials": {},

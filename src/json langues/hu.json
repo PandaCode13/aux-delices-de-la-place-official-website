@@ -24,7 +24,14 @@
       "discoverProducts": "Fedezze fel termékeinket",
       "findUs": "Így talál meg minket"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "Történetünk",
+      "imageAlt": "Az Aux Délices De La Place pékség homlokzata",
+      "imageCaption": "Pékségünk homlokzata",
+      "paragraph1": "2017. november végén Rachid és Doriane megnyitotta saját pékségét a 3 place Jean-Claude-Abrioux címen, 93600 Aulnay-sous-Bois-ban. Egy kis üzletben kezdték, lelkes csapattal, amely elkötelezte magát a minőségi termékek kínálata mellett.",
+      "paragraph2": "Az évek során a pékség széles választékot kínált: kenyereket és péksüteményeket, tortákat és ínyenc alkotásokat. Minden termék gondosan, friss és minőségi alapanyagokból készül a különleges ízélményért.",
+      "paragraph3": "Ismerje meg történetünket és termékeinket, és fedezze fel az egyes alkotások mögött rejlő szenvedélyt és kézműves tudást."
+    },
     "services": {},
     "products": {},
     "testimonials": {},

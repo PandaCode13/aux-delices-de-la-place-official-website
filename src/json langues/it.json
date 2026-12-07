@@ -24,7 +24,14 @@
       "discoverProducts": "Scopri i nostri prodotti",
       "findUs": "Dove trovarci"
     },
-    "histoire": {},
+    "histoire": {
+      "title": "La nostra storia",
+      "imageAlt": "La facciata della panetteria Aux Délices De La Place",
+      "imageCaption": "La facciata della nostra panetteria",
+      "paragraph1": "Alla fine di novembre 2017, Rachid e Doriane hanno aperto la loro panetteria al numero 3 di place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Hanno iniziato in un piccolo locale con un team appassionato, deciso a offrire prodotti di qualità ai propri clienti.",
+      "paragraph2": "Negli anni la panetteria ha proposto un'ampia gamma di prodotti, dal pane e dai prodotti da forno alla pasticceria e alle creazioni golose. Ogni prodotto è preparato con cura e ingredienti freschi e di qualità, per garantire un'esperienza di gusto eccezionale.",
+      "paragraph3": "Scoprite la nostra storia e i nostri prodotti e lasciatevi conquistare dalla passione e dalla maestria artigianale che si celano dietro ogni creazione."
+    },
     "services": {},
     "products": {},
     "testimonials": {},
