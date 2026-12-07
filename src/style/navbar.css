@@ -1,0 +1,27 @@
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 2.4vw, 34px);
+}
+
+.navigation a {
+  color: var(--creme);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.navigation a:hover {
+  color: var(--chene);
+}
+
+@media (max-width: 760px) {
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: 3px 0 5px;
+  }
+}
