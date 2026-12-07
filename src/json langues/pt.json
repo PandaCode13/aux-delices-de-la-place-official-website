@@ -32,12 +32,185 @@
       "paragraph2": "Ao longo dos anos, a padaria passou a oferecer uma vasta gama de produtos, desde pão e pastelaria a bolos e criações deliciosas. Cada produto é preparado com cuidado e ingredientes frescos e de qualidade, para garantir uma experiência de sabor excecional.",
       "paragraph3": "Venha conhecer a nossa história e os nossos produtos e deixe-se conquistar pela paixão e pelo saber-fazer artesanal por detrás de cada criação."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Ao seu serviço",
+      "title": "Os nossos serviços",
+      "intro": "Serviços pensados para o receber com simplicidade, acompanhá-lo no dia a dia e tornar os seus momentos especiais inesquecíveis.",
+      "items": {
+        "takeaway": {
+          "title": "Para levar",
+          "text": "Levante pão, pastelaria e bolos diretamente na nossa loja."
+        },
+        "parking": {
+          "title": "Estacionamento",
+          "text": "O estacionamento self-service facilita a sua visita."
+        },
+        "accessibility": {
+          "title": "Acessibilidade",
+          "text": "O nosso estabelecimento acolhe pessoas com mobilidade reduzida."
+        },
+        "privateEvents": {
+          "title": "Eventos privados",
+          "text": "As nossas criações deliciosas acompanham as suas reuniões e celebrações privadas."
+        },
+        "receptions": {
+          "title": "Receções de casamento",
+          "text": "Pastelaria, doces e bolos de casamento para a sua celebração."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Feito com carinho",
+      "title": "Os nossos produtos",
+      "intro": "Descubra as especialidades da casa, preparadas para acompanhar os seus momentos mais deliciosos.",
+      "viewMore": "Ver mais",
+      "cataloguePrompt": "Quer descobrir tudo?",
+      "catalogueLink": "Ir para o catálogo",
+      "categories": {
+        "bread": {
+          "title": "Pães e baguetes",
+          "description": "O prazer do pão fresco, preparado cuidadosamente todos os dias.",
+          "imageAlt": "Pão artesanal e espigas de trigo"
+        },
+        "viennoiseries": {
+          "title": "Pastelaria francesa",
+          "description": "Delícias douradas para saborear ao pequeno-almoço ou ao lanche.",
+          "imageAlt": "Croissants dourados acabados de sair do forno"
+        },
+        "pastries": {
+          "title": "Bolos e pastelaria",
+          "description": "Criações deliciosas para ocasiões pequenas e grandes.",
+          "imageAlt": "Bolo de chocolate decorado com creme"
+        },
+        "sweetCreations": {
+          "title": "Criações deliciosas",
+          "description": "Doces originais para surpreender os mais gulosos.",
+          "imageAlt": "Sobremesa gelada coberta com coulis"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Os nossos clientes confiam em nós",
+      "title": "Opiniões dos nossos clientes",
+      "intro": "As suas palavras são a nossa maior recompensa.",
+      "ratingLabel": "5 em 5 estrelas",
+      "reviews": {
+        "review1": "Uma verdadeira padaria de bairro com um saber-fazer raro. Os melhores croissants que já comi!",
+        "review2": "O pão rústico é excecional. Nota-se o trabalho artesanal e a massa-mãe natural. Recomendo vivamente.",
+        "review3": "Atendimento caloroso e produtos sempre frescos. A tarte de morango do meu aniversário estava divina.",
+        "review4": "Em cada dentada encontra-se o sabor autêntico das padarias de antigamente. Obrigado por esta qualidade!",
+        "review5": "Pastelaria de manteiga incomparável. O pessoal é adorável e muito profissional."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Estamos à sua espera",
+      "title": "Informações práticas",
+      "intro": "Visite-nos no coração de Aulnay-sous-Bois e passe pela nossa loja.",
+      "findUs": "Onde estamos",
+      "contact": {
+        "address": "Morada",
+        "viewDirections": "Ver percurso",
+        "phone": "Telefone",
+        "callUs": "Ligue-nos",
+        "email": "E-mail",
+        "writeUs": "Escreva-nos"
+      },
+      "hours": {
+        "title": "Horário de funcionamento",
+        "status": "De segunda-feira a sábado",
+        "days": {
+          "monday": "Segunda-feira",
+          "tuesday": "Terça-feira",
+          "wednesday": "Quarta-feira",
+          "thursday": "Quinta-feira",
+          "friday": "Sexta-feira",
+          "saturday": "Sábado",
+          "sunday": "Domingo"
+        },
+        "open": "6:30–20:30",
+        "closed": "Encerrado"
+      }
+    },
+    "optionsPayments": {
+      "title": "Opções de pagamento",
+      "available": "disponíveis",
+      "cash": "Dinheiro",
+      "cheque": "Cheque",
+      "contactless": "Pagamento sem contacto",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Vale de refeição",
+      "visa": "VISA",
+      "restaurantCard": "Cartão de refeição",
+      "debitCard": "Cartão de débito"
+    },
+    "contact": {
+      "title": "Formulário de contacto",
+      "fields": {
+        "name": "Apelido",
+        "firstName": "Nome próprio",
+        "email": "Endereço de e-mail",
+        "reason": "Assunto",
+        "message": "Mensagem"
+      },
+      "submit": "Enviar",
+      "emailSubject": "Mensagem",
+      "validation": {
+        "required": "Preencha todos os campos.",
+        "invalidName": "Não são permitidos caracteres especiais no nome ou no apelido.",
+        "invalidEmail": "Introduza um endereço de e-mail válido."
+      }
+    },
+    "footer": {
+      "tagline": "Padaria · Pastelaria · Confeitaria",
+      "socialLabel": "Redes sociais",
+      "contactHeading": "Contacte-nos",
+      "servicesHeading": "Os nossos serviços",
+      "services": {
+        "takeaway": "Para levar",
+        "parking": "Estacionamento self-service",
+        "accessibility": "Acesso para pessoas com mobilidade reduzida",
+        "privateEvents": "Eventos privados",
+        "weddingReceptions": "Receções de casamento"
+      },
+      "paymentHeading": "Pagamento",
+      "payments": {
+        "cash": "Dinheiro",
+        "cheque": "Cheque",
+        "contactless": "Sem contacto",
+        "debitCard": "Cartão de débito"
+      },
+      "allRightsReserved": "Todos os direitos reservados.",
+      "legalNavLabel": "Informações legais",
+      "legalNotice": "Aviso legal",
+      "privacyLink": "Proteção de dados",
+      "backToTop": "Voltar ao topo",
+      "legal": {
+        "nameForm": "Nome e forma jurídica da empresa",
+        "phone": "Número de telefone",
+        "email": "Endereço de e-mail",
+        "taxNumber": "Número fiscal local",
+        "registrationAuthority": "Autoridade de registo",
+        "manager": "Responsável",
+        "address": "Morada",
+        "shareCapital": "Capital social"
+      },
+      "close": "Fechar",
+      "privacy": {
+        "generalHeading": "Informações gerais",
+        "generalText": "Este site é gerido pela Aux Délices De La Place, situada em 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, França. Para questões relacionadas com a proteção de dados, pode contactar-nos através de",
+        "verification": "As informações e os dados apresentados neste site podem ser verificados diretamente junto dos proprietários do estabelecimento.",
+        "dataHeading": "Dados tratados",
+        "hostingData": "Ao visitar o site, o fornecedor de alojamento pode tratar dados técnicos necessários à segurança e ao funcionamento do serviço, como o endereço IP, a data e hora do pedido, o navegador, o sistema operativo e as páginas consultadas. O nome e os contactos do fornecedor de alojamento devem ser indicados nesta declaração.",
+        "formData": "Se utilizar o formulário de contacto, as informações introduzidas (apelido, nome próprio, endereço de e-mail, motivo e mensagem) são inseridas no endereço de composição do Gmail para preparar o pedido. A Google recebe estas informações quando esta página é aberta, mesmo que não envie a mensagem. Se a enviar, a Google também trata a mensagem através do Gmail.",
+        "googlePrivacy": "Consultar a política de privacidade da Google",
+        "dataUse": "Os dados fornecidos são utilizados para responder ao seu pedido e não são conservados por mais tempo do que o necessário, sem prejuízo das obrigações legais aplicáveis.",
+        "cookiesHeading": "Cookies e serviços de medição de audiência",
+        "cookiesServices": "Atualmente, o site não utiliza Adobe Analytics, Google Analytics nem Facebook Pixel e não dispõe de um aviso de consentimento de cookies. Carrega o tipo de letra Pacifico a partir do Google Fonts; este recurso externo pode receber dados técnicos de ligação, como o endereço IP.",
+        "cookiesBrowser": "Pode configurar o navegador para bloquear ou eliminar cookies. O bloqueio de alguns recursos externos pode alterar a sua apresentação.",
+        "rightsHeading": "Os seus direitos",
+        "rightsText": "Nos termos do RGPD, pode solicitar o acesso, a retificação ou o apagamento dos seus dados, a limitação do tratamento ou a portabilidade. Se o tratamento se basear no consentimento, pode retirá-lo a qualquer momento. Pode também opor-se a determinados tratamentos e apresentar uma reclamação à autoridade de controlo competente.",
+        "rightsContact": "Para exercer os seus direitos ou colocar uma questão, contacte-nos através de"
+      }
+    }
   }
 }

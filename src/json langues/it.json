@@ -32,12 +32,185 @@
       "paragraph2": "Negli anni la panetteria ha proposto un'ampia gamma di prodotti, dal pane e dai prodotti da forno alla pasticceria e alle creazioni golose. Ogni prodotto è preparato con cura e ingredienti freschi e di qualità, per garantire un'esperienza di gusto eccezionale.",
       "paragraph3": "Scoprite la nostra storia e i nostri prodotti e lasciatevi conquistare dalla passione e dalla maestria artigianale che si celano dietro ogni creazione."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Al vostro servizio",
+      "title": "I nostri servizi",
+      "intro": "Servizi pensati per accogliervi con semplicità, accompagnarvi ogni giorno e rendere indimenticabili le vostre occasioni speciali.",
+      "items": {
+        "takeaway": {
+          "title": "Da asporto",
+          "text": "Ritirate pane, prodotti da forno e pasticcini direttamente in negozio."
+        },
+        "parking": {
+          "title": "Parcheggio",
+          "text": "Il parcheggio self-service rende più semplice la vostra visita."
+        },
+        "accessibility": {
+          "title": "Accessibilità",
+          "text": "Il nostro locale accoglie le persone con mobilità ridotta."
+        },
+        "privateEvents": {
+          "title": "Eventi privati",
+          "text": "Le nostre deliziose creazioni accompagnano riunioni e momenti privati."
+        },
+        "receptions": {
+          "title": "Ricevimenti nuziali",
+          "text": "Pasticcini, dolci e torte nuziali per il vostro ricevimento."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Preparato con passione",
+      "title": "I nostri prodotti",
+      "intro": "Scoprite le specialità della casa, preparate per accompagnare ogni vostro momento goloso.",
+      "viewMore": "Scopri di più",
+      "cataloguePrompt": "Volete scoprire tutto?",
+      "catalogueLink": "Vai al catalogo",
+      "categories": {
+        "bread": {
+          "title": "Pane e baguette",
+          "description": "Il piacere del pane fresco, preparato con cura ogni giorno.",
+          "imageAlt": "Pane artigianale e spighe di grano"
+        },
+        "viennoiseries": {
+          "title": "Prodotti da forno",
+          "description": "Dolci dorati da gustare a colazione o a merenda.",
+          "imageAlt": "Croissant dorati appena sfornati"
+        },
+        "pastries": {
+          "title": "Pasticceria",
+          "description": "Creazioni golose per ogni occasione, piccola o grande.",
+          "imageAlt": "Torta al cioccolato decorata con crema"
+        },
+        "sweetCreations": {
+          "title": "Creazioni golose",
+          "description": "Dolci originali per sorprendere chi ama le bontà.",
+          "imageAlt": "Dessert gelato ricoperto di coulis"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "I nostri clienti si fidano di noi",
+      "title": "Recensioni dei clienti",
+      "intro": "Le vostre parole sono la nostra ricompensa più grande.",
+      "ratingLabel": "5 stelle su 5",
+      "reviews": {
+        "review1": "Una vera panetteria di quartiere con una rara maestria. I croissant più buoni che abbia mai mangiato!",
+        "review2": "Il pane di campagna è eccezionale. Si sentono il lavoro artigianale e il lievito naturale. Lo consiglio vivamente.",
+        "review3": "Accoglienza calorosa e prodotti sempre freschi. La crostata di fragole per il mio compleanno era divina.",
+        "review4": "In ogni morso ritrovo il gusto autentico delle panetterie di una volta. Grazie per questa qualità!",
+        "review5": "Prodotti da forno al burro senza paragoni. Il personale è adorabile e molto professionale."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Ti diamo il benvenuto",
+      "title": "Informazioni pratiche",
+      "intro": "Ci trovi nel cuore di Aulnay-sous-Bois: passa a trovarci in negozio.",
+      "findUs": "Dove siamo",
+      "contact": {
+        "address": "Indirizzo",
+        "viewDirections": "Visualizza il percorso",
+        "phone": "Telefono",
+        "callUs": "Chiamaci",
+        "email": "E-mail",
+        "writeUs": "Scrivici"
+      },
+      "hours": {
+        "title": "Orari di apertura",
+        "status": "Dal lunedì al sabato",
+        "days": {
+          "monday": "Lunedì",
+          "tuesday": "Martedì",
+          "wednesday": "Mercoledì",
+          "thursday": "Giovedì",
+          "friday": "Venerdì",
+          "saturday": "Sabato",
+          "sunday": "Domenica"
+        },
+        "open": "6:30–20:30",
+        "closed": "Chiuso"
+      }
+    },
+    "optionsPayments": {
+      "title": "Metodi di pagamento",
+      "available": "disponibili",
+      "cash": "Contanti",
+      "cheque": "Assegno",
+      "contactless": "Pagamento contactless",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Buono pasto",
+      "visa": "VISA",
+      "restaurantCard": "Carta buoni pasto",
+      "debitCard": "Carta di debito"
+    },
+    "contact": {
+      "title": "Modulo di contatto",
+      "fields": {
+        "name": "Cognome",
+        "firstName": "Nome",
+        "email": "Indirizzo e-mail",
+        "reason": "Oggetto",
+        "message": "Messaggio"
+      },
+      "submit": "Invia",
+      "emailSubject": "Messaggio",
+      "validation": {
+        "required": "Compilate tutti i campi.",
+        "invalidName": "Non sono ammessi caratteri speciali nel nome e nel cognome.",
+        "invalidEmail": "Inserite un indirizzo e-mail valido."
+      }
+    },
+    "footer": {
+      "tagline": "Panetteria · Pasticceria · Confetteria",
+      "socialLabel": "Social network",
+      "contactHeading": "Contattaci",
+      "servicesHeading": "I nostri servizi",
+      "services": {
+        "takeaway": "Da asporto",
+        "parking": "Parcheggio self-service",
+        "accessibility": "Accesso per persone con mobilità ridotta",
+        "privateEvents": "Eventi privati",
+        "weddingReceptions": "Ricevimenti di nozze"
+      },
+      "paymentHeading": "Pagamento",
+      "payments": {
+        "cash": "Contanti",
+        "cheque": "Assegno",
+        "contactless": "Senza contatto",
+        "debitCard": "Carta di debito"
+      },
+      "allRightsReserved": "Tutti i diritti riservati.",
+      "legalNavLabel": "Informazioni legali",
+      "legalNotice": "Note legali",
+      "privacyLink": "Protezione dei dati",
+      "backToTop": "Torna all’inizio",
+      "legal": {
+        "nameForm": "Nome e forma giuridica dell’impresa",
+        "phone": "Numero di telefono",
+        "email": "Indirizzo e-mail",
+        "taxNumber": "Numero fiscale locale",
+        "registrationAuthority": "Autorità di registrazione",
+        "manager": "Responsabile",
+        "address": "Indirizzo",
+        "shareCapital": "Capitale sociale"
+      },
+      "close": "Chiudi",
+      "privacy": {
+        "generalHeading": "Informazioni generali",
+        "generalText": "Questo sito è gestito da Aux Délices De La Place, situata al 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francia. Per qualsiasi domanda sulla protezione dei dati, puoi contattarci all’indirizzo",
+        "verification": "Le informazioni e i dati presentati su questo sito possono essere verificati direttamente presso i proprietari dell’attività.",
+        "dataHeading": "Dati trattati",
+        "hostingData": "Durante la consultazione del sito, il provider di hosting può trattare dati tecnici necessari alla sicurezza e al funzionamento del servizio, come l’indirizzo IP, la data e l’ora della richiesta, il browser, il sistema operativo e le pagine visitate. Il nome e i recapiti del provider di hosting devono essere specificati in questa informativa.",
+        "formData": "Se utilizzi il modulo di contatto, le informazioni inserite (cognome, nome, indirizzo e-mail, motivo e messaggio) vengono inserite nell’indirizzo di composizione di Gmail per preparare la richiesta. Google riceve queste informazioni all’apertura di questa pagina, anche se non invii il messaggio. Se lo invii, Google tratta il messaggio anche tramite Gmail.",
+        "googlePrivacy": "Consulta le norme sulla privacy di Google",
+        "dataUse": "I dati comunicati vengono utilizzati per rispondere alla richiesta e non vengono conservati oltre il tempo necessario, fatti salvi gli obblighi di legge applicabili.",
+        "cookiesHeading": "Cookie e servizi di misurazione del pubblico",
+        "cookiesServices": "Attualmente il sito non utilizza Adobe Analytics, Google Analytics o Facebook Pixel e non dispone di un banner per il consenso ai cookie. Carica il carattere Pacifico da Google Fonts; questa risorsa esterna può ricevere dati tecnici di connessione, come l’indirizzo IP.",
+        "cookiesBrowser": "Puoi configurare il browser per bloccare o eliminare i cookie. Il blocco di alcune risorse esterne può modificarne la visualizzazione.",
+        "rightsHeading": "I tuoi diritti",
+        "rightsText": "Ai sensi del GDPR, puoi richiedere l’accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione del trattamento o la portabilità. Se il trattamento si basa sul consenso, puoi revocarlo in qualsiasi momento. Puoi inoltre opporti a determinati trattamenti e presentare un reclamo all’autorità di controllo competente.",
+        "rightsContact": "Per esercitare i tuoi diritti o porre una domanda, contattaci all’indirizzo"
+      }
+    }
   }
 }

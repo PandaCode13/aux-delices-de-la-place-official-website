@@ -1,9 +1,12 @@
 import "../style/options-payments.css";
+import { useLanguage } from "../useLanguage.js";
 
 function OptionsPayments() {
+  const { language, translate } = useLanguage();
+
   const paymentOptions = [
     {
-      label: "Espèces",
+      key: "cash",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <path d="m8 39 22-13 25 14-22 13z" fill="currentColor" opacity=".65" />
@@ -14,7 +17,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "Chèque",
+      key: "cheque",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="7" y="27" width="49" height="29" rx="3" fill="currentColor" />
@@ -24,7 +27,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "Paiement sans contact",
+      key: "contactless",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <circle cx="32" cy="32" r="27" fill="currentColor" />
@@ -33,7 +36,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "MasterCard",
+      key: "mastercard",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="5" y="14" width="54" height="36" rx="5" fill="currentColor" opacity=".18" />
@@ -43,7 +46,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "Ticket Restaurant",
+      key: "restaurantVoucher",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="10" y="7" width="44" height="50" rx="3" fill="none" stroke="currentColor" strokeWidth="4" />
@@ -53,7 +56,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "VISA",
+      key: "visa",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="4" y="15" width="56" height="34" rx="9" fill="currentColor" />
@@ -62,7 +65,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "Carte ticket restaurant",
+      key: "restaurantCard",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="10" y="7" width="44" height="50" rx="3" fill="none" stroke="currentColor" strokeWidth="4" />
@@ -72,7 +75,7 @@ function OptionsPayments() {
       ),
     },
     {
-      label: "Carte de débit",
+      key: "debitCard",
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="6" y="13" width="52" height="38" rx="5" fill="none" stroke="currentColor" strokeWidth="4" />
@@ -84,19 +87,30 @@ function OptionsPayments() {
   ];
 
   return (
-    <section className="payment-options" id="payment" aria-labelledby="payment-options-title">
+    <section
+      className="payment-options"
+      id="payment"
+      aria-labelledby="payment-options-title"
+      dir={language === "ar" ? "rtl" : "ltr"}
+    >
       <header className="payment-options__header">
         <h2 className="payment-options__title" id="payment-options-title">
-          Options de paiement
-          <span>disponibles</span>
+          <span className="payment-options__title-text" data-i18n="optionsPayments.title">
+            {translate("optionsPayments.title")}
+          </span>
+          <span className="payment-options__available" data-i18n="optionsPayments.available">
+            {translate("optionsPayments.available")}
+          </span>
         </h2>
         <div className="payment-options__divider" aria-hidden="true" />
       </header>
       <ul className="payment-options__list">
-        {paymentOptions.map(({ label, icon }) => (
-          <li className="payment-options__item" key={label}>
+        {paymentOptions.map(({ key, icon }) => (
+          <li className="payment-options__item" key={key}>
             <span className="payment-options__icon">{icon}</span>
-            <span>{label}</span>
+            <span data-i18n={`optionsPayments.${key}`}>
+              {translate(`optionsPayments.${key}`)}
+            </span>
           </li>
         ))}
       </ul>

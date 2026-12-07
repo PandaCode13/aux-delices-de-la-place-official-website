@@ -32,12 +32,185 @@
       "paragraph2": "Z biegiem lat piekarnia rozwinęła szeroką ofertę: od pieczywa i wypieków po ciasta i pyszne słodkości. Każdy produkt jest starannie przygotowywany ze świeżych składników dobrej jakości, aby zapewnić wyjątkowe doznania smakowe.",
       "paragraph3": "Poznaj naszą historię i produkty oraz odkryj pasję i rzemieślniczy kunszt kryjące się za każdym wyrobem."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Do Państwa usług",
+      "title": "Nasze usługi",
+      "intro": "Usługi, dzięki którym serdecznie Państwa witamy, wspieramy na co dzień i pomagamy tworzyć niezapomniane chwile.",
+      "items": {
+        "takeaway": {
+          "title": "Na wynos",
+          "text": "Odbierz pieczywo, wypieki i ciasta bezpośrednio w naszym sklepie."
+        },
+        "parking": {
+          "title": "Parking",
+          "text": "Parking samoobsługowy ułatwia wizytę w naszej okolicy."
+        },
+        "accessibility": {
+          "title": "Dostępność",
+          "text": "Nasz lokal jest przystosowany do potrzeb osób o ograniczonej sprawności ruchowej."
+        },
+        "privateEvents": {
+          "title": "Imprezy prywatne",
+          "text": "Nasze pyszne wypieki uświetnią spotkania i prywatne uroczystości."
+        },
+        "receptions": {
+          "title": "Przyjęcia weselne",
+          "text": "Ciasta, słodkości i torty weselne na Państwa uroczystość."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Przygotowane z pasją",
+      "title": "Nasze produkty",
+      "intro": "Odkryj specjały naszego lokalu, przygotowane z myślą o wszystkich smakowitych chwilach.",
+      "viewMore": "Zobacz więcej",
+      "cataloguePrompt": "Chcesz odkryć wszystko?",
+      "catalogueLink": "Przejdź do katalogu",
+      "categories": {
+        "bread": {
+          "title": "Chleby i bagietki",
+          "description": "Świeże pieczywo, starannie przygotowywane każdego dnia.",
+          "imageAlt": "Rzemieślniczy chleb i kłosy pszenicy"
+        },
+        "viennoiseries": {
+          "title": "Francuskie wypieki",
+          "description": "Złociste przysmaki na śniadanie lub podwieczorek.",
+          "imageAlt": "Złociste croissanty prosto z pieca"
+        },
+        "pastries": {
+          "title": "Ciasta i desery",
+          "description": "Pyszne wypieki na małe i wielkie okazje.",
+          "imageAlt": "Ciasto czekoladowe udekorowane kremem"
+        },
+        "sweetCreations": {
+          "title": "Słodkie kreacje",
+          "description": "Oryginalne słodkości, które zaskoczą każdego łasucha.",
+          "imageAlt": "Mrożony deser polany owocowym coulis"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Klienci nam ufają",
+      "title": "Opinie naszych klientów",
+      "intro": "Państwa słowa są dla nas największą nagrodą.",
+      "ratingLabel": "5 na 5 gwiazdek",
+      "reviews": {
+        "review1": "Prawdziwa lokalna piekarnia z niezwykłym kunsztem. To najlepsze croissanty, jakie jadłam!",
+        "review2": "Chleb wiejski jest wyjątkowy. Czuć rzemieślniczą pracę i naturalny zakwas. Gorąco polecam.",
+        "review3": "Serdeczne przyjęcie i zawsze świeże produkty. Tarta truskawkowa na moje urodziny była przepyszna.",
+        "review4": "W każdym kęsie czuć autentyczny smak dawnych piekarni. Dziękuję za tę jakość!",
+        "review5": "Niezrównane maślane wypieki. Personel jest bardzo miły i profesjonalny."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Serdecznie zapraszamy",
+      "title": "Praktyczne informacje",
+      "intro": "Znajdziesz nas w samym sercu Aulnay-sous-Bois. Odwiedź nasz sklep!",
+      "findUs": "Jak do nas dotrzeć",
+      "contact": {
+        "address": "Adres",
+        "viewDirections": "Wyznacz trasę",
+        "phone": "Telefon",
+        "callUs": "Zadzwoń do nas",
+        "email": "E-mail",
+        "writeUs": "Napisz do nas"
+      },
+      "hours": {
+        "title": "Godziny otwarcia",
+        "status": "Od poniedziałku do soboty",
+        "days": {
+          "monday": "Poniedziałek",
+          "tuesday": "Wtorek",
+          "wednesday": "Środa",
+          "thursday": "Czwartek",
+          "friday": "Piątek",
+          "saturday": "Sobota",
+          "sunday": "Niedziela"
+        },
+        "open": "6:30–20:30",
+        "closed": "Zamknięte"
+      }
+    },
+    "optionsPayments": {
+      "title": "Metody płatności",
+      "available": "dostępne",
+      "cash": "Gotówka",
+      "cheque": "Czek",
+      "contactless": "Płatność zbliżeniowa",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Bon żywieniowy",
+      "visa": "VISA",
+      "restaurantCard": "Karta żywieniowa",
+      "debitCard": "Karta debetowa"
+    },
+    "contact": {
+      "title": "Formularz kontaktowy",
+      "fields": {
+        "name": "Nazwisko",
+        "firstName": "Imię",
+        "email": "Adres e-mail",
+        "reason": "Temat",
+        "message": "Wiadomość"
+      },
+      "submit": "Wyślij",
+      "emailSubject": "Wiadomość",
+      "validation": {
+        "required": "Proszę wypełnić wszystkie pola.",
+        "invalidName": "Imię i nazwisko nie mogą zawierać znaków specjalnych.",
+        "invalidEmail": "Proszę podać prawidłowy adres e-mail."
+      }
+    },
+    "footer": {
+      "tagline": "Piekarnia · Cukiernia · Wyroby cukiernicze",
+      "socialLabel": "Media społecznościowe",
+      "contactHeading": "Skontaktuj się z nami",
+      "servicesHeading": "Nasze usługi",
+      "services": {
+        "takeaway": "Na wynos",
+        "parking": "Parking samoobsługowy",
+        "accessibility": "Dostęp dla osób o ograniczonej mobilności",
+        "privateEvents": "Wydarzenia prywatne",
+        "weddingReceptions": "Przyjęcia weselne"
+      },
+      "paymentHeading": "Płatność",
+      "payments": {
+        "cash": "Gotówka",
+        "cheque": "Czek",
+        "contactless": "Płatność zbliżeniowa",
+        "debitCard": "Karta debetowa"
+      },
+      "allRightsReserved": "Wszelkie prawa zastrzeżone.",
+      "legalNavLabel": "Informacje prawne",
+      "legalNotice": "Informacje prawne",
+      "privacyLink": "Ochrona danych",
+      "backToTop": "Powrót na górę",
+      "legal": {
+        "nameForm": "Nazwa i forma prawna firmy",
+        "phone": "Numer telefonu",
+        "email": "Adres e-mail",
+        "taxNumber": "Lokalny numer podatkowy",
+        "registrationAuthority": "Organ rejestrowy",
+        "manager": "Osoba odpowiedzialna",
+        "address": "Adres",
+        "shareCapital": "Kapitał zakładowy"
+      },
+      "close": "Zamknij",
+      "privacy": {
+        "generalHeading": "Informacje ogólne",
+        "generalText": "Ta strona jest prowadzona przez Aux Délices De La Place z siedzibą pod adresem 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francja. W sprawach ochrony danych można skontaktować się z nami pod adresem",
+        "verification": "Informacje i dane przedstawione na tej stronie można zweryfikować bezpośrednio u właścicieli lokalu.",
+        "dataHeading": "Przetwarzane dane",
+        "hostingData": "Podczas korzystania ze strony dostawca hostingu może przetwarzać dane techniczne niezbędne do bezpieczeństwa i działania usługi, takie jak adres IP, data i godzina żądania, przeglądarka, system operacyjny i odwiedzane strony. Nazwę i dane kontaktowe dostawcy hostingu należy uzupełnić w niniejszej informacji.",
+        "formData": "Jeśli korzystasz z formularza kontaktowego, wprowadzone informacje (nazwisko, imię, adres e-mail, powód i wiadomość) są umieszczane w adresie tworzenia wiadomości Gmail, aby przygotować zapytanie. Google otrzymuje te dane po otwarciu tej strony, nawet jeśli nie wyślesz wiadomości. W przypadku jej wysłania Google przetwarza ją również w ramach usługi Gmail.",
+        "googlePrivacy": "Zobacz politykę prywatności Google",
+        "dataUse": "Przekazane dane są wykorzystywane do udzielenia odpowiedzi i nie są przechowywane dłużej, niż jest to konieczne, z uwzględnieniem obowiązujących wymogów prawnych.",
+        "cookiesHeading": "Pliki cookie i usługi pomiaru oglądalności",
+        "cookiesServices": "Strona obecnie nie korzysta z Adobe Analytics, Google Analytics ani Facebook Pixel i nie wyświetla banera zgody na pliki cookie. Ładuje czcionkę Pacifico z Google Fonts; ten zewnętrzny zasób może otrzymywać techniczne dane połączenia, takie jak adres IP.",
+        "cookiesBrowser": "Możesz skonfigurować przeglądarkę tak, aby blokowała lub usuwała pliki cookie. Zablokowanie niektórych zasobów zewnętrznych może zmienić sposób ich wyświetlania.",
+        "rightsHeading": "Twoje prawa",
+        "rightsText": "Zgodnie z RODO możesz zażądać dostępu do swoich danych, ich sprostowania lub usunięcia, ograniczenia przetwarzania albo przeniesienia. Jeśli przetwarzanie opiera się na zgodzie, możesz ją wycofać w dowolnym momencie. Możesz również sprzeciwić się określonym formom przetwarzania i złożyć skargę do właściwego organu nadzorczego.",
+        "rightsContact": "Aby skorzystać ze swoich praw lub zadać pytanie, skontaktuj się z nami pod adresem"
+      }
+    }
   }
 }

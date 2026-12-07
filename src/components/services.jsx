@@ -1,53 +1,63 @@
 import "../style/services.css";
+import { useLanguage } from "../useLanguage.js";
 
 function Services() {
+  const { language, translate } = useLanguage();
+
   const services = [
     {
-      title: "À emporter",
-      text: "Retirez vos pains, viennoiseries et pâtisseries directement en boutique.",
+      key: "takeaway",
       icon: "🥡",
     },
     {
-      title: "Parking",
-      text: "Un parking en libre-service facilite votre passage dans notre quartier.",
+      key: "parking",
       icon: "🅿️",
     },
     {
-      title: "Accessibilité PMR",
-      text: "Notre établissement accueille les personnes à mobilité réduite.",
+      key: "accessibility",
       icon: "♿",
     },
     {
-      title: "Événements privés",
-      text: "Un savoir-faire gourmand pour accompagner vos réunions et moments privés.",
+      key: "privateEvents",
       icon: "🎉",
     },
     {
-      title: "Réceptions",
-      text: "Pâtisseries, douceurs et pièces montées pour vos réceptions de mariage.",
+      key: "receptions",
       icon: "💍",
     },
   ];
 
   return (
-    <section className="services" id="services" aria-labelledby="services-title">
+    <section
+      className="services"
+      id="services"
+      aria-labelledby="services-title"
+      dir={language === "ar" ? "rtl" : "ltr"}
+    >
       <div className="services__header">
-        <p className="services__eyebrow">À votre service</p>
-        <h2 id="services-title">Nos services</h2>
-        <p className="services__intro">
-          Des services pensés pour vous accueillir simplement,
-          vous accompagner au quotidien et rendre vos événements mémorables.
+        <p className="services__eyebrow" data-i18n="services.eyebrow">
+          {translate("services.eyebrow")}
+        </p>
+        <h2 id="services-title" data-i18n="services.title">
+          {translate("services.title")}
+        </h2>
+        <p className="services__intro" data-i18n="services.intro">
+          {translate("services.intro")}
         </p>
       </div>
 
       <div className="services__grid">
-        {services.map((service) => (
-          <article className="service-card" key={service.title}>
+        {services.map(({ key, icon }) => (
+          <article className="service-card" key={key}>
             <div className="service-card__icon" aria-hidden="true">
-              <span>{service.icon}</span>
+              <span>{icon}</span>
             </div>
-            <h3>{service.title}</h3>
-            <p>{service.text}</p>
+            <h3 data-i18n={`services.items.${key}.title`}>
+              {translate(`services.items.${key}.title`)}
+            </h3>
+            <p data-i18n={`services.items.${key}.text`}>
+              {translate(`services.items.${key}.text`)}
+            </p>
           </article>
         ))}
       </div>

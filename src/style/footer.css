@@ -131,14 +131,14 @@
 .site-footer__list li,
 .site-footer__payment li {
   position: relative;
-  padding-left: 15px;
+  padding-inline-start: 15px;
 }
 
 .site-footer__list li::before,
 .site-footer__payment li::before {
   position: absolute;
   top: 0.65em;
-  left: 0;
+  inset-inline-start: 0;
   width: 5px;
   height: 5px;
   border: 1px solid var(--chene);
@@ -241,7 +241,8 @@
 }
 
 .legal-dialog__details dd {
-  margin: 0 0 0 32px;
+  margin: 0;
+  margin-inline-start: 32px;
   overflow-wrap: anywhere;
 }
 
@@ -313,7 +314,7 @@
 
 .privacy-dialog__verification {
   padding: 12px 14px;
-  border-left: 3px solid var(--chene);
+  border-inline-start: 3px solid var(--chene);
   background: rgb(164 119 79 / 10%);
   font-weight: 600;
 }
@@ -355,7 +356,7 @@
   }
 
   .legal-dialog__details dd {
-    margin-left: 16px;
+    margin-inline-start: 16px;
   }
 
   .privacy-dialog__content {

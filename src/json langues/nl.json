@@ -32,12 +32,185 @@
       "paragraph2": "In de loop der jaren is het assortiment uitgebreid: van brood en gebak tot taarten en heerlijke creaties. Elk product wordt zorgvuldig bereid met verse ingrediënten van goede kwaliteit, voor een bijzondere smaakervaring.",
       "paragraph3": "Ontdek ons verhaal en onze producten, en laat u verrassen door de passie en het vakmanschap achter elke creatie."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Tot uw dienst",
+      "title": "Onze diensten",
+      "intro": "Diensten waarmee we u gastvrij ontvangen, dagelijks voor u klaarstaan en uw bijzondere momenten onvergetelijk maken.",
+      "items": {
+        "takeaway": {
+          "title": "Afhalen",
+          "text": "Haal brood, banket en gebak rechtstreeks op in onze winkel."
+        },
+        "parking": {
+          "title": "Parkeren",
+          "text": "Parkeren op basis van zelfbediening maakt uw bezoek gemakkelijker."
+        },
+        "accessibility": {
+          "title": "Toegankelijkheid",
+          "text": "Onze winkel verwelkomt ook bezoekers met beperkte mobiliteit."
+        },
+        "privateEvents": {
+          "title": "Privé-evenementen",
+          "text": "Onze heerlijke creaties maken uw bijeenkomsten en privéfeesten extra bijzonder."
+        },
+        "receptions": {
+          "title": "Bruiloftsrecepties",
+          "text": "Gebak, zoete lekkernijen en bruidstaarten voor uw feest."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Met liefde gemaakt",
+      "title": "Onze producten",
+      "intro": "Ontdek onze specialiteiten, bereid voor al uw heerlijke momenten.",
+      "viewMore": "Meer bekijken",
+      "cataloguePrompt": "Wilt u alles ontdekken?",
+      "catalogueLink": "Naar de catalogus",
+      "categories": {
+        "bread": {
+          "title": "Brood en baguettes",
+          "description": "Geniet van vers brood, elke dag met zorg bereid.",
+          "imageAlt": "Ambachtelijk brood en tarwearen"
+        },
+        "viennoiseries": {
+          "title": "Franse broodjes",
+          "description": "Goudbruine lekkernijen voor het ontbijt of tussendoor.",
+          "imageAlt": "Goudbruine croissants, vers uit de oven"
+        },
+        "pastries": {
+          "title": "Gebak",
+          "description": "Heerlijke creaties voor kleine en grote gelegenheden.",
+          "imageAlt": "Chocoladetaart versierd met crème"
+        },
+        "sweetCreations": {
+          "title": "Heerlijke creaties",
+          "description": "Originele zoetigheden om fijnproevers te verrassen.",
+          "imageAlt": "Bevroren dessert met fruitcoulis"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Onze klanten vertrouwen op ons",
+      "title": "Klantbeoordelingen",
+      "intro": "Uw woorden zijn onze mooiste beloning.",
+      "ratingLabel": "5 van de 5 sterren",
+      "reviews": {
+        "review1": "Een echte buurtbakkerij met bijzonder vakmanschap. Dit zijn de lekkerste croissants die ik ooit heb gegeten!",
+        "review2": "Het boerenbrood is uitzonderlijk. Je proeft het ambachtelijke werk en het natuurlijke zuurdesem. Echt een aanrader.",
+        "review3": "Hartelijke ontvangst en altijd verse producten. De aardbeientaart voor mijn verjaardag was verrukkelijk.",
+        "review4": "In elke hap proef je de authentieke smaak van de bakkerijen van vroeger. Bedankt voor deze kwaliteit!",
+        "review5": "Ongeëvenaarde roombotergebakjes. Het personeel is ontzettend aardig en professioneel."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "We heten u van harte welkom",
+      "title": "Praktische informatie",
+      "intro": "U vindt ons in het hart van Aulnay-sous-Bois. Kom gerust langs in onze winkel.",
+      "findUs": "Zo vindt u ons",
+      "contact": {
+        "address": "Adres",
+        "viewDirections": "Route bekijken",
+        "phone": "Telefoon",
+        "callUs": "Bel ons",
+        "email": "E-mail",
+        "writeUs": "Schrijf ons"
+      },
+      "hours": {
+        "title": "Openingstijden",
+        "status": "Maandag tot en met zaterdag",
+        "days": {
+          "monday": "Maandag",
+          "tuesday": "Dinsdag",
+          "wednesday": "Woensdag",
+          "thursday": "Donderdag",
+          "friday": "Vrijdag",
+          "saturday": "Zaterdag",
+          "sunday": "Zondag"
+        },
+        "open": "6:30–20:30",
+        "closed": "Gesloten"
+      }
+    },
+    "optionsPayments": {
+      "title": "Betaalmethoden",
+      "available": "beschikbaar",
+      "cash": "Contant",
+      "cheque": "Cheque",
+      "contactless": "Contactloos betalen",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Maaltijdcheque",
+      "visa": "VISA",
+      "restaurantCard": "Maaltijdchequekaart",
+      "debitCard": "Betaalpas"
+    },
+    "contact": {
+      "title": "Contactformulier",
+      "fields": {
+        "name": "Achternaam",
+        "firstName": "Voornaam",
+        "email": "E-mailadres",
+        "reason": "Onderwerp",
+        "message": "Bericht"
+      },
+      "submit": "Verzenden",
+      "emailSubject": "Bericht",
+      "validation": {
+        "required": "Vul alle velden in.",
+        "invalidName": "Speciale tekens zijn niet toegestaan in de voor- en achternaam.",
+        "invalidEmail": "Vul een geldig e-mailadres in."
+      }
+    },
+    "footer": {
+      "tagline": "Bakkerij · Banketbakkerij · Zoetwaren",
+      "socialLabel": "Sociale media",
+      "contactHeading": "Neem contact op",
+      "servicesHeading": "Onze diensten",
+      "services": {
+        "takeaway": "Om mee te nemen",
+        "parking": "Zelfbedieningsparkeerplaats",
+        "accessibility": "Toegankelijk voor mensen met beperkte mobiliteit",
+        "privateEvents": "Privé-evenementen",
+        "weddingReceptions": "Bruiloftsrecepties"
+      },
+      "paymentHeading": "Betaling",
+      "payments": {
+        "cash": "Contant",
+        "cheque": "Cheque",
+        "contactless": "Contactloos",
+        "debitCard": "Betaalpas"
+      },
+      "allRightsReserved": "Alle rechten voorbehouden.",
+      "legalNavLabel": "Juridische informatie",
+      "legalNotice": "Juridische informatie",
+      "privacyLink": "Gegevensbescherming",
+      "backToTop": "Terug naar boven",
+      "legal": {
+        "nameForm": "Naam en rechtsvorm van het bedrijf",
+        "phone": "Telefoonnummer",
+        "email": "E-mailadres",
+        "taxNumber": "Lokaal belastingnummer",
+        "registrationAuthority": "Registratieautoriteit",
+        "manager": "Verantwoordelijke",
+        "address": "Adres",
+        "shareCapital": "Maatschappelijk kapitaal"
+      },
+      "close": "Sluiten",
+      "privacy": {
+        "generalHeading": "Algemene informatie",
+        "generalText": "Deze website wordt beheerd door Aux Délices De La Place, gevestigd aan 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Frankrijk. Voor vragen over gegevensbescherming kunt u contact met ons opnemen via",
+        "verification": "De informatie en gegevens op deze website kunnen rechtstreeks bij de eigenaren van de zaak worden gecontroleerd.",
+        "dataHeading": "Verwerkte gegevens",
+        "hostingData": "Bij een bezoek aan de website kan de hostingprovider technische gegevens verwerken die nodig zijn voor de beveiliging en werking van de dienst, zoals het IP-adres, de datum en tijd van het verzoek, de browser, het besturingssysteem en de bezochte pagina’s. De naam en contactgegevens van de hostingprovider moeten in deze verklaring worden vermeld.",
+        "formData": "Als u het contactformulier gebruikt, worden de ingevulde gegevens (achternaam, voornaam, e-mailadres, reden en bericht) in een Gmail-opsteladres geplaatst om uw verzoek voor te bereiden. Google ontvangt deze gegevens zodra deze pagina wordt geopend, ook als u het bericht niet verstuurt. Als u het bericht verstuurt, verwerkt Google het ook via Gmail.",
+        "googlePrivacy": "Bekijk het privacybeleid van Google",
+        "dataUse": "De verstrekte gegevens worden gebruikt om uw verzoek te beantwoorden en niet langer bewaard dan nodig is, met inachtneming van toepasselijke wettelijke verplichtingen.",
+        "cookiesHeading": "Cookies en diensten voor publieksmeting",
+        "cookiesServices": "Deze website gebruikt momenteel geen Adobe Analytics, Google Analytics of Facebook Pixel en heeft geen cookietoestemmingsbanner. Het lettertype Pacifico wordt geladen via Google Fonts; deze externe bron kan technische verbindingsgegevens ontvangen, zoals uw IP-adres.",
+        "cookiesBrowser": "U kunt uw browser instellen om cookies te blokkeren of te verwijderen. Het blokkeren van bepaalde externe bronnen kan de weergave ervan beïnvloeden.",
+        "rightsHeading": "Uw rechten",
+        "rightsText": "Op grond van de AVG kunt u verzoeken om inzage in, correctie of verwijdering van uw gegevens, beperking van de verwerking of overdraagbaarheid. Als de verwerking op uw toestemming berust, kunt u die op elk moment intrekken. U kunt ook bezwaar maken tegen bepaalde verwerkingen en een klacht indienen bij de bevoegde toezichthouder.",
+        "rightsContact": "Als u uw rechten wilt uitoefenen of een vraag heeft, kunt u contact opnemen via"
+      }
+    }
   }
 }

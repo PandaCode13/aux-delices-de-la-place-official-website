@@ -32,12 +32,185 @@
       "paragraph2": "V průběhu let pekárna nabídla široký výběr produktů, od chleba a pečiva přes zákusky až po gurmánské speciality. Každý produkt se připravuje pečlivě z čerstvých a kvalitních surovin, aby přinesl výjimečný chuťový zážitek.",
       "paragraph3": "Poznejte náš příběh i naše produkty a nechte se okouzlit vášní a řemeslným umem, které stojí za každým výtvorem."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Jsme tu pro vás",
+      "title": "Naše služby",
+      "intro": "Služby, díky kterým vás snadno přivítáme, pomáháme vám každý den a zpříjemníme vaše výjimečné chvíle.",
+      "items": {
+        "takeaway": {
+          "title": "S sebou",
+          "text": "Vyzvedněte si chléb, pečivo a zákusky přímo v prodejně."
+        },
+        "parking": {
+          "title": "Parkování",
+          "text": "Parkování s možností samoobsluhy vám usnadní návštěvu."
+        },
+        "accessibility": {
+          "title": "Bezbariérový přístup",
+          "text": "Vítáme také osoby se sníženou pohyblivostí."
+        },
+        "privateEvents": {
+          "title": "Soukromé akce",
+          "text": "Naše gurmánské speciality zpříjemní vaše schůzky i soukromé oslavy."
+        },
+        "receptions": {
+          "title": "Svatební hostiny",
+          "text": "Zákusky, sladkosti a dorty pro vaše svatební oslavy."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Připraveno s láskou",
+      "title": "Naše produkty",
+      "intro": "Objevte speciality našeho domu, připravené pro všechny vaše gurmánské chvíle.",
+      "viewMore": "Zjistit více",
+      "cataloguePrompt": "Chcete objevit úplně vše?",
+      "catalogueLink": "Přejít do katalogu",
+      "categories": {
+        "bread": {
+          "title": "Chléb a bagety",
+          "description": "Potěšení z čerstvého chleba, každý den pečlivě připraveného.",
+          "imageAlt": "Řemeslný chléb a klasy pšenice"
+        },
+        "viennoiseries": {
+          "title": "Jemné pečivo",
+          "description": "Zlatavé dobroty k snídani nebo odpolední svačině.",
+          "imageAlt": "Čerstvě vytažené zlatavé croissanty"
+        },
+        "pastries": {
+          "title": "Zákusky",
+          "description": "Lahodné výtvory pro malé i velké příležitosti.",
+          "imageAlt": "Čokoládový dort zdobený krémem"
+        },
+        "sweetCreations": {
+          "title": "Gurmánské speciality",
+          "description": "Originální sladkosti, které překvapí všechny milovníky dobrot.",
+          "imageAlt": "Mražený dezert přelitý ovocnou omáčkou"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Důvěřují nám",
+      "title": "Hodnocení našich zákazníků",
+      "intro": "Vaše slova jsou naší největší odměnou.",
+      "ratingLabel": "5 hvězdiček z 5",
+      "reviews": {
+        "review1": "Opravdová místní pekárna se vzácným řemeslným umem. Lepší croissanty jsem ještě nejedla!",
+        "review2": "Farmářský chléb je výjimečný. Je znát poctivá ruční práce i přírodní kvásek. Vřele doporučuji.",
+        "review3": "Vřelé přivítání a vždy čerstvé výrobky. Jahodový dort k narozeninám byl božský.",
+        "review4": "V každém soustu je cítit autentická chuť někdejších pekáren. Děkujeme za takovou kvalitu!",
+        "review5": "Máslové pečivo, kterému se nic nevyrovná. Personál je milý a velmi profesionální."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Rádi vás přivítáme",
+      "title": "Praktické informace",
+      "intro": "Najdete nás v srdci Aulnay-sous-Bois. Zastavte se u nás v prodejně.",
+      "findUs": "Kde nás najdete",
+      "contact": {
+        "address": "Adresa",
+        "viewDirections": "Zobrazit trasu",
+        "phone": "Telefon",
+        "callUs": "Zavolejte nám",
+        "email": "E-mail",
+        "writeUs": "Napište nám"
+      },
+      "hours": {
+        "title": "Otevírací doba",
+        "status": "Pondělí až sobota",
+        "days": {
+          "monday": "Pondělí",
+          "tuesday": "Úterý",
+          "wednesday": "Středa",
+          "thursday": "Čtvrtek",
+          "friday": "Pátek",
+          "saturday": "Sobota",
+          "sunday": "Neděle"
+        },
+        "open": "6:30–20:30",
+        "closed": "Zavřeno"
+      }
+    },
+    "optionsPayments": {
+      "title": "Možnosti platby",
+      "available": "k dispozici",
+      "cash": "Hotově",
+      "cheque": "Šek",
+      "contactless": "Bezkontaktní platba",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Stravenka",
+      "visa": "VISA",
+      "restaurantCard": "Stravenková karta",
+      "debitCard": "Debetní karta"
+    },
+    "contact": {
+      "title": "Kontaktní formulář",
+      "fields": {
+        "name": "Příjmení",
+        "firstName": "Jméno",
+        "email": "E-mail",
+        "reason": "Předmět",
+        "message": "Zpráva"
+      },
+      "submit": "Odeslat",
+      "emailSubject": "Zpráva",
+      "validation": {
+        "required": "Vyplňte prosím všechna pole.",
+        "invalidName": "Příjmení a jméno nesmí obsahovat speciální znaky.",
+        "invalidEmail": "Zadejte prosím platnou e-mailovou adresu."
+      }
+    },
+    "footer": {
+      "tagline": "Pekárna · Cukrářství · Cukrovinky",
+      "socialLabel": "Sociální sítě",
+      "contactHeading": "Kontaktujte nás",
+      "servicesHeading": "Naše služby",
+      "services": {
+        "takeaway": "S sebou",
+        "parking": "Samoobslužné parkoviště",
+        "accessibility": "Bezbariérový přístup",
+        "privateEvents": "Soukromé akce",
+        "weddingReceptions": "Svatební hostiny"
+      },
+      "paymentHeading": "Platba",
+      "payments": {
+        "cash": "Hotovost",
+        "cheque": "Šek",
+        "contactless": "Bezkontaktní platba",
+        "debitCard": "Debetní karta"
+      },
+      "allRightsReserved": "Všechna práva vyhrazena.",
+      "legalNavLabel": "Právní informace",
+      "legalNotice": "Právní informace",
+      "privacyLink": "Ochrana osobních údajů",
+      "backToTop": "Zpět nahoru",
+      "legal": {
+        "nameForm": "Název a právní forma společnosti",
+        "phone": "Telefonní číslo",
+        "email": "E-mailová adresa",
+        "taxNumber": "Místní daňové číslo",
+        "registrationAuthority": "Registrační úřad",
+        "manager": "Odpovědná osoba",
+        "address": "Adresa",
+        "shareCapital": "Základní kapitál"
+      },
+      "close": "Zavřít",
+      "privacy": {
+        "generalHeading": "Obecné informace",
+        "generalText": "Tento web provozuje společnost Aux Délices De La Place se sídlem na adrese 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francie. S dotazy ohledně ochrany osobních údajů se na nás můžete obrátit na adrese",
+        "verification": "Informace a údaje uvedené na tomto webu si lze ověřit přímo u majitelů provozovny.",
+        "dataHeading": "Zpracovávané údaje",
+        "hostingData": "Při návštěvě webu může poskytovatel hostingu zpracovávat technické údaje nezbytné pro bezpečnost a fungování služby, například IP adresu, datum a čas požadavku, prohlížeč, operační systém a navštívené stránky. Název a kontaktní údaje poskytovatele hostingu je třeba v tomto prohlášení doplnit.",
+        "formData": "Pokud použijete kontaktní formulář, zadané údaje (příjmení, jméno, e-mailová adresa, důvod a zpráva) se vloží do adresy pro vytvoření e-mailu v Gmailu, aby se připravil váš dotaz. Google tyto údaje obdrží při otevření této stránky, i když zprávu neodešlete. Pokud ji odešlete, Google ji dále zpracuje prostřednictvím služby Gmail.",
+        "googlePrivacy": "Zobrazit zásady ochrany soukromí společnosti Google",
+        "dataUse": "Poskytnuté údaje používáme k vyřízení vašeho dotazu a neuchováváme je déle, než je nezbytné, s výhradou příslušných zákonných povinností.",
+        "cookiesHeading": "Cookies a služby měření návštěvnosti",
+        "cookiesServices": "Web v současnosti nepoužívá Adobe Analytics, Google Analytics ani Facebook Pixel a nemá banner se souhlasem s cookies. Načítá písmo Pacifico ze služby Google Fonts; tento externí zdroj může získat technické údaje o připojení, například vaši IP adresu.",
+        "cookiesBrowser": "V prohlížeči můžete nastavit blokování nebo mazání cookies. Blokování některých externích zdrojů může ovlivnit jejich zobrazení.",
+        "rightsHeading": "Vaše práva",
+        "rightsText": "Podle GDPR můžete požádat o přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování nebo přenositelnost. Pokud je zpracování založeno na vašem souhlasu, můžete jej kdykoli odvolat. Můžete také vznést námitku proti některým způsobům zpracování a podat stížnost u příslušného dozorového úřadu.",
+        "rightsContact": "Chcete-li uplatnit svá práva nebo se na něco zeptat, kontaktujte nás na adrese"
+      }
+    }
   }
 }
