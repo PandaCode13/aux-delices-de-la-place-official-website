@@ -1,0 +1,30 @@
+{
+  "code": "sk",
+  "name": "Slovensky",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Hlavná navigácia",
+      "openMenu": "Otvoriť ponuku",
+      "closeMenu": "Zavrieť ponuku",
+      "home": "Domov",
+      "history": "História",
+      "services": "Služby",
+      "products": "Produkty",
+      "payment": "Platba",
+      "testimonials": "Recenzie zákazníkov",
+      "practicalInformation": "Praktické informácie",
+      "contact": "Kontakt",
+      "selectLanguage": "Vybrať jazyk"
+    },
+    "heroPage": {},
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

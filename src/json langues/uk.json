@@ -1,0 +1,30 @@
+{
+  "code": "uk",
+  "name": "Українська",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Головна навігація",
+      "openMenu": "Відкрити меню",
+      "closeMenu": "Закрити меню",
+      "home": "Головна",
+      "history": "Історія",
+      "services": "Послуги",
+      "products": "Продукція",
+      "payment": "Оплата",
+      "testimonials": "Відгуки клієнтів",
+      "practicalInformation": "Практична інформація",
+      "contact": "Контакти",
+      "selectLanguage": "Виберіть мову"
+    },
+    "heroPage": {},
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

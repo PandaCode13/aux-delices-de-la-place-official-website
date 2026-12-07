@@ -1,20 +1,30 @@
 import { useState } from "react";
 import "../style/header.css";
 import Nav from "./Navbar.jsx";
+import { useLanguage } from "../useLanguage.js";
 
 function Header() {
     const [menuOpen, setMenuOpen] = useState(false);
+    const { translate } = useLanguage();
 
     return (
         <header className="entete">
-            <a className="marque" href="#accueil" aria-label="Aux Délices De La Place">
+            <a
+                className="marque"
+                href="#accueil"
+                aria-label={translate("header.brand")}
+                data-i18n-aria-label="header.brand"
+            >
                 <span className="marque-symbole" aria-hidden="true">ADP</span>
-                <span className="marque-nom">Aux Délices<br />De La Place</span>
+                <span className="marque-nom" data-i18n="header.brand">
+                    {translate("header.brand")}
+                </span>
             </a>
             <button
                 className="menu-toggle"
                 type="button"
-                aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+                aria-label={translate(menuOpen ? "header.closeMenu" : "header.openMenu")}
+                data-i18n-aria-label={menuOpen ? "header.closeMenu" : "header.openMenu"}
                 aria-expanded={menuOpen}
                 aria-controls="navigation-principale"
                 onClick={() => setMenuOpen(!menuOpen)}

@@ -1,0 +1,30 @@
+{
+  "code": "es",
+  "name": "Español",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Navegación principal",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú",
+      "home": "Inicio",
+      "history": "Historia",
+      "services": "Servicios",
+      "products": "Productos",
+      "payment": "Pago",
+      "testimonials": "Opiniones de clientes",
+      "practicalInformation": "Información práctica",
+      "contact": "Contacto",
+      "selectLanguage": "Seleccionar idioma"
+    },
+    "heroPage": {},
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "code": "tr",
+  "name": "Türkçe",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Ana gezinme",
+      "openMenu": "Menüyü aç",
+      "closeMenu": "Menüyü kapat",
+      "home": "Ana Sayfa",
+      "history": "Hikâyemiz",
+      "services": "Hizmetler",
+      "products": "Ürünler",
+      "payment": "Ödeme",
+      "testimonials": "Müşteri yorumları",
+      "practicalInformation": "Pratik bilgiler",
+      "contact": "İletişim",
+      "selectLanguage": "Dil seçin"
+    },
+    "heroPage": {},
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}
