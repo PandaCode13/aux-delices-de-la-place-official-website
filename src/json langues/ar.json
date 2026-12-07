@@ -1,0 +1,36 @@
+{
+  "code": "ar",
+  "name": "العربية",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "التنقل الرئيسي",
+      "openMenu": "فتح القائمة",
+      "closeMenu": "إغلاق القائمة",
+      "home": "الرئيسية",
+      "history": "قصتنا",
+      "services": "خدماتنا",
+      "products": "منتجاتنا",
+      "payment": "طرق الدفع",
+      "testimonials": "آراء العملاء",
+      "practicalInformation": "معلومات عملية",
+      "contact": "اتصل بنا",
+      "selectLanguage": "اختر اللغة"
+    },
+    "heroPage": {
+      "eyebrow": "مخبزة · حلويات · سكاكر",
+      "title": "Aux Délices De La Place",
+      "description": "وجهة شهية في قلب أولني سو بوا",
+      "discoverProducts": "اكتشفوا منتجاتنا",
+      "findUs": "اعثروا علينا"
+    },
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

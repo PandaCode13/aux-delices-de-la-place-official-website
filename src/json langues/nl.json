@@ -17,7 +17,13 @@
       "contact": "Contact",
       "selectLanguage": "Taal kiezen"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Bakkerij · Banketbakkerij · Zoetwaren",
+      "title": "Aux Délices De La Place",
+      "description": "Een heerlijke plek in het hart van Aulnay-sous-Bois",
+      "discoverProducts": "Ontdek onze producten",
+      "findUs": "Zo vindt u ons"
+    },
     "histoire": {},
     "services": {},
     "products": {},

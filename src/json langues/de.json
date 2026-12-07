@@ -17,7 +17,13 @@
       "contact": "Kontakt",
       "selectLanguage": "Sprache auswählen"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Bäckerei · Konditorei · Süßwaren",
+      "title": "Aux Délices De La Place",
+      "description": "Ein Genussort im Herzen von Aulnay-sous-Bois",
+      "discoverProducts": "Unsere Produkte entdecken",
+      "findUs": "So finden Sie uns"
+    },
     "histoire": {},
     "services": {},
     "products": {},

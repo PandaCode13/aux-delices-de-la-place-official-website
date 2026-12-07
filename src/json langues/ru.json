@@ -17,7 +17,13 @@
       "contact": "Контакты",
       "selectLanguage": "Выберите язык"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Пекарня · Кондитерская · Сладости",
+      "title": "Aux Délices De La Place",
+      "description": "Вкусное место в самом сердце Ольне-су-Буа",
+      "discoverProducts": "Откройте для себя наши продукты",
+      "findUs": "Как нас найти"
+    },
     "histoire": {},
     "services": {},
     "products": {},

@@ -17,7 +17,13 @@
       "contact": "İletişim",
       "selectLanguage": "Dil seçin"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Fırın · Pastane · Şekerleme",
+      "title": "Aux Délices De La Place",
+      "description": "Aulnay-sous-Bois'un kalbinde lezzetli bir adres",
+      "discoverProducts": "Ürünlerimizi keşfedin",
+      "findUs": "Bizi bulun"
+    },
     "histoire": {},
     "services": {},
     "products": {},

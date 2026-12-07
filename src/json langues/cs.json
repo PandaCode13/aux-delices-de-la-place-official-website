@@ -17,7 +17,13 @@
       "contact": "Kontakt",
       "selectLanguage": "Vybrat jazyk"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Pekárna · Cukrářství · Cukrovinky",
+      "title": "Aux Délices De La Place",
+      "description": "Místo plné dobrot v srdci Aulnay-sous-Bois",
+      "discoverProducts": "Objevte naše produkty",
+      "findUs": "Kde nás najdete"
+    },
     "histoire": {},
     "services": {},
     "products": {},

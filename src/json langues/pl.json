@@ -17,7 +17,13 @@
       "contact": "Kontakt",
       "selectLanguage": "Wybierz język"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Piekarnia · Cukiernia · Słodycze",
+      "title": "Aux Délices De La Place",
+      "description": "Smaczne miejsce w sercu Aulnay-sous-Bois",
+      "discoverProducts": "Odkryj nasze produkty",
+      "findUs": "Znajdź nas"
+    },
     "histoire": {},
     "services": {},
     "products": {},

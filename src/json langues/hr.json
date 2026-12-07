@@ -17,7 +17,13 @@
       "contact": "Kontakt",
       "selectLanguage": "Odaberite jezik"
     },
-    "heroPage": {},
+    "heroPage": {
+      "eyebrow": "Pekarnica · Slastičarnica · Slatkiši",
+      "title": "Aux Délices De La Place",
+      "description": "Mjesto za uživanje u srcu Aulnay-sous-Boisa",
+      "discoverProducts": "Otkrijte naše proizvode",
+      "findUs": "Pronađite nas"
+    },
     "histoire": {},
     "services": {},
     "products": {},

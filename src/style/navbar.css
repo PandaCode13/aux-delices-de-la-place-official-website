@@ -136,6 +136,15 @@
   background: rgb(164 119 79 / 14%);
 }
 
+.entete[dir="rtl"] .navigation__language-options {
+  right: auto;
+  left: 0;
+}
+
+.entete[dir="rtl"] .navigation__language-option {
+  text-align: right;
+}
+
 @media (max-width: 1180px) {
   .navigation {
     position: absolute;
