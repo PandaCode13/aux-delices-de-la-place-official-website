@@ -4,7 +4,7 @@ import viennoiseriesImage from "../photos/Viennoiseries.jpg";
 import pastriesImage from "../photos/Patisseries.jpg";
 import treatsImage from "../photos/Gourmandises.jpg";
 
-const catalogueUrl = "/catalogue";
+const catalogueUrl = "./catalogue.jsx";
 
 const categories = [
   {
