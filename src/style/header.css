@@ -5,8 +5,8 @@
   min-height: 88px;
   align-items: center;
   justify-content: space-between;
-  gap: 32px;
-  padding: 16px clamp(20px, 7vw, 104px);
+  gap: var(--space-5);
+  padding: var(--space-3) var(--page-gutter);
   background: var(--noir);
   color: var(--creme);
 }
@@ -15,7 +15,7 @@
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
-  gap: 12px;
+  gap: var(--space-2);
   color: var(--creme);
   text-decoration: none;
 }
@@ -43,8 +43,7 @@
 @media (max-width: 760px) {
   .entete {
     flex-wrap: wrap;
-    gap: 16px;
-    padding: 16px 20px;
+    gap: var(--space-3);
   }
 }
 

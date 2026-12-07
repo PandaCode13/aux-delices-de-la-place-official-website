@@ -3,6 +3,7 @@ import Header from "./components/header";
 import HeroPage from "./components/hero-section.jsx";
 import Histoire from "./components/Histoire.jsx";
 import Services from "./components/services.jsx";
+import InfosPratiques from "./components/infos-pratiques.jsx";
 import Footer from "./components/footer.jsx";
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
       <HeroPage />
       <Histoire />
       <Services />
+      <InfosPratiques />
       <Footer />
     </div>
   );

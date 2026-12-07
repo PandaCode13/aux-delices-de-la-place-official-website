@@ -1,0 +1,218 @@
+.infos-pratiques {
+  position: relative;
+  overflow: hidden;
+  padding: var(--section-space) var(--page-gutter);
+  background:
+    radial-gradient(ellipse at 82% 12%, rgb(164 119 79 / 16%), transparent 34rem),
+    var(--noir);
+  color: var(--creme);
+}
+
+.infos-pratiques::before {
+  position: absolute;
+  top: 0;
+  left: var(--page-gutter);
+  width: 72px;
+  height: 2px;
+  background: var(--chene);
+  content: "";
+}
+
+.infos-pratiques__container {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+.infos-pratiques__header {
+  max-width: 660px;
+  margin: 0 auto var(--space-6);
+  text-align: center;
+}
+
+.infos-pratiques__eyebrow {
+  margin: 0 0 var(--space-2);
+  color: var(--chene);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.infos-pratiques__title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.infos-pratiques__title::after {
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin: var(--space-4) auto 0;
+  background: var(--chene);
+  content: "";
+}
+
+.infos-pratiques__intro {
+  margin: var(--space-4) 0 0;
+  color: rgb(245 241 231 / 70%);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.infos-pratiques__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: var(--space-4);
+}
+
+.infos-pratiques__panel {
+  padding: clamp(var(--space-4), 4vw, var(--space-6));
+  border: 1px solid rgb(245 241 231 / 14%);
+  background: rgb(245 241 231 / 3%);
+}
+
+.infos-pratiques__panel-title {
+  margin: 0;
+  color: var(--creme);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.infos-pratiques__contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  font-style: normal;
+}
+
+.infos-pratiques__contact {
+  display: flex;
+  min-width: 0;
+  min-height: 132px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 1px solid rgb(245 241 231 / 12%);
+  color: var(--creme);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.infos-pratiques__contact:first-child {
+  grid-column: 1 / -1;
+}
+
+.infos-pratiques__contact:hover {
+  border-color: rgb(164 119 79 / 70%);
+  background: rgb(164 119 79 / 8%);
+}
+
+.infos-pratiques__contact-label {
+  color: var(--chene);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.infos-pratiques__contact-action {
+  margin-top: auto;
+  color: rgb(245 241 231 / 58%);
+  font-size: 12px;
+}
+
+.infos-pratiques__hours-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.infos-pratiques__status {
+  padding: 6px 10px;
+  border: 1px solid rgb(164 119 79 / 45%);
+  border-radius: 999px;
+  color: var(--chene);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.infos-pratiques__hours {
+  margin: var(--space-4) 0 0;
+}
+
+.infos-pratiques__hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 12px 0;
+  border-bottom: 1px solid rgb(245 241 231 / 12%);
+  color: rgb(245 241 231 / 76%);
+  font-size: 14px;
+}
+
+.infos-pratiques__hours-row:last-child {
+  border-bottom: 0;
+}
+
+.infos-pratiques__hours-row dt {
+  font-weight: 400;
+}
+
+.infos-pratiques__hours-row dd {
+  margin: 0;
+  color: var(--creme);
+  text-align: right;
+}
+
+.infos-pratiques__hours-row dd.is-closed {
+  color: var(--chene);
+}
+
+@media (max-width: 760px) {
+  .infos-pratiques__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .infos-pratiques__header {
+    margin-bottom: var(--space-5);
+  }
+
+  .infos-pratiques__panel {
+    padding: var(--space-4);
+  }
+
+  .infos-pratiques__contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .infos-pratiques__contact:first-child {
+    grid-column: auto;
+  }
+
+  .infos-pratiques__contact {
+    min-height: 112px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .infos-pratiques__contact {
+    transition: none;
+  }
+}
