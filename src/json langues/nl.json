@@ -1,0 +1,30 @@
+{
+  "code": "nl",
+  "name": "Nederlands",
+  "translations": {
+    "header": {
+      "brand": "Aux Délices De La Place",
+      "navigationLabel": "Hoofdnavigatie",
+      "openMenu": "Menu openen",
+      "closeMenu": "Menu sluiten",
+      "home": "Home",
+      "history": "Geschiedenis",
+      "services": "Diensten",
+      "products": "Producten",
+      "payment": "Betalen",
+      "testimonials": "Klantbeoordelingen",
+      "practicalInformation": "Praktische informatie",
+      "contact": "Contact",
+      "selectLanguage": "Taal kiezen"
+    },
+    "heroPage": {},
+    "histoire": {},
+    "services": {},
+    "products": {},
+    "testimonials": {},
+    "infosPratiques": {},
+    "optionsPayments": {},
+    "contact": {},
+    "footer": {}
+  }
+}

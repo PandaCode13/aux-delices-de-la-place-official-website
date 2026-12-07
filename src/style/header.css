@@ -76,7 +76,7 @@
   transform: translateY(-7px) rotate(-45deg);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1180px) {
   .entete {
     min-height: 76px;
     gap: var(--space-3);
