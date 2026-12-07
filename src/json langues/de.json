@@ -32,12 +32,185 @@
       "paragraph2": "Im Laufe der Jahre hat die Bäckerei ein vielfältiges Angebot entwickelt: von Brot und Feingebäck über Kuchen bis hin zu köstlichen Kreationen. Jedes Produkt wird sorgfältig aus frischen, hochwertigen Zutaten zubereitet und sorgt so für ein besonderes Geschmackserlebnis.",
       "paragraph3": "Entdecken Sie unsere Geschichte und unsere Produkte und lassen Sie sich von der Leidenschaft und dem handwerklichen Können hinter jeder Kreation begeistern."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Wir sind für Sie da",
+      "title": "Unsere Services",
+      "intro": "Mit unseren Services heißen wir Sie herzlich willkommen, begleiten Sie im Alltag und machen Ihre besonderen Anlässe unvergesslich.",
+      "items": {
+        "takeaway": {
+          "title": "Zum Mitnehmen",
+          "text": "Holen Sie Brot, Feingebäck und Kuchen direkt bei uns ab."
+        },
+        "parking": {
+          "title": "Parkplätze",
+          "text": "Ein Parkplatz zur Selbstbedienung erleichtert Ihren Besuch."
+        },
+        "accessibility": {
+          "title": "Barrierefreiheit",
+          "text": "Unser Geschäft ist auch für Menschen mit eingeschränkter Mobilität zugänglich."
+        },
+        "privateEvents": {
+          "title": "Private Veranstaltungen",
+          "text": "Köstliche Kreationen für Ihre Treffen und privaten Feiern."
+        },
+        "receptions": {
+          "title": "Hochzeitsfeiern",
+          "text": "Kuchen, süße Köstlichkeiten und Hochzeitstorten für Ihre Feier."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Mit Liebe gemacht",
+      "title": "Unsere Produkte",
+      "intro": "Entdecken Sie unsere Spezialitäten, die Ihre genussvollen Momente begleiten.",
+      "viewMore": "Mehr erfahren",
+      "cataloguePrompt": "Möchten Sie alles entdecken?",
+      "catalogueLink": "Zum Katalog",
+      "categories": {
+        "bread": {
+          "title": "Brot und Baguettes",
+          "description": "Frisches Brot, jeden Tag sorgfältig für Sie zubereitet.",
+          "imageAlt": "Handwerklich gebackenes Brot und Weizenähren"
+        },
+        "viennoiseries": {
+          "title": "Feingebäck",
+          "description": "Goldbraune Köstlichkeiten zum Frühstück oder für zwischendurch.",
+          "imageAlt": "Frisch gebackene goldbraune Croissants"
+        },
+        "pastries": {
+          "title": "Konditorei",
+          "description": "Köstliche Kreationen für kleine und große Anlässe.",
+          "imageAlt": "Mit Creme verziertes Schokoladengebäck"
+        },
+        "sweetCreations": {
+          "title": "Köstliche Kreationen",
+          "description": "Besondere Süßigkeiten, die Genießer überraschen.",
+          "imageAlt": "Eisdessert mit Fruchtsoße"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Unsere Kunden vertrauen uns",
+      "title": "Kundenbewertungen",
+      "intro": "Ihre Worte sind unser schönster Lohn.",
+      "ratingLabel": "5 von 5 Sternen",
+      "reviews": {
+        "review1": "Eine echte Bäckerei um die Ecke mit seltenem handwerklichem Können. Die Croissants sind die besten, die ich je gegessen habe!",
+        "review2": "Das Bauernbrot ist außergewöhnlich. Man schmeckt die handwerkliche Arbeit und den Natursauerteig. Sehr zu empfehlen.",
+        "review3": "Herzlicher Empfang und immer frische Produkte. Die Erdbeertarte zu meinem Geburtstag war himmlisch.",
+        "review4": "Mit jedem Bissen schmeckt man die Authentizität der Bäckereien von früher. Danke für diese Qualität!",
+        "review5": "Buttergebäck, das seinesgleichen sucht. Das Personal ist reizend und sehr professionell."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Wir heißen Sie willkommen",
+      "title": "Praktische Informationen",
+      "intro": "Besuchen Sie uns im Herzen von Aulnay-sous-Bois in unserem Geschäft.",
+      "findUs": "So finden Sie uns",
+      "contact": {
+        "address": "Adresse",
+        "viewDirections": "Route anzeigen",
+        "phone": "Telefon",
+        "callUs": "Rufen Sie uns an",
+        "email": "E-Mail",
+        "writeUs": "Schreiben Sie uns"
+      },
+      "hours": {
+        "title": "Öffnungszeiten",
+        "status": "Montag bis Samstag",
+        "days": {
+          "monday": "Montag",
+          "tuesday": "Dienstag",
+          "wednesday": "Mittwoch",
+          "thursday": "Donnerstag",
+          "friday": "Freitag",
+          "saturday": "Samstag",
+          "sunday": "Sonntag"
+        },
+        "open": "6:30–20:30 Uhr",
+        "closed": "Geschlossen"
+      }
+    },
+    "optionsPayments": {
+      "title": "Zahlungsmöglichkeiten",
+      "available": "verfügbar",
+      "cash": "Bargeld",
+      "cheque": "Scheck",
+      "contactless": "Kontaktloses Bezahlen",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Essensgutschein",
+      "visa": "VISA",
+      "restaurantCard": "Restaurantkarte",
+      "debitCard": "Debitkarte"
+    },
+    "contact": {
+      "title": "Kontaktformular",
+      "fields": {
+        "name": "Nachname",
+        "firstName": "Vorname",
+        "email": "E-Mail-Adresse",
+        "reason": "Betreff",
+        "message": "Nachricht"
+      },
+      "submit": "Senden",
+      "emailSubject": "Nachricht",
+      "validation": {
+        "required": "Bitte füllen Sie alle Felder aus.",
+        "invalidName": "Sonderzeichen sind im Vor- und Nachnamen nicht erlaubt.",
+        "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+      }
+    },
+    "footer": {
+      "tagline": "Bäckerei · Konditorei · Süßwaren",
+      "socialLabel": "Soziale Medien",
+      "contactHeading": "Kontakt",
+      "servicesHeading": "Unsere Services",
+      "services": {
+        "takeaway": "Zum Mitnehmen",
+        "parking": "Parkplätze zur Selbstbedienung",
+        "accessibility": "Barrierefreier Zugang",
+        "privateEvents": "Private Veranstaltungen",
+        "weddingReceptions": "Hochzeitsfeiern"
+      },
+      "paymentHeading": "Zahlung",
+      "payments": {
+        "cash": "Bargeld",
+        "cheque": "Scheck",
+        "contactless": "Kontaktlos",
+        "debitCard": "Debitkarte"
+      },
+      "allRightsReserved": "Alle Rechte vorbehalten.",
+      "legalNavLabel": "Rechtliche Informationen",
+      "legalNotice": "Impressum",
+      "privacyLink": "Datenschutz",
+      "backToTop": "Nach oben",
+      "legal": {
+        "nameForm": "Name und Rechtsform des Unternehmens",
+        "phone": "Telefonnummer",
+        "email": "E-Mail-Adresse",
+        "taxNumber": "Lokale Steuernummer",
+        "registrationAuthority": "Registerbehörde",
+        "manager": "Verantwortliche Person",
+        "address": "Adresse",
+        "shareCapital": "Stammkapital"
+      },
+      "close": "Schließen",
+      "privacy": {
+        "generalHeading": "Allgemeine Informationen",
+        "generalText": "Diese Website wird von Aux Délices De La Place betrieben. Der Standort ist 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Frankreich. Bei Fragen zum Datenschutz erreichen Sie uns unter",
+        "verification": "Die auf dieser Website dargestellten Informationen und Angaben können direkt bei den Inhabern des Betriebs überprüft werden.",
+        "dataHeading": "Verarbeitete Daten",
+        "hostingData": "Beim Besuch der Website kann der Hostinganbieter technische Daten verarbeiten, die für Sicherheit und Betrieb erforderlich sind, etwa IP-Adresse, Datum und Uhrzeit der Anfrage, Browser, Betriebssystem und aufgerufene Seiten. Name und Kontaktdaten des Hostinganbieters müssen in dieser Erklärung ergänzt werden.",
+        "formData": "Wenn Sie das Kontaktformular verwenden, werden Ihre Eingaben (Nachname, Vorname, E-Mail-Adresse, Anliegen und Nachricht) in eine Gmail-Verfassen-Adresse eingefügt, um Ihre Anfrage vorzubereiten. Google erhält diese Daten, sobald sich diese Seite öffnet, auch wenn Sie die Nachricht nicht senden. Beim Versand verarbeitet Google die Nachricht außerdem über Gmail.",
+        "googlePrivacy": "Googles Datenschutzerklärung ansehen",
+        "dataUse": "Die übermittelten Daten werden zur Beantwortung Ihrer Anfrage verwendet und vorbehaltlich geltender gesetzlicher Pflichten nicht länger als nötig gespeichert.",
+        "cookiesHeading": "Cookies und Reichweitenmessung",
+        "cookiesServices": "Diese Website verwendet derzeit weder Adobe Analytics noch Google Analytics oder Facebook Pixel und verfügt über kein Cookie-Einwilligungsbanner. Die Schriftart Pacifico wird von Google Fonts geladen; diese externe Ressource kann technische Verbindungsdaten wie Ihre IP-Adresse erhalten.",
+        "cookiesBrowser": "Sie können Ihren Browser so einstellen, dass Cookies blockiert oder gelöscht werden. Das Blockieren bestimmter externer Ressourcen kann deren Darstellung beeinträchtigen.",
+        "rightsHeading": "Ihre Rechte",
+        "rightsText": "Nach der DSGVO können Sie Auskunft über Ihre Daten sowie deren Berichtigung, Löschung, Einschränkung der Verarbeitung oder Übertragbarkeit verlangen. Beruht die Verarbeitung auf Ihrer Einwilligung, können Sie diese jederzeit widerrufen. Außerdem können Sie bestimmten Verarbeitungen widersprechen und sich bei der zuständigen Aufsichtsbehörde beschweren.",
+        "rightsContact": "Um Ihre Rechte auszuüben oder eine Frage zu stellen, kontaktieren Sie uns unter"
+      }
+    }
   }
 }

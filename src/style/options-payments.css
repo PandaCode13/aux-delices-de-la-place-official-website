@@ -23,7 +23,7 @@
   line-height: 1.12;
 }
 
-.payment-options__title span {
+.payment-options__available {
   display: block;
   color: var(--sapin);
   font-family: "Pacifico", cursive;

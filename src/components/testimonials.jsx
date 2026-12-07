@@ -1,58 +1,64 @@
 import "../style/testimonials.css";
+import { useLanguage } from "../useLanguage.js";
 
 const testimonials = [
   {
     name: "Céline M.",
-    review:
-      "Une vraie boulangerie de quartier avec un savoir-faire rare. Les croissants sont les meilleurs que j’aie mangés !",
+    key: "review1",
   },
   {
     name: "Jean-Pierre R.",
-    review:
-      "Le pain de campagne est exceptionnel. On sent le travail artisanal et le levain naturel. Je recommande vivement.",
+    key: "review2",
   },
   {
     name: "Sofia B.",
-    review:
-      "Accueil chaleureux et produits toujours frais. La tarte aux fraises de mon anniversaire était divine.",
+    key: "review3",
   },
   {
     name: "Nathalie P.",
-    review:
-      "On retrouve dans chaque bouchée le goût authentique des boulangeries d’antan. Merci pour cette qualité !",
+    key: "review4",
   },
   {
     name: "Karim D.",
-    review:
-      "Des viennoiseries au beurre incomparables. Le personnel est adorable et très professionnel.",
+    key: "review5",
   },
 ];
 
 function Testimonials() {
+  const { language, translate } = useLanguage();
+
   return (
-    <section className="testimonials" id="avis" aria-labelledby="testimonials-title">
+    <section
+      className="testimonials"
+      id="avis"
+      aria-labelledby="testimonials-title"
+      dir={language === "ar" ? "rtl" : "ltr"}
+    >
       <header className="testimonials__header">
-        <p className="testimonials__eyebrow">Ils nous font confiance</p>
+        <p className="testimonials__eyebrow" data-i18n="testimonials.eyebrow">
+          {translate("testimonials.eyebrow")}
+        </p>
         <h2 className="testimonials__title" id="testimonials-title">
-          Avis de nos clients
+          <span data-i18n="testimonials.title">{translate("testimonials.title")}</span>
         </h2>
-        <p className="testimonials__intro">
-          Vos mots sont notre plus belle récompense.
+        <p className="testimonials__intro" data-i18n="testimonials.intro">
+          {translate("testimonials.intro")}
         </p>
       </header>
 
       <div className="testimonials__grid">
-        {testimonials.map(({ name, review }) => (
+        {testimonials.map(({ name, key }) => (
           <figure className="testimonial-card" key={name}>
             <div
               className="testimonial-card__rating"
               role="img"
-              aria-label="5 étoiles sur 5"
+              aria-label={translate("testimonials.ratingLabel")}
+              data-i18n-aria-label="testimonials.ratingLabel"
             >
               <span aria-hidden="true">★★★★★</span>
             </div>
             <blockquote className="testimonial-card__review">
-              “{review}”
+              “{translate(`testimonials.reviews.${key}`)}”
             </blockquote>
             <figcaption className="testimonial-card__name">{name}</figcaption>
           </figure>

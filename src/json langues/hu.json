@@ -32,12 +32,185 @@
       "paragraph2": "Az évek során a pékség széles választékot kínált: kenyereket és péksüteményeket, tortákat és ínyenc alkotásokat. Minden termék gondosan, friss és minőségi alapanyagokból készül a különleges ízélményért.",
       "paragraph3": "Ismerje meg történetünket és termékeinket, és fedezze fel az egyes alkotások mögött rejlő szenvedélyt és kézműves tudást."
     },
-    "services": {},
-    "products": {},
-    "testimonials": {},
-    "infosPratiques": {},
-    "optionsPayments": {},
-    "contact": {},
-    "footer": {}
+    "services": {
+      "eyebrow": "Az Önök szolgálatában",
+      "title": "Szolgáltatásaink",
+      "intro": "Szolgáltatások, amelyekkel örömmel fogadjuk, segítjük a mindennapokban, és emlékezetessé tesszük különleges alkalmait.",
+      "items": {
+        "takeaway": {
+          "title": "Elvitelre",
+          "text": "Kenyereit, péksüteményeit és süteményeit közvetlenül üzletünkben veheti át."
+        },
+        "parking": {
+          "title": "Parkolás",
+          "text": "Az önkiszolgáló parkoló megkönnyíti az üzlet felkeresését."
+        },
+        "accessibility": {
+          "title": "Akadálymentes hozzáférés",
+          "text": "Üzletünk mozgáskorlátozott vendégeket is fogad."
+        },
+        "privateEvents": {
+          "title": "Magánrendezvények",
+          "text": "Finom alkotásaink különlegessé teszik találkozóit és magáneseményeit."
+        },
+        "receptions": {
+          "title": "Esküvői fogadások",
+          "text": "Sütemények, édességek és esküvői torták az ünnepi alkalomra."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Szeretettel készítve",
+      "title": "Termékeink",
+      "intro": "Fedezze fel házi specialitásainkat, amelyek minden ínyenc pillanatot még különlegesebbé tesznek.",
+      "viewMore": "További információ",
+      "cataloguePrompt": "Szeretne mindent felfedezni?",
+      "catalogueLink": "Ugrás a katalógushoz",
+      "categories": {
+        "bread": {
+          "title": "Kenyerek és baguette-ek",
+          "description": "Friss kenyér, minden nap gondosan elkészítve.",
+          "imageAlt": "Kézműves kenyér és búzakalászok"
+        },
+        "viennoiseries": {
+          "title": "Péksütemények",
+          "description": "Aranybarnára sült finomságok reggelire vagy uzsonnára.",
+          "imageAlt": "Frissen sült, aranybarna croissant-ok"
+        },
+        "pastries": {
+          "title": "Sütemények",
+          "description": "Ínycsiklandó alkotások kis és nagy alkalmakra.",
+          "imageAlt": "Krémmel díszített csokoládétorta"
+        },
+        "sweetCreations": {
+          "title": "Édes alkotások",
+          "description": "Eredeti édességek, amelyek meglepik az édesszájúakat.",
+          "imageAlt": "Gyümölcsöntettel bevont fagylaltdesszert"
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Vásárlóink bíznak bennünk",
+      "title": "Vásárlóink véleménye",
+      "intro": "Kedves szavaik jelentik számunkra a legnagyobb jutalmat.",
+      "ratingLabel": "5 csillag az 5-ből",
+      "reviews": {
+        "review1": "Igazi környékbeli pékség ritka szakértelemmel. Ezek a legjobb croissant-ok, amelyeket valaha ettem!",
+        "review2": "A parasztkenyér kivételes. Érezni rajta a kézműves munkát és a természetes kovászt. Szívből ajánlom.",
+        "review3": "Kedves fogadtatás és mindig friss termékek. A születésnapi epertorta mennyei volt.",
+        "review4": "Minden falatban ott van a régi pékségek autentikus íze. Köszönöm ezt a minőséget!",
+        "review5": "Páratlan vajas péksütemények. A személyzet kedves és nagyon profi."
+      }
+    },
+    "infosPratiques": {
+      "eyebrow": "Szeretettel várjuk",
+      "title": "Gyakorlati információk",
+      "intro": "Aulnay-sous-Bois szívében talál minket. Térjen be üzletünkbe!",
+      "findUs": "Így talál meg minket",
+      "contact": {
+        "address": "Cím",
+        "viewDirections": "Útvonal megtekintése",
+        "phone": "Telefon",
+        "callUs": "Hívjon minket",
+        "email": "E-mail",
+        "writeUs": "Írjon nekünk"
+      },
+      "hours": {
+        "title": "Nyitvatartás",
+        "status": "Hétfőtől szombatig",
+        "days": {
+          "monday": "Hétfő",
+          "tuesday": "Kedd",
+          "wednesday": "Szerda",
+          "thursday": "Csütörtök",
+          "friday": "Péntek",
+          "saturday": "Szombat",
+          "sunday": "Vasárnap"
+        },
+        "open": "6:30–20:30",
+        "closed": "Zárva"
+      }
+    },
+    "optionsPayments": {
+      "title": "Fizetési lehetőségek",
+      "available": "elérhetők",
+      "cash": "Készpénz",
+      "cheque": "Csekk",
+      "contactless": "Érintés nélküli fizetés",
+      "mastercard": "Mastercard",
+      "restaurantVoucher": "Étkezési utalvány",
+      "visa": "VISA",
+      "restaurantCard": "Étkezési kártya",
+      "debitCard": "Betéti kártya"
+    },
+    "contact": {
+      "title": "Kapcsolatfelvételi űrlap",
+      "fields": {
+        "name": "Vezetéknév",
+        "firstName": "Keresztnév",
+        "email": "E-mail-cím",
+        "reason": "Tárgy",
+        "message": "Üzenet"
+      },
+      "submit": "Küldés",
+      "emailSubject": "Üzenet",
+      "validation": {
+        "required": "Kérjük, töltsön ki minden mezőt.",
+        "invalidName": "A vezetéknév és a keresztnév nem tartalmazhat különleges karaktereket.",
+        "invalidEmail": "Kérjük, adjon meg egy érvényes e-mail-címet."
+      }
+    },
+    "footer": {
+      "tagline": "Pékség · Cukrászda · Édességbolt",
+      "socialLabel": "Közösségi média",
+      "contactHeading": "Kapcsolat",
+      "servicesHeading": "Szolgáltatásaink",
+      "services": {
+        "takeaway": "Elvitelre",
+        "parking": "Önkiszolgáló parkoló",
+        "accessibility": "Akadálymentes hozzáférés",
+        "privateEvents": "Privát rendezvények",
+        "weddingReceptions": "Esküvői fogadások"
+      },
+      "paymentHeading": "Fizetés",
+      "payments": {
+        "cash": "Készpénz",
+        "cheque": "Csekk",
+        "contactless": "Érintésmentes fizetés",
+        "debitCard": "Bankkártya"
+      },
+      "allRightsReserved": "Minden jog fenntartva.",
+      "legalNavLabel": "Jogi információk",
+      "legalNotice": "Jogi nyilatkozat",
+      "privacyLink": "Adatvédelem",
+      "backToTop": "Vissza az oldal tetejére",
+      "legal": {
+        "nameForm": "A vállalkozás neve és jogi formája",
+        "phone": "Telefonszám",
+        "email": "E-mail-cím",
+        "taxNumber": "Helyi adószám",
+        "registrationAuthority": "Nyilvántartó hatóság",
+        "manager": "Felelős személy",
+        "address": "Cím",
+        "shareCapital": "Jegyzett tőke"
+      },
+      "close": "Bezárás",
+      "privacy": {
+        "generalHeading": "Általános információk",
+        "generalText": "A weboldalt az Aux Délices De La Place üzemelteti, címe: 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Franciaország. Adatvédelmi kérdéseivel az alábbi címen fordulhat hozzánk:",
+        "verification": "A weboldalon bemutatott információk és adatok közvetlenül az üzlet tulajdonosainál ellenőrizhetők.",
+        "dataHeading": "Kezelt adatok",
+        "hostingData": "A weboldal megtekintésekor a tárhelyszolgáltató a szolgáltatás biztonságához és működéséhez szükséges technikai adatokat kezelhet, például az IP-címet, a kérés dátumát és időpontját, a böngészőt, az operációs rendszert és a megtekintett oldalakat. A tárhelyszolgáltató nevét és elérhetőségeit ebben a tájékoztatóban kell megadni.",
+        "formData": "A kapcsolatfelvételi űrlap használatakor a megadott adatok (vezetéknév, keresztnév, e-mail-cím, tárgy és üzenet) a Gmail levélírási címébe kerülnek a megkeresés előkészítéséhez. A Google akkor kapja meg ezeket az adatokat, amikor ez az oldal megnyílik, akkor is, ha nem küldi el az üzenetet. Elküldés esetén a Google a Gmail szolgáltatásán keresztül is kezeli az üzenetet.",
+        "googlePrivacy": "A Google adatvédelmi irányelvei",
+        "dataUse": "A megadott adatokat a megkeresés megválaszolására használjuk, és a vonatkozó jogszabályi kötelezettségek kivételével csak a szükséges ideig őrizzük meg.",
+        "cookiesHeading": "Sütik és látogatottságmérő szolgáltatások",
+        "cookiesServices": "A weboldal jelenleg nem használ Adobe Analyticset, Google Analyticset vagy Facebook Pixelt, és nincs rajta sütihozzájárulási sáv. A Pacifico betűtípust a Google Fonts szolgáltatásból tölti be; ez a külső erőforrás technikai kapcsolati adatokat, például az IP-címet is megkaphatja.",
+        "cookiesBrowser": "Böngészőjét beállíthatja a sütik blokkolására vagy törlésére. Egyes külső erőforrások blokkolása módosíthatja azok megjelenését.",
+        "rightsHeading": "Az Ön jogai",
+        "rightsText": "A GDPR alapján kérheti adataihoz való hozzáférést, azok helyesbítését vagy törlését, kezelésük korlátozását vagy hordozhatóságát. Ha az adatkezelés hozzájáruláson alapul, azt bármikor visszavonhatja. Bizonyos adatkezelések ellen tiltakozhat, és panaszt nyújthat be az illetékes felügyeleti hatósághoz.",
+        "rightsContact": "Jogai gyakorlásához vagy kérdés esetén írjon nekünk az alábbi címre:"
+      }
+    }
   }
 }
