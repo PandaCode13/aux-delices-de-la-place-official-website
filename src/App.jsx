@@ -6,6 +6,8 @@ import Services from "./components/services.jsx";
 import InfosPratiques from "./components/infos-pratiques.jsx";
 import Products from "./components/products.jsx";
 import Testimonials from "./components/testimonials.jsx";
+import Contact from "./components/Contact.jsx";
+import OptionsPayments from "./components/options-payments.jsx";
 import Footer from "./components/footer.jsx";
 
 function App() {
@@ -18,6 +20,8 @@ function App() {
       <Products />
       <Testimonials />
       <InfosPratiques />
+      <OptionsPayments />
+      <Contact />
       <Footer />
     </div>
   );
