@@ -1,13 +1,13 @@
 .histoire {
   position: relative;
-  padding: clamp(72px, 10vw, 128px) 24px;
+  padding: var(--section-space) var(--page-gutter);
   background:
     linear-gradient(180deg, rgb(164 119 79 / 9%), transparent 220px),
     var(--creme);
 }
 
 .histoire h2 {
-  margin: 0 auto 40px;
+  margin: 0 auto var(--space-5);
   color: var(--noir);
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(32px, 5vw, 52px);
@@ -22,7 +22,7 @@
   display: block;
   width: 64px;
   height: 2px;
-  margin: 20px auto 0;
+  margin: var(--space-4) auto 0;
   background: var(--chene);
   content: "";
 }
@@ -31,7 +31,7 @@
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
-  gap: clamp(32px, 6vw, 72px);
+  gap: clamp(var(--space-5), 5vw, var(--space-6));
   max-width: 1120px;
   margin: 0 auto;
 }
@@ -50,7 +50,7 @@
 }
 
 .histoire__figure figcaption {
-  margin-top: 12px;
+  margin-top: var(--space-2);
   color: var(--sapin);
   font-size: 14px;
   text-align: center;
@@ -58,7 +58,7 @@
 
 .histoire__text p {
   max-width: none;
-  margin: 0 0 16px;
+  margin: 0 0 var(--space-3);
   color: var(--noir);
   font-size: clamp(15px, 1.4vw, 16px);
   line-height: 1.7;
@@ -71,7 +71,7 @@
 @media (max-width: 760px) {
   .histoire__content {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: var(--space-5);
     max-width: 640px;
   }
 }
