@@ -5,6 +5,7 @@ import Histoire from "./components/Histoire.jsx";
 import Services from "./components/services.jsx";
 import InfosPratiques from "./components/infos-pratiques.jsx";
 import Products from "./components/products.jsx";
+import Testimonials from "./components/testimonials.jsx";
 import Footer from "./components/footer.jsx";
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <Histoire />
       <Services />
       <Products />
+      <Testimonials />
       <InfosPratiques />
       <Footer />
     </div>
