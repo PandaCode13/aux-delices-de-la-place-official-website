@@ -19,10 +19,10 @@ function App() {
         <HeroPage />
         <Histoire />
         <Services />
+        <OptionsPayments />
         <Products />
         <Testimonials />
         <InfosPratiques />
-        <OptionsPayments />
         <Contact />
         <Footer />
       </div>
