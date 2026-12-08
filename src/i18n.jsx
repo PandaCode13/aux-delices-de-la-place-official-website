@@ -1,10 +1,26 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
 import { LanguageContext } from "./LanguageContext.js";
 import { languageResources } from "./languageResources.js";
 
-function getInitialLanguage() {
+function getLanguageSnapshot() {
+  if (typeof window === "undefined") {
+    return "fr";
+  }
+
   const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
-  return requestedLanguage && languageResources[requestedLanguage] ? requestedLanguage : "fr";
+  return requestedLanguage && Object.prototype.hasOwnProperty.call(languageResources, requestedLanguage)
+    ? requestedLanguage
+    : "fr";
+}
+
+function subscribeToLanguage(callback) {
+  window.addEventListener("languagechange", callback);
+  window.addEventListener("popstate", callback);
+
+  return () => {
+    window.removeEventListener("languagechange", callback);
+    window.removeEventListener("popstate", callback);
+  };
 }
 
 function readTranslation(language, key) {
@@ -18,14 +34,16 @@ function readTranslation(language, key) {
 }
 
 export function LanguageProvider({ children }) {
-  const [language, setLanguageState] = useState(getInitialLanguage);
+  const language = useSyncExternalStore(
+    subscribeToLanguage,
+    getLanguageSnapshot,
+    () => "fr",
+  );
 
   const changeLanguage = useCallback((nextLanguage) => {
     if (!Object.prototype.hasOwnProperty.call(languageResources, nextLanguage)) {
       return;
     }
-
-    setLanguageState(nextLanguage);
 
     const url = new URL(window.location.href);
     url.searchParams.set("lang", nextLanguage);
@@ -34,6 +52,7 @@ export function LanguageProvider({ children }) {
       "",
       `${url.pathname}${url.search}${url.hash}`,
     );
+    window.dispatchEvent(new Event("languagechange"));
   }, []);
 
   const translate = useCallback((key) => {
