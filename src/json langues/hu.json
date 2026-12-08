@@ -28,7 +28,7 @@
       "title": "Történetünk",
       "imageAlt": "Az Aux Délices De La Place pékség homlokzata",
       "imageCaption": "Pékségünk homlokzata",
-      "paragraph1": "2017. november végén Rachid és Doriane megnyitotta saját pékségét a 3 place Jean-Claude-Abrioux címen, 93600 Aulnay-sous-Bois-ban. Egy kis üzletben kezdték, lelkes csapattal, amely elkötelezte magát a minőségi termékek kínálata mellett.",
+      "paragraph1": "A pékség a 3 place Jean-Claude-Abrioux címen, 93600 Aulnay-sous-Bois-ban található, és minőségi termékeket kínál barátságos, helyi környezetben.",
       "paragraph2": "Az évek során a pékség széles választékot kínált: kenyereket és péksüteményeket, tortákat és ínyenc alkotásokat. Minden termék gondosan, friss és minőségi alapanyagokból készül a különleges ízélményért.",
       "paragraph3": "Ismerje meg történetünket és termékeinket, és fedezze fel az egyes alkotások mögött rejlő szenvedélyt és kézműves tudást."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Vásárlóink bíznak bennünk",
       "title": "Vásárlóink véleménye",
-      "intro": "Kedves szavaik jelentik számunkra a legnagyobb jutalmat.",
+      "intro": "Olvassa el a pékség Google-profilján közzétett értékeléseket.",
       "ratingLabel": "5 csillag az 5-ből",
       "reviews": {
         "review1": "Igazi környékbeli pékség ritka szakértelemmel. Ezek a legjobb croissant-ok, amelyeket valaha ettem!",
@@ -100,7 +100,9 @@
         "review3": "Kedves fogadtatás és mindig friss termékek. A születésnapi epertorta mennyei volt.",
         "review4": "Minden falatban ott van a régi pékségek autentikus íze. Köszönöm ezt a minőséget!",
         "review5": "Páratlan vajas péksütemények. A személyzet kedves és nagyon profi."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 Google-értékelés",
+      "googleLink": "Google-értékelések megtekintése"
     },
     "infosPratiques": {
       "eyebrow": "Szeretettel várjuk",
@@ -188,11 +190,13 @@
         "nameForm": "A vállalkozás neve és jogi formája",
         "phone": "Telefonszám",
         "email": "E-mail-cím",
-        "taxNumber": "Helyi adószám",
+        "taxNumber": "Közösségi adószám",
         "registrationAuthority": "Nyilvántartó hatóság",
         "manager": "Felelős személy",
         "address": "Cím",
-        "shareCapital": "Jegyzett tőke"
+        "shareCapital": "Jegyzett tőke",
+        "siren": "SIREN",
+        "hosting": "Tárhelyszolgáltató"
       },
       "close": "Bezárás",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "A weboldalt az Aux Délices De La Place üzemelteti, címe: 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Franciaország. Adatvédelmi kérdéseivel az alábbi címen fordulhat hozzánk:",
         "verification": "A weboldalon bemutatott információk és adatok közvetlenül az üzlet tulajdonosainál ellenőrizhetők.",
         "dataHeading": "Kezelt adatok",
-        "hostingData": "A weboldal megtekintésekor a tárhelyszolgáltató a szolgáltatás biztonságához és működéséhez szükséges technikai adatokat kezelhet, például az IP-címet, a kérés dátumát és időpontját, a böngészőt, az operációs rendszert és a megtekintett oldalakat. A tárhelyszolgáltató nevét és elérhetőségeit ebben a tájékoztatóban kell megadni.",
+        "hostingData": "A weboldalt a Render üzemelteti. A tárhelyszolgáltató a látogatás során a szolgáltatás biztonságához és működéséhez szükséges technikai adatokat kezelhet, például az IP-címet, a kérés dátumát és időpontját, a böngészőt, az operációs rendszert és a megtekintett oldalakat.",
         "formData": "A kapcsolatfelvételi űrlap használatakor a megadott adatok (vezetéknév, keresztnév, e-mail-cím, tárgy és üzenet) a Gmail levélírási címébe kerülnek a megkeresés előkészítéséhez. A Google akkor kapja meg ezeket az adatokat, amikor ez az oldal megnyílik, akkor is, ha nem küldi el az üzenetet. Elküldés esetén a Google a Gmail szolgáltatásán keresztül is kezeli az üzenetet.",
         "googlePrivacy": "A Google adatvédelmi irányelvei",
         "dataUse": "A megadott adatokat a megkeresés megválaszolására használjuk, és a vonatkozó jogszabályi kötelezettségek kivételével csak a szükséges ideig őrizzük meg.",
         "cookiesHeading": "Sütik és látogatottságmérő szolgáltatások",
-        "cookiesServices": "A weboldal jelenleg nem használ Adobe Analyticset, Google Analyticset vagy Facebook Pixelt, és nincs rajta sütihozzájárulási sáv. A Pacifico betűtípust a Google Fonts szolgáltatásból tölti be; ez a külső erőforrás technikai kapcsolati adatokat, például az IP-címet is megkaphatja.",
+        "cookiesServices": "A weboldal jelenleg nem használ Adobe Analyticset, Google Analyticset vagy Facebook Pixelt, és nincs rajta sütihozzájárulási sáv. A Pacifico betűtípus helyben, a weboldal fájljaival együtt van tárolva.",
         "cookiesBrowser": "Böngészőjét beállíthatja a sütik blokkolására vagy törlésére. Egyes külső erőforrások blokkolása módosíthatja azok megjelenését.",
         "rightsHeading": "Az Ön jogai",
         "rightsText": "A GDPR alapján kérheti adataihoz való hozzáférést, azok helyesbítését vagy törlését, kezelésük korlátozását vagy hordozhatóságát. Ha az adatkezelés hozzájáruláson alapul, azt bármikor visszavonhatja. Bizonyos adatkezelések ellen tiltakozhat, és panaszt nyújthat be az illetékes felügyeleti hatósághoz.",

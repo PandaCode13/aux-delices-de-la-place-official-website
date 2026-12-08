@@ -13,34 +13,6 @@ function Footer() {
         <section className="site-footer__identity" aria-labelledby="footer-brand">
           <p className="site-footer__brand" id="footer-brand">Aux Délices<br />De La Place</p>
           <p className="site-footer__tagline" data-i18n="footer.tagline">{translate("footer.tagline")}</p>
-          <nav className="site-footer__socials" aria-label={translate("footer.socialLabel")} data-i18n-aria-label="footer.socialLabel">
-          <a
-            className="site-footer__social-link"
-            href="https://www.facebook.com/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Facebook"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M14 21v-8h3l.5-3H14V8c0-.9.3-1.5 1.6-1.5h2V3.8c-.4-.1-1.5-.2-2.8-.2-2.8 0-4.8 1.7-4.8 4.9V10H7v3h3v8h4Z" />
-            </svg>
-            <span>Facebook</span>
-          </a>
-          <a
-            className="site-footer__social-link"
-            href="https://www.instagram.com/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5" />
-              <circle cx="12" cy="12" r="4" />
-              <circle className="site-footer__instagram-dot" cx="17.5" cy="6.5" r="1" />
-            </svg>
-            <span>Instagram</span>
-          </a>
-          </nav>
         </section>
 
         <section className="site-footer__section" aria-labelledby="footer-contact">
@@ -54,7 +26,7 @@ function Footer() {
               3 place Jean Claude Abrioux<br />
               93600 Aulnay-sous-Bois
             </a>
-            <a href="tel:+33983475537">09 83 47 55 37</a>
+            <a href="tel:+33751587790">07 51 58 77 90</a>
             <a href="mailto:douioubourges@gmail.com">douioubourges@gmail.com</a>
           </address>
         </section>
@@ -124,11 +96,11 @@ function Footer() {
         <dl className="legal-dialog__details">
           <div>
             <dt>{translate("footer.legal.nameForm")}</dt>
-            <dd>Aux Délices De La Place</dd>
+            <dd>Aux Délices De La Place (SAS)</dd>
           </div>
           <div>
             <dt>{translate("footer.legal.phone")}</dt>
-            <dd><a href="tel:+33983475537">09 83 47 55 37</a></dd>
+            <dd><a href="tel:+33751587790">07 51 58 77 90</a></dd>
           </div>
           <div>
             <dt>{translate("footer.legal.email")}</dt>
@@ -136,15 +108,15 @@ function Footer() {
           </div>
           <div>
             <dt>{translate("footer.legal.taxNumber")}</dt>
-            <dd>Fr45838606721</dd>
+            <dd>FR 45 838 606 721</dd>
+          </div>
+          <div>
+            <dt>{translate("footer.legal.siren")}</dt>
+            <dd>838 606 721</dd>
           </div>
           <div>
             <dt>{translate("footer.legal.registrationAuthority")}</dt>
             <dd>Bobigny</dd>
-          </div>
-          <div>
-            <dt>{translate("footer.legal.manager")}</dt>
-            <dd>Douiou</dd>
           </div>
           <div>
             <dt>{translate("footer.legal.address")}</dt>
@@ -152,7 +124,11 @@ function Footer() {
           </div>
           <div>
             <dt>{translate("footer.legal.shareCapital")}</dt>
-            <dd>5 000</dd>
+            <dd>5 000 €</dd>
+          </div>
+          <div>
+            <dt>{translate("footer.legal.hosting")}</dt>
+            <dd>Render</dd>
           </div>
         </dl>
         <form method="dialog" className="legal-dialog__actions">

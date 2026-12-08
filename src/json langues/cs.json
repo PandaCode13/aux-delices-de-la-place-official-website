@@ -28,7 +28,7 @@
       "title": "Náš příběh",
       "imageAlt": "Fasáda pekárny Aux Délices De La Place",
       "imageCaption": "Fasáda naší pekárny",
-      "paragraph1": "Na konci listopadu 2017 si Rachid a Doriane otevřeli vlastní pekárnu na adrese 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Začínali v malém provozu s nadšeným týmem odhodlaným nabízet zákazníkům kvalitní produkty.",
+      "paragraph1": "Pekárna se nachází na adrese 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois a nabízí kvalitní výrobky v příjemném sousedském prostředí.",
       "paragraph2": "V průběhu let pekárna nabídla široký výběr produktů, od chleba a pečiva přes zákusky až po gurmánské speciality. Každý produkt se připravuje pečlivě z čerstvých a kvalitních surovin, aby přinesl výjimečný chuťový zážitek.",
       "paragraph3": "Poznejte náš příběh i naše produkty a nechte se okouzlit vášní a řemeslným umem, které stojí za každým výtvorem."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Důvěřují nám",
       "title": "Hodnocení našich zákazníků",
-      "intro": "Vaše slova jsou naší největší odměnou.",
+      "intro": "Přečtěte si recenze zveřejněné na profilu pekárny na Googlu.",
       "ratingLabel": "5 hvězdiček z 5",
       "reviews": {
         "review1": "Opravdová místní pekárna se vzácným řemeslným umem. Lepší croissanty jsem ještě nejedla!",
@@ -100,7 +100,9 @@
         "review3": "Vřelé přivítání a vždy čerstvé výrobky. Jahodový dort k narozeninám byl božský.",
         "review4": "V každém soustu je cítit autentická chuť někdejších pekáren. Děkujeme za takovou kvalitu!",
         "review5": "Máslové pečivo, kterému se nic nevyrovná. Personál je milý a velmi profesionální."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 recenzí na Googlu",
+      "googleLink": "Zobrazit recenze na Googlu"
     },
     "infosPratiques": {
       "eyebrow": "Rádi vás přivítáme",
@@ -188,11 +190,13 @@
         "nameForm": "Název a právní forma společnosti",
         "phone": "Telefonní číslo",
         "email": "E-mailová adresa",
-        "taxNumber": "Místní daňové číslo",
+        "taxNumber": "DIČ pro EU",
         "registrationAuthority": "Registrační úřad",
         "manager": "Odpovědná osoba",
         "address": "Adresa",
-        "shareCapital": "Základní kapitál"
+        "shareCapital": "Základní kapitál",
+        "siren": "SIREN",
+        "hosting": "Poskytovatel hostingu"
       },
       "close": "Zavřít",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Tento web provozuje společnost Aux Délices De La Place se sídlem na adrese 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francie. S dotazy ohledně ochrany osobních údajů se na nás můžete obrátit na adrese",
         "verification": "Informace a údaje uvedené na tomto webu si lze ověřit přímo u majitelů provozovny.",
         "dataHeading": "Zpracovávané údaje",
-        "hostingData": "Při návštěvě webu může poskytovatel hostingu zpracovávat technické údaje nezbytné pro bezpečnost a fungování služby, například IP adresu, datum a čas požadavku, prohlížeč, operační systém a navštívené stránky. Název a kontaktní údaje poskytovatele hostingu je třeba v tomto prohlášení doplnit.",
+        "hostingData": "Tento web hostuje společnost Render. Při návštěvě může poskytovatel hostingu zpracovávat technické údaje nezbytné pro bezpečnost a fungování služby, například IP adresu, datum a čas požadavku, prohlížeč, operační systém a navštívené stránky.",
         "formData": "Pokud použijete kontaktní formulář, zadané údaje (příjmení, jméno, e-mailová adresa, důvod a zpráva) se vloží do adresy pro vytvoření e-mailu v Gmailu, aby se připravil váš dotaz. Google tyto údaje obdrží při otevření této stránky, i když zprávu neodešlete. Pokud ji odešlete, Google ji dále zpracuje prostřednictvím služby Gmail.",
         "googlePrivacy": "Zobrazit zásady ochrany soukromí společnosti Google",
         "dataUse": "Poskytnuté údaje používáme k vyřízení vašeho dotazu a neuchováváme je déle, než je nezbytné, s výhradou příslušných zákonných povinností.",
         "cookiesHeading": "Cookies a služby měření návštěvnosti",
-        "cookiesServices": "Web v současnosti nepoužívá Adobe Analytics, Google Analytics ani Facebook Pixel a nemá banner se souhlasem s cookies. Načítá písmo Pacifico ze služby Google Fonts; tento externí zdroj může získat technické údaje o připojení, například vaši IP adresu.",
+        "cookiesServices": "Web v současnosti nepoužívá Adobe Analytics, Google Analytics ani Facebook Pixel a nemá banner se souhlasem s cookies. Písmo Pacifico je hostováno lokálně v souborech webu.",
         "cookiesBrowser": "V prohlížeči můžete nastavit blokování nebo mazání cookies. Blokování některých externích zdrojů může ovlivnit jejich zobrazení.",
         "rightsHeading": "Vaše práva",
         "rightsText": "Podle GDPR můžete požádat o přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování nebo přenositelnost. Pokud je zpracování založeno na vašem souhlasu, můžete jej kdykoli odvolat. Můžete také vznést námitku proti některým způsobům zpracování a podat stížnost u příslušného dozorového úřadu.",

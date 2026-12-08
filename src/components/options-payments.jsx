@@ -60,17 +60,7 @@ function OptionsPayments() {
       icon: (
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="4" y="15" width="56" height="34" rx="9" fill="currentColor" />
-          <text x="32" y="38" fill="white" fontFamily="Arial, sans-serif" fontSize="16" fontStyle="italic" fontWeight="700" textAnchor="middle">VISA</text>
-        </svg>
-      ),
-    },
-    {
-      key: "restaurantCard",
-      icon: (
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <rect x="10" y="7" width="44" height="50" rx="3" fill="none" stroke="currentColor" strokeWidth="4" />
-          <path d="M18 18h28M18 25h28M18 32h28M18 39h28M18 46h28" stroke="currentColor" strokeWidth="2" />
-          <path d="M7 14h7M7 50h7M50 14h7M50 50h7" stroke="white" strokeWidth="2" />
+          <path d="M8 25h48v5H8zM14 37h15" stroke="white" strokeLinecap="round" strokeWidth="2" />
         </svg>
       ),
     },
@@ -80,7 +70,6 @@ function OptionsPayments() {
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect x="6" y="13" width="52" height="38" rx="5" fill="none" stroke="currentColor" strokeWidth="4" />
           <path d="M8 23h48" stroke="currentColor" strokeWidth="5" />
-          <text x="32" y="42" fill="currentColor" fontFamily="Arial, sans-serif" fontSize="12" textAnchor="middle">debit</text>
         </svg>
       ),
     },

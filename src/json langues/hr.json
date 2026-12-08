@@ -28,7 +28,7 @@
       "title": "Naša priča",
       "imageAlt": "Pročelje pekarnice Aux Délices De La Place",
       "imageCaption": "Pročelje naše pekarnice",
-      "paragraph1": "Krajem studenoga 2017. Rachid i Doriane otvorili su vlastitu pekarnicu na adresi 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Počeli su u malom prostoru s predanim timom odlučnim svojim kupcima ponuditi kvalitetne proizvode.",
+      "paragraph1": "Pekarnica se nalazi na adresi 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois i nudi kvalitetne proizvode u ugodnom susjedskom okruženju.",
       "paragraph2": "Tijekom godina pekarnica je ponudila širok izbor proizvoda, od kruha i peciva do kolača i slatkih kreacija. Svaki se proizvod pažljivo priprema od svježih i kvalitetnih sastojaka kako bi pružio izniman okus.",
       "paragraph3": "Upoznajte našu priču i proizvode te uživajte u strasti i umijeću koji stoje iza svake kreacije."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Imaju povjerenja u nas",
       "title": "Recenzije naših kupaca",
-      "intro": "Vaše su nam riječi najveća nagrada.",
+      "intro": "Pročitajte recenzije objavljene na Google profilu pekarnice.",
       "ratingLabel": "5 od 5 zvjezdica",
       "reviews": {
         "review1": "Prava kvartovska pekarnica s rijetkim umijećem. Ovo su najbolji kroasani koje sam ikad jela!",
@@ -100,7 +100,9 @@
         "review3": "Srdačna dobrodošlica i uvijek svježi proizvodi. Torta od jagoda za moj rođendan bila je božanstvena.",
         "review4": "U svakom zalogaju osjeti se autentičan okus nekadašnjih pekarnica. Hvala na ovoj kvaliteti!",
         "review5": "Peciva s maslacem kojima nema ravnih. Osoblje je ljubazno i vrlo profesionalno."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 recenzija na Googleu",
+      "googleLink": "Pogledajte Google recenzije"
     },
     "infosPratiques": {
       "eyebrow": "Rado vas dočekujemo",
@@ -188,11 +190,13 @@
         "nameForm": "Naziv i pravni oblik tvrtke",
         "phone": "Telefonski broj",
         "email": "Adresa e-pošte",
-        "taxNumber": "Lokalni porezni broj",
+        "taxNumber": "PDV identifikacijski broj za EU",
         "registrationAuthority": "Tijelo za registraciju",
         "manager": "Odgovorna osoba",
         "address": "Adresa",
-        "shareCapital": "Temeljni kapital"
+        "shareCapital": "Temeljni kapital",
+        "siren": "SIREN",
+        "hosting": "Pružatelj hostinga"
       },
       "close": "Zatvori",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Ovom stranicom upravlja Aux Délices De La Place, na adresi 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francuska. Za pitanja o zaštiti podataka možete nam se obratiti na",
         "verification": "Informacije i podaci na ovoj stranici mogu se provjeriti izravno kod vlasnika objekta.",
         "dataHeading": "Podaci koji se obrađuju",
-        "hostingData": "Tijekom posjeta stranici pružatelj usluge hostinga može obrađivati tehničke podatke potrebne za sigurnost i rad usluge, kao što su IP adresa, datum i vrijeme zahtjeva, preglednik, operacijski sustav i pregledane stranice. Naziv i kontaktni podaci pružatelja hostinga trebaju biti navedeni u ovoj izjavi.",
+        "hostingData": "Ovu web-stranicu ugošćuje Render. Tijekom posjeta pružatelj hostinga može obrađivati tehničke podatke potrebne za sigurnost i rad usluge, kao što su IP adresa, datum i vrijeme zahtjeva, preglednik, operacijski sustav i pregledane stranice.",
         "formData": "Ako koristite kontaktni obrazac, uneseni podaci (prezime, ime, adresa e-pošte, razlog i poruka) stavljaju se u Gmail adresu za sastavljanje poruke kako bi se pripremio vaš upit. Google prima te podatke kada se ova stranica otvori, čak i ako ne pošaljete poruku. Ako je pošaljete, Google obrađuje poruku i putem usluge Gmail.",
         "googlePrivacy": "Pogledajte Googleova pravila o privatnosti",
         "dataUse": "Dostavljeni podaci koriste se za odgovor na vaš upit i ne čuvaju se dulje nego što je potrebno, uz primjenu važećih zakonskih obveza.",
         "cookiesHeading": "Kolačići i usluge mjerenja posjećenosti",
-        "cookiesServices": "Stranica trenutačno ne koristi Adobe Analytics, Google Analytics ni Facebook Pixel te nema banner za privolu za kolačiće. Učitava font Pacifico s Google Fontsa; taj vanjski resurs može primiti tehničke podatke o povezivanju, primjerice vašu IP adresu.",
+        "cookiesServices": "Stranica trenutačno ne koristi Adobe Analytics, Google Analytics ni Facebook Pixel te nema banner za privolu za kolačiće. Font Pacifico lokalno je pohranjen u datotekama stranice.",
         "cookiesBrowser": "Preglednik možete postaviti tako da blokira ili briše kolačiće. Blokiranje nekih vanjskih resursa može utjecati na njihov prikaz.",
         "rightsHeading": "Vaša prava",
         "rightsText": "U skladu s GDPR-om možete zatražiti pristup svojim podacima, njihov ispravak ili brisanje, ograničenje obrade ili prenosivost. Ako se obrada temelji na vašoj privoli, možete je povući u bilo kojem trenutku. Također se možete usprotiviti određenim obradama i podnijeti pritužbu nadležnom nadzornom tijelu.",

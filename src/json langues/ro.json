@@ -28,7 +28,7 @@
       "title": "Povestea noastră",
       "imageAlt": "Fațada brutăriei Aux Délices De La Place",
       "imageCaption": "Fațada brutăriei noastre",
-      "paragraph1": "La sfârșitul lunii noiembrie 2017, Rachid și Doriane și-au deschis propria brutărie la adresa 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Au început într-un spațiu mic, alături de o echipă pasionată și hotărâtă să le ofere clienților produse de calitate.",
+      "paragraph1": "Brutăria se află la adresa 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois și oferă produse de calitate într-o atmosferă primitoare de cartier.",
       "paragraph2": "De-a lungul anilor, brutăria a oferit o gamă largă de produse, de la pâine și produse de patiserie la prăjituri și creații delicioase. Fiecare produs este pregătit cu grijă, folosind ingrediente proaspete și de calitate, pentru o experiență gustativă deosebită.",
       "paragraph3": "Descoperiți povestea și produsele noastre și lăsați-vă cuceriți de pasiunea și măiestria artizanală din spatele fiecărei creații."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Clienții au încredere în noi",
       "title": "Recenziile clienților noștri",
-      "intro": "Cuvintele dumneavoastră sunt cea mai frumoasă răsplată.",
+      "intro": "Citește recenziile publicate pe profilul Google al brutăriei.",
       "ratingLabel": "5 din 5 stele",
       "reviews": {
         "review1": "O brutărie de cartier autentică, cu o măiestrie rară. Cei mai buni croasanți pe care i-am mâncat vreodată!",
@@ -100,7 +100,9 @@
         "review3": "Primire călduroasă și produse mereu proaspete. Tarta cu căpșuni de ziua mea a fost divină.",
         "review4": "În fiecare îmbucătură regăsești gustul autentic al brutăriilor de odinioară. Vă mulțumesc pentru această calitate!",
         "review5": "Produse de patiserie cu unt incomparabile. Personalul este minunat și foarte profesionist."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 de recenzii Google",
+      "googleLink": "Vezi recenziile Google"
     },
     "infosPratiques": {
       "eyebrow": "Vă întâmpinăm cu drag",
@@ -188,11 +190,13 @@
         "nameForm": "Denumirea și forma juridică a companiei",
         "phone": "Număr de telefon",
         "email": "Adresă de e-mail",
-        "taxNumber": "Număr fiscal local",
+        "taxNumber": "Număr de TVA intracomunitar",
         "registrationAuthority": "Autoritatea de înregistrare",
         "manager": "Responsabil",
         "address": "Adresă",
-        "shareCapital": "Capital social"
+        "shareCapital": "Capital social",
+        "siren": "SIREN",
+        "hosting": "Furnizor de găzduire"
       },
       "close": "Închide",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Acest site este administrat de Aux Délices De La Place, cu sediul la 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Franța. Pentru întrebări privind protecția datelor, ne puteți contacta la",
         "verification": "Informațiile și datele prezentate pe acest site pot fi verificate direct la proprietarii unității.",
         "dataHeading": "Date prelucrate",
-        "hostingData": "La accesarea site-ului, furnizorul de găzduire poate prelucra date tehnice necesare securității și funcționării serviciului, precum adresa IP, data și ora solicitării, browserul, sistemul de operare și paginile vizitate. Numele și datele de contact ale furnizorului de găzduire trebuie menționate în această declarație.",
+        "hostingData": "Acest site este găzduit de Render. În timpul vizitei, furnizorul de găzduire poate prelucra date tehnice necesare securității și funcționării serviciului, precum adresa IP, data și ora solicitării, browserul, sistemul de operare și paginile vizitate.",
         "formData": "Dacă utilizați formularul de contact, informațiile introduse (nume, prenume, adresă de e-mail, motiv și mesaj) sunt incluse în adresa de compunere Gmail pentru pregătirea solicitării. Google primește aceste informații când se deschide această pagină, chiar dacă nu trimiteți mesajul. Dacă îl trimiteți, Google prelucrează mesajul și prin serviciul Gmail.",
         "googlePrivacy": "Consultați politica de confidențialitate Google",
         "dataUse": "Datele furnizate sunt utilizate pentru a răspunde solicitării și nu sunt păstrate mai mult decât este necesar, sub rezerva obligațiilor legale aplicabile.",
         "cookiesHeading": "Cookie-uri și servicii de măsurare a audienței",
-        "cookiesServices": "În prezent, site-ul nu utilizează Adobe Analytics, Google Analytics sau Facebook Pixel și nu are un banner de consimțământ pentru cookie-uri. Încarcă fontul Pacifico din Google Fonts; această resursă externă poate primi date tehnice de conexiune, precum adresa IP.",
+        "cookiesServices": "În prezent, site-ul nu utilizează Adobe Analytics, Google Analytics sau Facebook Pixel și nu are un banner de consimțământ pentru cookie-uri. Fontul Pacifico este găzduit local împreună cu fișierele site-ului.",
         "cookiesBrowser": "Puteți configura browserul pentru a bloca sau șterge cookie-urile. Blocarea unor resurse externe poate modifica afișarea acestora.",
         "rightsHeading": "Drepturile dumneavoastră",
         "rightsText": "Conform RGPD, puteți solicita accesul la datele dumneavoastră, rectificarea sau ștergerea acestora, restricționarea prelucrării ori portabilitatea. Dacă prelucrarea se bazează pe consimțământ, îl puteți retrage oricând. De asemenea, vă puteți opune anumitor prelucrări și puteți depune o plângere la autoritatea de supraveghere competentă.",

@@ -56,11 +56,11 @@ Les images importées depuis `src/photos/` sont compilées par Vite dans `dist/a
 
 Configurer le service Render comme site statique :
 
-| Paramètre | Valeur |
-| --- | --- |
-| Répertoire racine | Racine du dépôt |
+| Paramètre         | Valeur                    |
+| ----------------- | ------------------------- |
+| Répertoire racine | Racine du dépôt           |
 | Commande de build | `npm ci && npm run build` |
-| Répertoire publié | `dist` |
+| Répertoire publié | `dist`                    |
 
 Déployer la branche configurée pour le service. Après un changement des réglages de build ou du pré-rendu, relancer un déploiement avec effacement du cache de build si nécessaire.
 

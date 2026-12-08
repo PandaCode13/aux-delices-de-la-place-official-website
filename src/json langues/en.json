@@ -28,7 +28,7 @@
       "title": "Our story",
       "imageAlt": "The façade of Aux Délices De La Place bakery",
       "imageCaption": "The façade of our bakery",
-      "paragraph1": "At the end of November 2017, Rachid and Doriane opened their own bakery at 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. They started in a small shop with a passionate team, determined to offer their customers high-quality products.",
+      "paragraph1": "Located at 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois, the bakery offers quality products in a welcoming neighbourhood setting.",
       "paragraph2": "Over the years, the bakery has offered a wide range of products, from breads and pastries to cakes and delicious creations. Every product is carefully prepared using fresh, quality ingredients to ensure an exceptional taste experience.",
       "paragraph3": "Discover our story and our products, and enjoy the passion and craftsmanship behind every creation."
     },
@@ -92,8 +92,10 @@
     "testimonials": {
       "eyebrow": "Loved by our customers",
       "title": "Customer reviews",
-      "intro": "Your kind words are our greatest reward.",
+      "intro": "Read the reviews published on the bakery’s Google profile.",
       "ratingLabel": "5 out of 5 stars",
+      "ratingSummary": "4.4/5 · 117 Google reviews",
+      "googleLink": "Read Google reviews",
       "reviews": {
         "review1": "A true neighbourhood bakery with rare craftsmanship. These are the best croissants I have ever had!",
         "review2": "The country loaf is exceptional. You can taste the craftsmanship and natural sourdough. Highly recommended.",
@@ -188,11 +190,13 @@
         "nameForm": "Company name and legal form",
         "phone": "Phone number",
         "email": "Email address",
-        "taxNumber": "Local tax number",
+        "taxNumber": "EU VAT number",
+        "siren": "SIREN",
         "registrationAuthority": "Registration authority",
         "manager": "Manager",
         "address": "Address",
-        "shareCapital": "Share capital"
+        "shareCapital": "Share capital",
+        "hosting": "Hosting provider"
       },
       "close": "Close",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "This website is operated by Aux Délices De La Place, located at 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, France. For questions about data protection, you can contact us at",
         "verification": "The information and data presented on this website can be verified directly with the establishment’s owners.",
         "dataHeading": "Data processed",
-        "hostingData": "When you visit this website, the hosting provider may process technical data needed to keep the service secure and operational, such as your IP address, the date and time of the request, your browser, operating system and pages visited. The host’s name and contact details must be specified in this statement.",
+        "hostingData": "This website is hosted by Render. When you visit it, the hosting provider may process technical data needed to keep the service secure and operational, such as your IP address, the date and time of the request, your browser, operating system and pages visited.",
         "formData": "If you use the contact form, the information you enter (name, first name, email address, reason and message) is placed in a Gmail compose address to prepare your request. Google receives this information when the page opens, even if you do not send the message. If you send it, Google also processes the message through its Gmail service.",
         "googlePrivacy": "View Google’s privacy policy",
         "dataUse": "The information you provide is used to respond to your request and is not kept longer than necessary, subject to applicable legal obligations.",
         "cookiesHeading": "Cookies and audience measurement services",
-        "cookiesServices": "This website currently does not use Adobe Analytics, Google Analytics or Facebook Pixel and does not have a cookie consent banner. It loads the Pacifico font from Google Fonts; this external resource may receive technical connection data such as your IP address.",
+        "cookiesServices": "This website currently does not use Adobe Analytics, Google Analytics or Facebook Pixel and does not have a cookie consent banner. The Pacifico font is hosted locally with the website files.",
         "cookiesBrowser": "You can configure your browser to block or delete cookies. Blocking some external resources may affect how they are displayed.",
         "rightsHeading": "Your rights",
         "rightsText": "Under the GDPR, you may request access to, correction or deletion of your data, restriction of its processing or data portability. If processing is based on your consent, you may withdraw it at any time. You may also object to certain processing and lodge a complaint with the competent supervisory authority.",

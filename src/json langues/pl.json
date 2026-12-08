@@ -28,7 +28,7 @@
       "title": "Nasza historia",
       "imageAlt": "Fasada piekarni Aux Délices De La Place",
       "imageCaption": "Fasada naszej piekarni",
-      "paragraph1": "Pod koniec listopada 2017 roku Rachid i Doriane otworzyli własną piekarnię pod adresem 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Zaczynali w niewielkim lokalu z pełnym pasji zespołem, który chciał oferować klientom produkty wysokiej jakości.",
+      "paragraph1": "Piekarnia znajduje się przy 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois i oferuje wysokiej jakości produkty w przyjaznej, lokalnej atmosferze.",
       "paragraph2": "Z biegiem lat piekarnia rozwinęła szeroką ofertę: od pieczywa i wypieków po ciasta i pyszne słodkości. Każdy produkt jest starannie przygotowywany ze świeżych składników dobrej jakości, aby zapewnić wyjątkowe doznania smakowe.",
       "paragraph3": "Poznaj naszą historię i produkty oraz odkryj pasję i rzemieślniczy kunszt kryjące się za każdym wyrobem."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Klienci nam ufają",
       "title": "Opinie naszych klientów",
-      "intro": "Państwa słowa są dla nas największą nagrodą.",
+      "intro": "Przeczytaj opinie opublikowane w profilu piekarni w Google.",
       "ratingLabel": "5 na 5 gwiazdek",
       "reviews": {
         "review1": "Prawdziwa lokalna piekarnia z niezwykłym kunsztem. To najlepsze croissanty, jakie jadłam!",
@@ -100,7 +100,9 @@
         "review3": "Serdeczne przyjęcie i zawsze świeże produkty. Tarta truskawkowa na moje urodziny była przepyszna.",
         "review4": "W każdym kęsie czuć autentyczny smak dawnych piekarni. Dziękuję za tę jakość!",
         "review5": "Niezrównane maślane wypieki. Personel jest bardzo miły i profesjonalny."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 opinii w Google",
+      "googleLink": "Zobacz opinie Google"
     },
     "infosPratiques": {
       "eyebrow": "Serdecznie zapraszamy",
@@ -188,11 +190,13 @@
         "nameForm": "Nazwa i forma prawna firmy",
         "phone": "Numer telefonu",
         "email": "Adres e-mail",
-        "taxNumber": "Lokalny numer podatkowy",
+        "taxNumber": "Numer VAT UE",
         "registrationAuthority": "Organ rejestrowy",
         "manager": "Osoba odpowiedzialna",
         "address": "Adres",
-        "shareCapital": "Kapitał zakładowy"
+        "shareCapital": "Kapitał zakładowy",
+        "siren": "SIREN",
+        "hosting": "Dostawca hostingu"
       },
       "close": "Zamknij",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Ta strona jest prowadzona przez Aux Délices De La Place z siedzibą pod adresem 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francja. W sprawach ochrony danych można skontaktować się z nami pod adresem",
         "verification": "Informacje i dane przedstawione na tej stronie można zweryfikować bezpośrednio u właścicieli lokalu.",
         "dataHeading": "Przetwarzane dane",
-        "hostingData": "Podczas korzystania ze strony dostawca hostingu może przetwarzać dane techniczne niezbędne do bezpieczeństwa i działania usługi, takie jak adres IP, data i godzina żądania, przeglądarka, system operacyjny i odwiedzane strony. Nazwę i dane kontaktowe dostawcy hostingu należy uzupełnić w niniejszej informacji.",
+        "hostingData": "Ta strona jest hostowana przez Render. Podczas wizyty dostawca hostingu może przetwarzać dane techniczne niezbędne do bezpieczeństwa i działania usługi, takie jak adres IP, data i godzina żądania, przeglądarka, system operacyjny i odwiedzane strony.",
         "formData": "Jeśli korzystasz z formularza kontaktowego, wprowadzone informacje (nazwisko, imię, adres e-mail, powód i wiadomość) są umieszczane w adresie tworzenia wiadomości Gmail, aby przygotować zapytanie. Google otrzymuje te dane po otwarciu tej strony, nawet jeśli nie wyślesz wiadomości. W przypadku jej wysłania Google przetwarza ją również w ramach usługi Gmail.",
         "googlePrivacy": "Zobacz politykę prywatności Google",
         "dataUse": "Przekazane dane są wykorzystywane do udzielenia odpowiedzi i nie są przechowywane dłużej, niż jest to konieczne, z uwzględnieniem obowiązujących wymogów prawnych.",
         "cookiesHeading": "Pliki cookie i usługi pomiaru oglądalności",
-        "cookiesServices": "Strona obecnie nie korzysta z Adobe Analytics, Google Analytics ani Facebook Pixel i nie wyświetla banera zgody na pliki cookie. Ładuje czcionkę Pacifico z Google Fonts; ten zewnętrzny zasób może otrzymywać techniczne dane połączenia, takie jak adres IP.",
+        "cookiesServices": "Strona obecnie nie korzysta z Adobe Analytics, Google Analytics ani Facebook Pixel i nie wyświetla banera zgody na pliki cookie. Czcionka Pacifico jest hostowana lokalnie w plikach strony.",
         "cookiesBrowser": "Możesz skonfigurować przeglądarkę tak, aby blokowała lub usuwała pliki cookie. Zablokowanie niektórych zasobów zewnętrznych może zmienić sposób ich wyświetlania.",
         "rightsHeading": "Twoje prawa",
         "rightsText": "Zgodnie z RODO możesz zażądać dostępu do swoich danych, ich sprostowania lub usunięcia, ograniczenia przetwarzania albo przeniesienia. Jeśli przetwarzanie opiera się na zgodzie, możesz ją wycofać w dowolnym momencie. Możesz również sprzeciwić się określonym formom przetwarzania i złożyć skargę do właściwego organu nadzorczego.",

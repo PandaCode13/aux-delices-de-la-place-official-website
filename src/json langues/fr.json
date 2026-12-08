@@ -28,7 +28,7 @@
       "title": "Notre Histoire",
       "imageAlt": "Façade de la boulangerie Aux Délices De La Place",
       "imageCaption": "La façade de notre boulangerie",
-      "paragraph1": "À la fin du mois de novembre 2017, Rachid et Doriane créent leur propre boulangerie au 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Ils commencent dans un petit local avec une équipe passionnée, déterminée à offrir des produits de qualité à ses clients.",
+      "paragraph1": "Installée au 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois, la boulangerie propose des produits de qualité dans un cadre de proximité.",
       "paragraph2": "Au fil des années, la boulangerie propose une large gamme de produits, du pain et des viennoiseries aux pâtisseries et créations gourmandes. Chaque produit est préparé avec soin à partir d’ingrédients frais et de qualité, pour garantir une expérience gustative exceptionnelle.",
       "paragraph3": "Venez découvrir notre histoire et nos produits, et laissez-vous séduire par la passion et le savoir-faire qui se cachent derrière chaque création."
     },
@@ -92,8 +92,10 @@
     "testimonials": {
       "eyebrow": "Ils nous font confiance",
       "title": "Avis de nos clients",
-      "intro": "Vos mots sont notre plus belle récompense.",
+      "intro": "Consultez les avis publiés sur la fiche Google de la boulangerie.",
       "ratingLabel": "5 étoiles sur 5",
+      "ratingSummary": "4,4/5 · 117 avis Google",
+      "googleLink": "Consulter les avis Google",
       "reviews": {
         "review1": "Une vraie boulangerie de quartier avec un savoir-faire rare. Les croissants sont les meilleurs que j’aie mangés !",
         "review2": "Le pain de campagne est exceptionnel. On sent le travail artisanal et le levain naturel. Je recommande vivement.",
@@ -188,11 +190,13 @@
         "nameForm": "Nom et forme juridique de l’entreprise",
         "phone": "Numéro de téléphone",
         "email": "Adresse e-mail",
-        "taxNumber": "Numéro fiscal local",
+        "taxNumber": "N° de TVA intracommunautaire",
+        "siren": "SIREN",
         "registrationAuthority": "Autorité d’enregistrement",
         "manager": "Responsable",
         "address": "Adresse",
-        "shareCapital": "Capital social"
+        "shareCapital": "Capital social",
+        "hosting": "Hébergeur"
       },
       "close": "Fermer",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Ce site est exploité par Aux Délices De La Place, située au 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, France. Pour toute question relative à la protection des données, vous pouvez nous contacter à",
         "verification": "Les informations et données présentées sur ce site peuvent être vérifiées directement auprès des propriétaires de l’établissement.",
         "dataHeading": "Données traitées",
-        "hostingData": "Lors de la consultation du site, l’hébergeur peut traiter des données techniques nécessaires à la sécurité et au fonctionnement du service, comme l’adresse IP, la date et l’heure de la requête, le navigateur, le système d’exploitation et les pages consultées. Le nom et les coordonnées de l’hébergeur devront être précisés dans cette déclaration.",
+        "hostingData": "Le site est hébergé par Render. Lors de sa consultation, l’hébergeur peut traiter des données techniques nécessaires à la sécurité et au fonctionnement du service, comme l’adresse IP, la date et l’heure de la requête, le navigateur, le système d’exploitation et les pages consultées.",
         "formData": "Si vous utilisez le formulaire de contact, les informations que vous saisissez (nom, prénom, adresse e-mail, motif et message) sont placées dans l’adresse de composition Gmail afin de préparer votre demande. Google reçoit ces informations lorsque cette page s’ouvre, même si vous n’envoyez pas le message. Si vous l’envoyez, Google traite également le message dans le cadre de son service Gmail.",
         "googlePrivacy": "Consulter la politique de confidentialité de Google",
         "dataUse": "Les données communiquées sont utilisées pour répondre à votre demande et ne sont pas conservées plus longtemps que nécessaire, sous réserve des obligations légales applicables.",
         "cookiesHeading": "Cookies et services de mesure d’audience",
-        "cookiesServices": "Le site n’intègre actuellement ni Adobe Analytics, ni Google Analytics, ni Facebook Pixel, et ne dispose pas de bandeau de consentement aux cookies. Il charge la police d’écriture Pacifico depuis Google Fonts ; cette ressource externe peut recevoir des données techniques de connexion, comme votre adresse IP.",
+        "cookiesServices": "Le site n’intègre actuellement ni Adobe Analytics, ni Google Analytics, ni Facebook Pixel, et ne dispose pas de bandeau de consentement aux cookies. La police Pacifico est hébergée localement avec les fichiers du site.",
         "cookiesBrowser": "Vous pouvez configurer votre navigateur pour bloquer ou supprimer les cookies. Le blocage de certaines ressources externes peut modifier leur affichage.",
         "rightsHeading": "Vos droits",
         "rightsText": "Conformément au RGPD, vous pouvez demander l’accès à vos données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité. Lorsque le traitement repose sur votre consentement, vous pouvez le retirer à tout moment. Vous pouvez également vous opposer à certains traitements et déposer une réclamation auprès de l’autorité de contrôle compétente.",

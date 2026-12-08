@@ -92,10 +92,14 @@
   transform: scale(1.06);
 }
 
-.service-card__icon span {
-  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
-  font-size: 30px;
-  line-height: 1;
+.service-card__icon svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: var(--chene);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
 }
 
 .service-card h3 {

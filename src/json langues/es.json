@@ -28,7 +28,7 @@
       "title": "Nuestra historia",
       "imageAlt": "Fachada de la panadería Aux Délices De La Place",
       "imageCaption": "La fachada de nuestra panadería",
-      "paragraph1": "A finales de noviembre de 2017, Rachid y Doriane abrieron su propia panadería en el número 3 de la place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Empezaron en un pequeño local con un equipo apasionado y decidido a ofrecer productos de calidad a sus clientes.",
+      "paragraph1": "La panadería está en el 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois, y ofrece productos de calidad en un ambiente acogedor de barrio.",
       "paragraph2": "Con los años, la panadería ha ofrecido una amplia variedad de productos, desde panes y bollería hasta pasteles y creaciones deliciosas. Cada producto se prepara con cuidado y con ingredientes frescos y de calidad para garantizar una experiencia de sabor excepcional.",
       "paragraph3": "Descubre nuestra historia y nuestros productos, y déjate seducir por la pasión y el saber hacer artesanal que hay detrás de cada creación."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Confían en nosotros",
       "title": "Opiniones de nuestros clientes",
-      "intro": "Sus palabras son nuestra mejor recompensa.",
+      "intro": "Consulta las reseñas publicadas en el perfil de Google de la panadería.",
       "ratingLabel": "5 de 5 estrellas",
       "reviews": {
         "review1": "Una auténtica panadería de barrio con un saber hacer excepcional. ¡Los mejores cruasanes que he probado!",
@@ -100,7 +100,9 @@
         "review3": "Atención amable y productos siempre frescos. La tarta de fresas de mi cumpleaños estaba deliciosa.",
         "review4": "Cada bocado tiene el sabor auténtico de las panaderías de antes. ¡Gracias por esta calidad!",
         "review5": "Bollería de mantequilla incomparable. El personal es encantador y muy profesional."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 reseñas en Google",
+      "googleLink": "Ver reseñas de Google"
     },
     "infosPratiques": {
       "eyebrow": "Estamos aquí para recibirte",
@@ -188,11 +190,13 @@
         "nameForm": "Nombre y forma jurídica de la empresa",
         "phone": "Número de teléfono",
         "email": "Correo electrónico",
-        "taxNumber": "Número fiscal local",
+        "taxNumber": "N.º de IVA intracomunitario",
         "registrationAuthority": "Autoridad de registro",
         "manager": "Responsable",
         "address": "Dirección",
-        "shareCapital": "Capital social"
+        "shareCapital": "Capital social",
+        "siren": "SIREN",
+        "hosting": "Proveedor de alojamiento"
       },
       "close": "Cerrar",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Este sitio web está gestionado por Aux Délices De La Place, situada en 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Francia. Si tiene preguntas sobre la protección de datos, puede escribirnos a",
         "verification": "La información y los datos publicados en este sitio pueden verificarse directamente con los propietarios del establecimiento.",
         "dataHeading": "Datos tratados",
-        "hostingData": "Al visitar el sitio, el proveedor de alojamiento puede tratar datos técnicos necesarios para la seguridad y el funcionamiento del servicio, como la dirección IP, la fecha y hora de la solicitud, el navegador, el sistema operativo y las páginas visitadas. En esta declaración deberán indicarse el nombre y los datos de contacto del proveedor de alojamiento.",
+        "hostingData": "Este sitio web está alojado en Render. Al visitarlo, el proveedor de alojamiento puede tratar datos técnicos necesarios para la seguridad y el funcionamiento del servicio, como la dirección IP, la fecha y hora de la solicitud, el navegador, el sistema operativo y las páginas visitadas.",
         "formData": "Si utiliza el formulario de contacto, los datos que introduce (apellidos, nombre, correo electrónico, motivo y mensaje) se incluyen en la dirección de redacción de Gmail para preparar su solicitud. Google recibe estos datos cuando se abre esta página, aunque no envíe el mensaje. Si lo envía, Google también trata el mensaje mediante Gmail.",
         "googlePrivacy": "Consultar la política de privacidad de Google",
         "dataUse": "Los datos facilitados se utilizan para responder a su solicitud y no se conservan más tiempo del necesario, sin perjuicio de las obligaciones legales aplicables.",
         "cookiesHeading": "Cookies y servicios de medición de audiencia",
-        "cookiesServices": "Actualmente, el sitio no utiliza Adobe Analytics, Google Analytics ni Facebook Pixel y no dispone de un aviso de consentimiento de cookies. Carga la fuente Pacifico desde Google Fonts; este recurso externo puede recibir datos técnicos de conexión, como su dirección IP.",
+        "cookiesServices": "Actualmente, el sitio no utiliza Adobe Analytics, Google Analytics ni Facebook Pixel y no dispone de un aviso de consentimiento de cookies. La fuente Pacifico se aloja localmente con los archivos del sitio.",
         "cookiesBrowser": "Puede configurar su navegador para bloquear o eliminar las cookies. El bloqueo de algunos recursos externos puede afectar a su visualización.",
         "rightsHeading": "Sus derechos",
         "rightsText": "De conformidad con el RGPD, puede solicitar el acceso, la rectificación o la supresión de sus datos, la limitación de su tratamiento o su portabilidad. Si el tratamiento se basa en su consentimiento, puede retirarlo en cualquier momento. También puede oponerse a determinados tratamientos y presentar una reclamación ante la autoridad de control competente.",

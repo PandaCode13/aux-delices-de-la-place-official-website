@@ -28,7 +28,7 @@
       "title": "Unsere Geschichte",
       "imageAlt": "Fassade der Bäckerei Aux Délices De La Place",
       "imageCaption": "Die Fassade unserer Bäckerei",
-      "paragraph1": "Ende November 2017 eröffneten Rachid und Doriane ihre eigene Bäckerei in der 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Sie begannen in einem kleinen Laden mit einem engagierten Team, das seinen Kundinnen und Kunden hochwertige Produkte anbieten wollte.",
+      "paragraph1": "Die Bäckerei befindet sich in der 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois, und bietet hochwertige Produkte in einer einladenden Nachbarschaftsatmosphäre.",
       "paragraph2": "Im Laufe der Jahre hat die Bäckerei ein vielfältiges Angebot entwickelt: von Brot und Feingebäck über Kuchen bis hin zu köstlichen Kreationen. Jedes Produkt wird sorgfältig aus frischen, hochwertigen Zutaten zubereitet und sorgt so für ein besonderes Geschmackserlebnis.",
       "paragraph3": "Entdecken Sie unsere Geschichte und unsere Produkte und lassen Sie sich von der Leidenschaft und dem handwerklichen Können hinter jeder Kreation begeistern."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Unsere Kunden vertrauen uns",
       "title": "Kundenbewertungen",
-      "intro": "Ihre Worte sind unser schönster Lohn.",
+      "intro": "Lesen Sie die Bewertungen auf dem Google-Profil der Bäckerei.",
       "ratingLabel": "5 von 5 Sternen",
       "reviews": {
         "review1": "Eine echte Bäckerei um die Ecke mit seltenem handwerklichem Können. Die Croissants sind die besten, die ich je gegessen habe!",
@@ -100,7 +100,9 @@
         "review3": "Herzlicher Empfang und immer frische Produkte. Die Erdbeertarte zu meinem Geburtstag war himmlisch.",
         "review4": "Mit jedem Bissen schmeckt man die Authentizität der Bäckereien von früher. Danke für diese Qualität!",
         "review5": "Buttergebäck, das seinesgleichen sucht. Das Personal ist reizend und sehr professionell."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 Google-Bewertungen",
+      "googleLink": "Google-Bewertungen ansehen"
     },
     "infosPratiques": {
       "eyebrow": "Wir heißen Sie willkommen",
@@ -188,11 +190,13 @@
         "nameForm": "Name und Rechtsform des Unternehmens",
         "phone": "Telefonnummer",
         "email": "E-Mail-Adresse",
-        "taxNumber": "Lokale Steuernummer",
+        "taxNumber": "Umsatzsteuer-Identifikationsnummer (EU)",
         "registrationAuthority": "Registerbehörde",
         "manager": "Verantwortliche Person",
         "address": "Adresse",
-        "shareCapital": "Stammkapital"
+        "shareCapital": "Stammkapital",
+        "siren": "SIREN",
+        "hosting": "Hosting-Anbieter"
       },
       "close": "Schließen",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Diese Website wird von Aux Délices De La Place betrieben. Der Standort ist 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Frankreich. Bei Fragen zum Datenschutz erreichen Sie uns unter",
         "verification": "Die auf dieser Website dargestellten Informationen und Angaben können direkt bei den Inhabern des Betriebs überprüft werden.",
         "dataHeading": "Verarbeitete Daten",
-        "hostingData": "Beim Besuch der Website kann der Hostinganbieter technische Daten verarbeiten, die für Sicherheit und Betrieb erforderlich sind, etwa IP-Adresse, Datum und Uhrzeit der Anfrage, Browser, Betriebssystem und aufgerufene Seiten. Name und Kontaktdaten des Hostinganbieters müssen in dieser Erklärung ergänzt werden.",
+        "hostingData": "Diese Website wird von Render gehostet. Beim Besuch kann der Hosting-Anbieter technische Daten verarbeiten, die für Sicherheit und Betrieb erforderlich sind, etwa IP-Adresse, Datum und Uhrzeit der Anfrage, Browser, Betriebssystem und aufgerufene Seiten.",
         "formData": "Wenn Sie das Kontaktformular verwenden, werden Ihre Eingaben (Nachname, Vorname, E-Mail-Adresse, Anliegen und Nachricht) in eine Gmail-Verfassen-Adresse eingefügt, um Ihre Anfrage vorzubereiten. Google erhält diese Daten, sobald sich diese Seite öffnet, auch wenn Sie die Nachricht nicht senden. Beim Versand verarbeitet Google die Nachricht außerdem über Gmail.",
         "googlePrivacy": "Googles Datenschutzerklärung ansehen",
         "dataUse": "Die übermittelten Daten werden zur Beantwortung Ihrer Anfrage verwendet und vorbehaltlich geltender gesetzlicher Pflichten nicht länger als nötig gespeichert.",
         "cookiesHeading": "Cookies und Reichweitenmessung",
-        "cookiesServices": "Diese Website verwendet derzeit weder Adobe Analytics noch Google Analytics oder Facebook Pixel und verfügt über kein Cookie-Einwilligungsbanner. Die Schriftart Pacifico wird von Google Fonts geladen; diese externe Ressource kann technische Verbindungsdaten wie Ihre IP-Adresse erhalten.",
+        "cookiesServices": "Diese Website verwendet derzeit weder Adobe Analytics noch Google Analytics oder Facebook Pixel und verfügt über kein Cookie-Einwilligungsbanner. Die Schriftart Pacifico wird lokal mit den Website-Dateien bereitgestellt.",
         "cookiesBrowser": "Sie können Ihren Browser so einstellen, dass Cookies blockiert oder gelöscht werden. Das Blockieren bestimmter externer Ressourcen kann deren Darstellung beeinträchtigen.",
         "rightsHeading": "Ihre Rechte",
         "rightsText": "Nach der DSGVO können Sie Auskunft über Ihre Daten sowie deren Berichtigung, Löschung, Einschränkung der Verarbeitung oder Übertragbarkeit verlangen. Beruht die Verarbeitung auf Ihrer Einwilligung, können Sie diese jederzeit widerrufen. Außerdem können Sie bestimmten Verarbeitungen widersprechen und sich bei der zuständigen Aufsichtsbehörde beschweren.",

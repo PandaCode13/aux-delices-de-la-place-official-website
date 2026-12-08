@@ -28,7 +28,7 @@
       "title": "Hikâyemiz",
       "imageAlt": "Aux Délices De La Place fırınının cephesi",
       "imageCaption": "Fırınımızın cephesi",
-      "paragraph1": "Kasım 2017'nin sonunda Rachid ve Doriane, 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois adresinde kendi fırınlarını açtı. Müşterilerine kaliteli ürünler sunmaya kararlı, tutkulu bir ekiple küçük bir dükkânda işe başladılar.",
+      "paragraph1": "Fırın, 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois adresinde yer alır ve samimi bir mahalle ortamında kaliteli ürünler sunar.",
       "paragraph2": "Yıllar içinde fırın; ekmek ve hamur işlerinden pastalara ve lezzetli özel ürünlere uzanan geniş bir ürün yelpazesi sundu. Her ürün, eşsiz bir lezzet deneyimi sunmak için taze ve kaliteli malzemelerle özenle hazırlanır.",
       "paragraph3": "Hikâyemizi ve ürünlerimizi keşfedin; her ürünün ardındaki tutkuya ve ustalığa kendinizi bırakın."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Müşterilerimiz bize güveniyor",
       "title": "Müşteri yorumları",
-      "intro": "Güzel sözleriniz bizim için en büyük ödül.",
+      "intro": "Fırının Google profilinde yayımlanan yorumları okuyun.",
       "ratingLabel": "5 üzerinden 5 yıldız",
       "reviews": {
         "review1": "Nadir bir ustalığa sahip, gerçek bir mahalle fırını. Hayatımda yediğim en iyi kruvasanlar!",
@@ -100,7 +100,9 @@
         "review3": "Samimi karşılama ve her zaman taze ürünler. Doğum günüm için aldığım çilekli tart harikaydı.",
         "review4": "Her lokmada eski fırınların otantik tadı var. Bu kalite için teşekkürler!",
         "review5": "Eşsiz tereyağlı hamur işleri. Personel çok sevimli ve son derece profesyonel."
-      }
+      },
+      "ratingSummary": "4,4/5 · Google’da 117 yorum",
+      "googleLink": "Google yorumlarını görüntüle"
     },
     "infosPratiques": {
       "eyebrow": "Sizi ağırlamaktan mutluluk duyarız",
@@ -188,11 +190,13 @@
         "nameForm": "Şirket adı ve yasal türü",
         "phone": "Telefon numarası",
         "email": "E-posta adresi",
-        "taxNumber": "Yerel vergi numarası",
+        "taxNumber": "AB KDV numarası",
         "registrationAuthority": "Kayıt mercii",
         "manager": "Sorumlu kişi",
         "address": "Adres",
-        "shareCapital": "Sermaye"
+        "shareCapital": "Sermaye",
+        "siren": "SIREN",
+        "hosting": "Barındırma sağlayıcısı"
       },
       "close": "Kapat",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Bu web sitesi, 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Fransa adresinde bulunan Aux Délices De La Place tarafından işletilmektedir. Veri korumayla ilgili sorularınız için bize şu adresten ulaşabilirsiniz:",
         "verification": "Bu web sitesinde sunulan bilgiler ve veriler doğrudan işletme sahiplerinden doğrulanabilir.",
         "dataHeading": "İşlenen veriler",
-        "hostingData": "Web sitesini ziyaret ettiğinizde barındırma sağlayıcısı; IP adresi, isteğin tarih ve saati, tarayıcı, işletim sistemi ve ziyaret edilen sayfalar gibi hizmetin güvenliği ve çalışması için gerekli teknik verileri işleyebilir. Barındırma sağlayıcısının adı ve iletişim bilgileri bu bildirime eklenmelidir.",
+        "hostingData": "Bu web sitesi Render tarafından barındırılmaktadır. Ziyaret sırasında barındırma sağlayıcısı; IP adresi, istek tarihi ve saati, tarayıcı, işletim sistemi ve ziyaret edilen sayfalar gibi hizmetin güvenliği ve çalışması için gereken teknik verileri işleyebilir.",
         "formData": "İletişim formunu kullanırsanız girdiğiniz bilgiler (soyadı, adı, e-posta adresi, konu ve mesaj) talebinizi hazırlamak için Gmail ileti oluşturma adresine eklenir. Mesajı göndermeseniz bile bu sayfa açıldığında Google bu bilgileri alır. Mesajı gönderirseniz Google, Gmail hizmeti kapsamında mesajı ayrıca işler.",
         "googlePrivacy": "Google'ın gizlilik politikasını görüntüleyin",
         "dataUse": "Paylaştığınız veriler talebinizi yanıtlamak için kullanılır ve geçerli yasal yükümlülükler saklı kalmak kaydıyla gerekenden uzun süre saklanmaz.",
         "cookiesHeading": "Çerezler ve kitle ölçüm hizmetleri",
-        "cookiesServices": "Bu web sitesi şu anda Adobe Analytics, Google Analytics veya Facebook Pixel kullanmamakta ve çerez izin bandı içermemektedir. Pacifico yazı tipini Google Fonts üzerinden yükler; bu harici kaynak IP adresiniz gibi teknik bağlantı verilerini alabilir.",
+        "cookiesServices": "Bu web sitesi şu anda Adobe Analytics, Google Analytics veya Facebook Pixel kullanmamakta ve çerez izin bandı içermemektedir. Pacifico yazı tipi site dosyalarıyla birlikte yerel olarak barındırılır.",
         "cookiesBrowser": "Tarayıcınızı çerezleri engelleyecek veya silecek şekilde ayarlayabilirsiniz. Bazı harici kaynakların engellenmesi görüntülenmelerini etkileyebilir.",
         "rightsHeading": "Haklarınız",
         "rightsText": "GDPR kapsamında verilerinize erişim, verilerinizin düzeltilmesi veya silinmesi, işlemenin kısıtlanması ya da verilerin taşınmasını talep edebilirsiniz. İşleme izninize dayanıyorsa izninizi istediğiniz zaman geri çekebilirsiniz. Ayrıca belirli işlemlere itiraz edebilir ve yetkili denetim makamına şikâyette bulunabilirsiniz.",

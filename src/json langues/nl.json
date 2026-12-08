@@ -28,7 +28,7 @@
       "title": "Ons verhaal",
       "imageAlt": "De gevel van bakkerij Aux Délices De La Place",
       "imageCaption": "De gevel van onze bakkerij",
-      "paragraph1": "Eind november 2017 openden Rachid en Doriane hun eigen bakkerij op 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Ze begonnen in een kleine winkel met een enthousiast team dat klanten kwaliteitsproducten wilde aanbieden.",
+      "paragraph1": "De bakkerij is gevestigd op 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois, en biedt kwaliteitsproducten in een gastvrije buurtomgeving.",
       "paragraph2": "In de loop der jaren is het assortiment uitgebreid: van brood en gebak tot taarten en heerlijke creaties. Elk product wordt zorgvuldig bereid met verse ingrediënten van goede kwaliteit, voor een bijzondere smaakervaring.",
       "paragraph3": "Ontdek ons verhaal en onze producten, en laat u verrassen door de passie en het vakmanschap achter elke creatie."
     },
@@ -92,7 +92,7 @@
     "testimonials": {
       "eyebrow": "Onze klanten vertrouwen op ons",
       "title": "Klantbeoordelingen",
-      "intro": "Uw woorden zijn onze mooiste beloning.",
+      "intro": "Lees de beoordelingen op het Google-profiel van de bakkerij.",
       "ratingLabel": "5 van de 5 sterren",
       "reviews": {
         "review1": "Een echte buurtbakkerij met bijzonder vakmanschap. Dit zijn de lekkerste croissants die ik ooit heb gegeten!",
@@ -100,7 +100,9 @@
         "review3": "Hartelijke ontvangst en altijd verse producten. De aardbeientaart voor mijn verjaardag was verrukkelijk.",
         "review4": "In elke hap proef je de authentieke smaak van de bakkerijen van vroeger. Bedankt voor deze kwaliteit!",
         "review5": "Ongeëvenaarde roombotergebakjes. Het personeel is ontzettend aardig en professioneel."
-      }
+      },
+      "ratingSummary": "4,4/5 · 117 Google-beoordelingen",
+      "googleLink": "Google-beoordelingen bekijken"
     },
     "infosPratiques": {
       "eyebrow": "We heten u van harte welkom",
@@ -188,11 +190,13 @@
         "nameForm": "Naam en rechtsvorm van het bedrijf",
         "phone": "Telefoonnummer",
         "email": "E-mailadres",
-        "taxNumber": "Lokaal belastingnummer",
+        "taxNumber": "Btw-identificatienummer (EU)",
         "registrationAuthority": "Registratieautoriteit",
         "manager": "Verantwoordelijke",
         "address": "Adres",
-        "shareCapital": "Maatschappelijk kapitaal"
+        "shareCapital": "Maatschappelijk kapitaal",
+        "siren": "SIREN",
+        "hosting": "Hostingprovider"
       },
       "close": "Sluiten",
       "privacy": {
@@ -200,12 +204,12 @@
         "generalText": "Deze website wordt beheerd door Aux Délices De La Place, gevestigd aan 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, Frankrijk. Voor vragen over gegevensbescherming kunt u contact met ons opnemen via",
         "verification": "De informatie en gegevens op deze website kunnen rechtstreeks bij de eigenaren van de zaak worden gecontroleerd.",
         "dataHeading": "Verwerkte gegevens",
-        "hostingData": "Bij een bezoek aan de website kan de hostingprovider technische gegevens verwerken die nodig zijn voor de beveiliging en werking van de dienst, zoals het IP-adres, de datum en tijd van het verzoek, de browser, het besturingssysteem en de bezochte pagina’s. De naam en contactgegevens van de hostingprovider moeten in deze verklaring worden vermeld.",
+        "hostingData": "Deze website wordt gehost door Render. Tijdens uw bezoek kan de hostingprovider technische gegevens verwerken die nodig zijn voor de beveiliging en werking van de dienst, zoals het IP-adres, de datum en tijd van het verzoek, de browser, het besturingssysteem en de bezochte pagina’s.",
         "formData": "Als u het contactformulier gebruikt, worden de ingevulde gegevens (achternaam, voornaam, e-mailadres, reden en bericht) in een Gmail-opsteladres geplaatst om uw verzoek voor te bereiden. Google ontvangt deze gegevens zodra deze pagina wordt geopend, ook als u het bericht niet verstuurt. Als u het bericht verstuurt, verwerkt Google het ook via Gmail.",
         "googlePrivacy": "Bekijk het privacybeleid van Google",
         "dataUse": "De verstrekte gegevens worden gebruikt om uw verzoek te beantwoorden en niet langer bewaard dan nodig is, met inachtneming van toepasselijke wettelijke verplichtingen.",
         "cookiesHeading": "Cookies en diensten voor publieksmeting",
-        "cookiesServices": "Deze website gebruikt momenteel geen Adobe Analytics, Google Analytics of Facebook Pixel en heeft geen cookietoestemmingsbanner. Het lettertype Pacifico wordt geladen via Google Fonts; deze externe bron kan technische verbindingsgegevens ontvangen, zoals uw IP-adres.",
+        "cookiesServices": "Deze website gebruikt momenteel geen Adobe Analytics, Google Analytics of Facebook Pixel en heeft geen cookietoestemmingsbanner. Het lettertype Pacifico wordt lokaal bij de websitebestanden gehost.",
         "cookiesBrowser": "U kunt uw browser instellen om cookies te blokkeren of te verwijderen. Het blokkeren van bepaalde externe bronnen kan de weergave ervan beïnvloeden.",
         "rightsHeading": "Uw rechten",
         "rightsText": "Op grond van de AVG kunt u verzoeken om inzage in, correctie of verwijdering van uw gegevens, beperking van de verwerking of overdraagbaarheid. Als de verwerking op uw toestemming berust, kunt u die op elk moment intrekken. U kunt ook bezwaar maken tegen bepaalde verwerkingen en een klacht indienen bij de bevoegde toezichthouder.",
