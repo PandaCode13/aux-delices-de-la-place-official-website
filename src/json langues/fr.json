@@ -21,7 +21,7 @@
     "heroPage": {
       "eyebrow": "Boulangerie · Pâtisserie · Confiserie",
       "title": "Aux Délices De La Place",
-      "description": "Une adresse gourmande au cœur d’Aulnay-Sous-Bois",
+      "description": "Depuis 2017, au 3 place Jean-Claude-Abrioux, à Aulnay-sous-Bois.",
       "discoverProducts": "Découvrir nos produits",
       "findUs": "Nous trouver"
     },
@@ -29,14 +29,14 @@
       "title": "Notre Histoire",
       "imageAlt": "Façade de la boulangerie Aux Délices De La Place",
       "imageCaption": "La façade de notre boulangerie",
-      "paragraph1": "À la fin du mois de novembre 2017, Rachid et Doriane créent leur propre boulangerie au 3 place Jean-Claude-Abrioux, 93600 Aulnay-sous-Bois. Ils commencent dans un petit local avec une équipe passionnée, déterminée à offrir des produits de qualité à ses clients.",
-      "paragraph2": "Au fil des années, la boulangerie propose une large gamme de produits, du pain et des viennoiseries aux pâtisseries et créations gourmandes. Chaque produit est préparé avec soin à partir d’ingrédients frais et de qualité, pour garantir une expérience gustative exceptionnelle.",
-      "paragraph3": "Venez découvrir notre histoire et nos produits, et laissez-vous séduire par la passion et le savoir-faire qui se cachent derrière chaque création."
+      "paragraph1": "Rachid et Doriane ont ouvert la boulangerie en novembre 2017, au 3 place Jean-Claude-Abrioux, à Aulnay-sous-Bois.",
+      "paragraph2": "La boutique propose du pain, des viennoiseries, des pâtisseries et des confiseries.",
+      "paragraph3": "La boutique se trouve place Jean-Claude-Abrioux. Les horaires et les coordonnées sont indiqués plus bas."
     },
     "services": {
       "eyebrow": "À votre service",
       "title": "Nos services",
-      "intro": "Des services pensés pour vous accueillir simplement, vous accompagner au quotidien et rendre vos événements mémorables.",
+      "intro": "À emporter, accès PMR et commandes pour vos événements : retrouvez ici les services proposés par la boutique.",
       "items": {
         "takeaway": {
           "title": "À emporter",
@@ -61,9 +61,9 @@
       }
     },
     "products": {
-      "eyebrow": "Fait avec gourmandise",
+      "eyebrow": "À la boutique",
       "title": "Nos produits",
-      "intro": "Découvrez les spécialités de la maison, préparées pour accompagner tous vos moments gourmands.",
+      "intro": "Pains, viennoiseries, pâtisseries et confiseries.",
       "viewMore": "Voir plus",
       "cataloguePrompt": "Envie de tout découvrir ?",
       "catalogueLink": "Allez dans le catalogue",
@@ -93,18 +93,10 @@
       }
     },
     "testimonials": {
-      "eyebrow": "Ils nous font confiance",
-      "title": "Avis de nos clients",
-      "intro": "Vos mots sont notre plus belle récompense.",
-      "ratingLabel": "5 étoiles sur 5",
-      "googleSummary": "4,4/5 étoiles · 117 avis Google",
-      "reviews": {
-        "review1": "Une vraie boulangerie de quartier avec un savoir-faire rare. Les croissants sont les meilleurs que j’aie mangés !",
-        "review2": "Le pain de campagne est exceptionnel. On sent le travail artisanal et le levain naturel. Je recommande vivement.",
-        "review3": "Accueil chaleureux et produits toujours frais. La tarte aux fraises de mon anniversaire était divine.",
-        "review4": "On retrouve dans chaque bouchée le goût authentique des boulangeries d’antan. Merci pour cette qualité !",
-        "review5": "Des viennoiseries au beurre incomparables. Le personnel est adorable et très professionnel."
-      }
+      "eyebrow": "Sur Google",
+      "title": "Avis clients",
+      "intro": "Consultez les avis publiés sur Google et partagez votre expérience.",
+      "googleSummary": "Voir les avis Google"
     },
     "infosPratiques": {
       "eyebrow": "On vous accueille",

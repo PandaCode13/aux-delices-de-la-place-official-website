@@ -8,6 +8,7 @@
 .navigation a {
   color: var(--creme);
   font-size: 13px;
+  padding: 4px 8px;
   text-decoration: none;
   transition: color 160ms ease;
 }

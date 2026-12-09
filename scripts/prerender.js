@@ -22,7 +22,7 @@ try {
 
   async function renderPage(isCataloguePage, outputPath) {
     let renderedApp = renderToString(createElement(App, { isCataloguePage }));
-    const sourceImages = [...renderedApp.matchAll(/\/src\/photos\/([^"/?#]+)/g)];
+    const sourceImages = [...renderedApp.matchAll(/\/src\/photos\/([^"?#]+)/g)];
 
     for (const [, encodedFilename] of sourceImages) {
       const filename = decodeURIComponent(encodedFilename);

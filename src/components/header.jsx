@@ -1,3 +1,4 @@
+import pathToLogo from "../photos/Logo/Logo official.jpeg";
 import { useState } from "react";
 import "../style/header.css";
 import Nav from "./Navbar.jsx";
@@ -19,7 +20,7 @@ function Header({ isCataloguePage = false }) {
                 aria-label={translate("header.brand")}
                 data-i18n-aria-label="header.brand"
             >
-                <span className="marque-symbole" aria-hidden="true">ADP</span>
+                <img src={pathToLogo} alt="" />
                 <span className="marque-nom" dir="ltr" data-i18n="header.brand">
                     {translate("header.brand")}
                 </span>

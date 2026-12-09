@@ -20,6 +20,14 @@
   text-decoration: none;
 }
 
+.marque img {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 .marque-symbole {
   display: grid;
   width: 44px;

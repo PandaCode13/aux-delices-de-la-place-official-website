@@ -52,6 +52,22 @@ npm run preview
 
 Les images importées depuis `src/photos/` sont compilées par Vite dans `dist/assets/`. Le script de pré-rendu remplace également les chemins d’images de développement par ceux du build de production.
 
+## Utiliser Docker
+
+Construire l’image depuis la racine du dépôt :
+
+```bash
+docker build -t boulangerie .
+```
+
+Lancer le conteneur et ouvrir le site sur [http://localhost:8080](http://localhost:8080) :
+
+```bash
+docker run --rm -p 8080:80 boulangerie
+```
+
+L’image compile le site avec Node.js, puis le sert avec Nginx.
+
 ## Déploiement sur Render
 
 Configurer le service Render comme site statique :
