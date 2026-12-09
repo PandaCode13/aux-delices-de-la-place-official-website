@@ -8,6 +8,7 @@
       "openMenu": "Otvori izbornik",
       "closeMenu": "Zatvori izbornik",
       "home": "Početna",
+      "returnHome": "Povratak na početnu stranicu",
       "history": "Povijest",
       "services": "Usluge",
       "products": "Proizvodi",
@@ -66,6 +67,8 @@
       "viewMore": "Saznajte više",
       "cataloguePrompt": "Želite li otkriti baš sve?",
       "catalogueLink": "Pogledajte katalog",
+      "allCategories": "Sve kategorije",
+      "cataloguePageTitle": "Katalog pekarnice",
       "categories": {
         "bread": {
           "title": "Kruh i baguette",
@@ -94,6 +97,7 @@
       "title": "Recenzije naših kupaca",
       "intro": "Vaše su nam riječi najveća nagrada.",
       "ratingLabel": "5 od 5 zvjezdica",
+      "googleSummary": "4,4/5 zvjezdica · 117 recenzija na Googleu",
       "reviews": {
         "review1": "Prava kvartovska pekarnica s rijetkim umijećem. Ovo su najbolji kroasani koje sam ikad jela!",
         "review2": "Seoski kruh je izvanredan. Osjete se obrtnički rad i prirodni kvasac. Toplo preporučujem.",

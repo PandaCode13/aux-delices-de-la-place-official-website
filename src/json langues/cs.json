@@ -8,6 +8,7 @@
       "openMenu": "Otevřít nabídku",
       "closeMenu": "Zavřít nabídku",
       "home": "Domů",
+      "returnHome": "Zpět na úvodní stránku",
       "history": "Historie",
       "services": "Služby",
       "products": "Produkty",
@@ -66,6 +67,8 @@
       "viewMore": "Zjistit více",
       "cataloguePrompt": "Chcete objevit úplně vše?",
       "catalogueLink": "Přejít do katalogu",
+      "allCategories": "Všechny kategorie",
+      "cataloguePageTitle": "Katalog pekárny",
       "categories": {
         "bread": {
           "title": "Chléb a bagety",
@@ -94,6 +97,7 @@
       "title": "Hodnocení našich zákazníků",
       "intro": "Vaše slova jsou naší největší odměnou.",
       "ratingLabel": "5 hvězdiček z 5",
+      "googleSummary": "4,4/5 hvězdičky · 117 recenzí na Googlu",
       "reviews": {
         "review1": "Opravdová místní pekárna se vzácným řemeslným umem. Lepší croissanty jsem ještě nejedla!",
         "review2": "Farmářský chléb je výjimečný. Je znát poctivá ruční práce i přírodní kvásek. Vřele doporučuji.",

@@ -2,7 +2,7 @@ import { useRef } from "react";
 import "../style/footer.css";
 import { useLanguage } from "../useLanguage.js";
 
-function Footer() {
+function Footer({ isCataloguePage = false }) {
   const { language, translate } = useLanguage();
   const legalDialogRef = useRef(null);
   const privacyDialogRef = useRef(null);
@@ -104,7 +104,10 @@ function Footer() {
           >
             {translate("footer.privacyLink")}
           </button>
-          <a href="#accueil" className="site-footer__top-link">
+          <a
+            href={isCataloguePage ? "#top" : "#accueil"}
+            className="site-footer__top-link"
+          >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="m6 14 6-6 6 6M12 8v12" />
             </svg>

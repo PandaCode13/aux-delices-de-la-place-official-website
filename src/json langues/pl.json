@@ -8,6 +8,7 @@
       "openMenu": "Otwórz menu",
       "closeMenu": "Zamknij menu",
       "home": "Strona główna",
+      "returnHome": "Powrót na stronę główną",
       "history": "Historia",
       "services": "Usługi",
       "products": "Produkty",
@@ -66,6 +67,8 @@
       "viewMore": "Zobacz więcej",
       "cataloguePrompt": "Chcesz odkryć wszystko?",
       "catalogueLink": "Przejdź do katalogu",
+      "allCategories": "Wszystkie kategorie",
+      "cataloguePageTitle": "Katalog piekarni",
       "categories": {
         "bread": {
           "title": "Chleby i bagietki",
@@ -94,6 +97,7 @@
       "title": "Opinie naszych klientów",
       "intro": "Państwa słowa są dla nas największą nagrodą.",
       "ratingLabel": "5 na 5 gwiazdek",
+      "googleSummary": "4,4/5 gwiazdki · 117 opinii w Google",
       "reviews": {
         "review1": "Prawdziwa lokalna piekarnia z niezwykłym kunsztem. To najlepsze croissanty, jakie jadłam!",
         "review2": "Chleb wiejski jest wyjątkowy. Czuć rzemieślniczą pracę i naturalny zakwas. Gorąco polecam.",

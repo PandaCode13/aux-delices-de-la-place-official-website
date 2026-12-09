@@ -8,6 +8,7 @@
       "openMenu": "Menü megnyitása",
       "closeMenu": "Menü bezárása",
       "home": "Kezdőlap",
+      "returnHome": "Vissza a főoldalra",
       "history": "Történetünk",
       "services": "Szolgáltatások",
       "products": "Termékek",
@@ -66,6 +67,8 @@
       "viewMore": "További információ",
       "cataloguePrompt": "Szeretne mindent felfedezni?",
       "catalogueLink": "Ugrás a katalógushoz",
+      "allCategories": "Minden kategória",
+      "cataloguePageTitle": "A pékség katalógusa",
       "categories": {
         "bread": {
           "title": "Kenyerek és baguette-ek",
@@ -94,6 +97,7 @@
       "title": "Vásárlóink véleménye",
       "intro": "Kedves szavaik jelentik számunkra a legnagyobb jutalmat.",
       "ratingLabel": "5 csillag az 5-ből",
+      "googleSummary": "4,4/5 csillag · 117 Google-értékelés",
       "reviews": {
         "review1": "Igazi környékbeli pékség ritka szakértelemmel. Ezek a legjobb croissant-ok, amelyeket valaha ettem!",
         "review2": "A parasztkenyér kivételes. Érezni rajta a kézműves munkát és a természetes kovászt. Szívből ajánlom.",
