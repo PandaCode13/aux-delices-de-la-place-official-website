@@ -77,7 +77,7 @@ function Nav({ isOpen, isCataloguePage = false, onNavigate }) {
           <a href={homeAnchor("payment")} onClick={handleNavigate} data-i18n="header.payment">
             {translate("header.payment")}
           </a>
-          <a href={catalogueUrl} onClick={handleNavigate} data-i18n="header.products">
+          <a href={homeAnchor("products")} onClick={handleNavigate} data-i18n="header.products">
             {translate("header.products")}
           </a>
           <a href={homeAnchor("avis")} onClick={handleNavigate} data-i18n="header.testimonials">

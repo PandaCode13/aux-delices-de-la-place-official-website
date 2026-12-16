@@ -1,5 +1,5 @@
 import "../style/products.css";
-import { catalogueCategories } from "./catalogueData.js";
+import { catalogueCategories, products } from "../products/products.js";
 import { useLanguage } from "../useLanguage.js";
 
 function Products() {
@@ -27,13 +27,13 @@ function Products() {
       </header>
 
       <div className="products__grid" id="catalogue-preview">
-        {catalogueCategories.map(({ key, image }, index) => (
+        {catalogueCategories.map(({ key, title, image }, index) => (
           <article className="product-card" key={key}>
             <div className="product-card__image-wrap">
               <img
                 className="product-card__image"
                 src={image}
-                alt={translate(`products.categories.${key}.imageAlt`)}
+                alt={title}
                 loading="lazy"
               />
               <span className="product-card__number" aria-hidden="true">
@@ -42,10 +42,10 @@ function Products() {
             </div>
             <div className="product-card__content">
               <h3 className="product-card__title">
-                {translate(`products.categories.${key}.title`)}
+                {title}
               </h3>
               <p className="product-card__description">
-                {translate(`products.categories.${key}.description`)}
+                {products.filter((product) => product.category === key).length} produits au catalogue.
               </p>
               <a
                 className="product-card__more"
