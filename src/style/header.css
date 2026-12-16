@@ -21,16 +21,12 @@
 }
 
 .marque-symbole {
-  display: grid;
+  display: block;
   width: 44px;
   height: 44px;
-  place-items: center;
-  border: 1px solid var(--chene);
+  flex: 0 0 44px;
   border-radius: 50%;
-  color: var(--creme);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 13px;
-  letter-spacing: 0.04em;
+  object-fit: cover;
 }
 
 .marque-nom {

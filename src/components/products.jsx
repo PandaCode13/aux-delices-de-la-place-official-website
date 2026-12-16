@@ -1,37 +1,11 @@
 import "../style/products.css";
-import breadImage from "../photos/Hero-section.jpg";
-import viennoiseriesImage from "../photos/Viennoiseries.jpg";
-import pastriesImage from "../photos/Patisseries.jpg";
-import treatsImage from "../photos/Gourmandises.jpg";
+import { catalogueCategories } from "./catalogueData.js";
 import { useLanguage } from "../useLanguage.js";
-
-const catalogueUrl = "./catalogue.jsx";
-
-const categories = [
-  {
-    key: "bread",
-    image: breadImage,
-    lienUrl: catalogueUrl,
-  },
-  {
-    key: "viennoiseries",
-    image: viennoiseriesImage,
-    lienUrl: catalogueUrl,
-  },
-  {
-    key: "pastries",
-    image: pastriesImage,
-    lienUrl: catalogueUrl,
-  },
-  {
-    key: "sweetCreations",
-    image: treatsImage,
-    lienUrl: catalogueUrl,
-  },
-];
 
 function Products() {
   const { language, translate } = useLanguage();
+  const catalogueUrl =
+    language === "fr" ? "/catalogue/" : `/catalogue/?lang=${language}`;
 
   return (
     <section
@@ -52,30 +26,32 @@ function Products() {
         </p>
       </header>
 
-      <div className="products__grid" id="catalogue">
-        {categories.map(({ key, image, lienUrl }, index) => (
+      <div className="products__grid" id="catalogue-preview">
+        {catalogueCategories.map(({ key, image }, index) => (
           <article className="product-card" key={key}>
             <div className="product-card__image-wrap">
               <img
                 className="product-card__image"
                 src={image}
                 alt={translate(`products.categories.${key}.imageAlt`)}
-                data-i18n-alt={`products.categories.${key}.imageAlt`}
                 loading="lazy"
               />
-              <span className="product-card__number">
+              <span className="product-card__number" aria-hidden="true">
                 {String(index + 1).padStart(2, "0")}
               </span>
             </div>
             <div className="product-card__content">
-              <h3 className="product-card__title" data-i18n={`products.categories.${key}.title`}>
+              <h3 className="product-card__title">
                 {translate(`products.categories.${key}.title`)}
               </h3>
-              <p className="product-card__description" data-i18n={`products.categories.${key}.description`}>
+              <p className="product-card__description">
                 {translate(`products.categories.${key}.description`)}
               </p>
-              <a className="product-card__more" href={lienUrl}>
-                <span data-i18n="products.viewMore">{translate("products.viewMore")}</span>
+              <a
+                className="product-card__more"
+                href={`${catalogueUrl}#catalogue-${key}`}
+              >
+                <span>{translate("products.viewMore")}</span>
                 <span className="product-card__more-icon" aria-hidden="true">
                   +
                 </span>
@@ -86,9 +62,9 @@ function Products() {
       </div>
 
       <div className="products__catalogue-cta">
-        <p data-i18n="products.cataloguePrompt">{translate("products.cataloguePrompt")}</p>
+        <p>{translate("products.cataloguePrompt")}</p>
         <a className="products__catalogue-link" href={catalogueUrl}>
-          <span data-i18n="products.catalogueLink">{translate("products.catalogueLink")}</span>
+          <span>{translate("products.catalogueLink")}</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>

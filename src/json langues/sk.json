@@ -8,6 +8,7 @@
       "openMenu": "Otvoriť ponuku",
       "closeMenu": "Zavrieť ponuku",
       "home": "Domov",
+      "returnHome": "Späť na domovskú stránku",
       "history": "História",
       "services": "Služby",
       "products": "Produkty",
@@ -66,6 +67,8 @@
       "viewMore": "Zistiť viac",
       "cataloguePrompt": "Chcete objaviť úplne všetko?",
       "catalogueLink": "Prejsť do katalógu",
+      "allCategories": "Všetky kategórie",
+      "cataloguePageTitle": "Katalóg pekárne",
       "categories": {
         "bread": {
           "title": "Chlieb a bagety",
@@ -94,6 +97,7 @@
       "title": "Recenzie našich zákazníkov",
       "intro": "Vaše slová sú pre nás tou najväčšou odmenou.",
       "ratingLabel": "5 z 5 hviezdičiek",
+      "googleSummary": "4,4/5 hviezdičky · 117 recenzií na Googli",
       "reviews": {
         "review1": "Skutočná miestna pekáreň so vzácnym remeselným umením. Lepšie croissanty som ešte nejedla!",
         "review2": "Vidiecky chlieb je výnimočný. Cítiť poctivú ručnú prácu aj prírodný kvások. Vrelo odporúčam.",

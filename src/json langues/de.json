@@ -8,6 +8,7 @@
       "openMenu": "Menü öffnen",
       "closeMenu": "Menü schließen",
       "home": "Startseite",
+      "returnHome": "Zurück zur Startseite",
       "history": "Geschichte",
       "services": "Dienstleistungen",
       "products": "Produkte",
@@ -66,6 +67,8 @@
       "viewMore": "Mehr erfahren",
       "cataloguePrompt": "Möchten Sie alles entdecken?",
       "catalogueLink": "Zum Katalog",
+      "allCategories": "Alle Kategorien",
+      "cataloguePageTitle": "Bäckerei-Katalog",
       "categories": {
         "bread": {
           "title": "Brot und Baguettes",
@@ -94,6 +97,7 @@
       "title": "Kundenbewertungen",
       "intro": "Ihre Worte sind unser schönster Lohn.",
       "ratingLabel": "5 von 5 Sternen",
+      "googleSummary": "4,4/5 Sterne · 117 Google-Bewertungen",
       "reviews": {
         "review1": "Eine echte Bäckerei um die Ecke mit seltenem handwerklichem Können. Die Croissants sind die besten, die ich je gegessen habe!",
         "review2": "Das Bauernbrot ist außergewöhnlich. Man schmeckt die handwerkliche Arbeit und den Natursauerteig. Sehr zu empfehlen.",

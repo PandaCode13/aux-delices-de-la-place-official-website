@@ -8,6 +8,7 @@
       "openMenu": "Menu openen",
       "closeMenu": "Menu sluiten",
       "home": "Home",
+      "returnHome": "Terug naar home",
       "history": "Geschiedenis",
       "services": "Diensten",
       "products": "Producten",
@@ -66,6 +67,8 @@
       "viewMore": "Meer bekijken",
       "cataloguePrompt": "Wilt u alles ontdekken?",
       "catalogueLink": "Naar de catalogus",
+      "allCategories": "Alle categorieën",
+      "cataloguePageTitle": "Catalogus van de bakkerij",
       "categories": {
         "bread": {
           "title": "Brood en baguettes",
@@ -94,6 +97,7 @@
       "title": "Klantbeoordelingen",
       "intro": "Uw woorden zijn onze mooiste beloning.",
       "ratingLabel": "5 van de 5 sterren",
+      "googleSummary": "4,4/5 sterren · 117 Google-beoordelingen",
       "reviews": {
         "review1": "Een echte buurtbakkerij met bijzonder vakmanschap. Dit zijn de lekkerste croissants die ik ooit heb gegeten!",
         "review2": "Het boerenbrood is uitzonderlijk. Je proeft het ambachtelijke werk en het natuurlijke zuurdesem. Echt een aanrader.",

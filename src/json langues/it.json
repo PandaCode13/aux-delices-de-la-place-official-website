@@ -8,6 +8,7 @@
       "openMenu": "Apri il menu",
       "closeMenu": "Chiudi il menu",
       "home": "Home",
+      "returnHome": "Torna alla home",
       "history": "Storia",
       "services": "Servizi",
       "products": "Prodotti",
@@ -66,6 +67,8 @@
       "viewMore": "Scopri di più",
       "cataloguePrompt": "Volete scoprire tutto?",
       "catalogueLink": "Vai al catalogo",
+      "allCategories": "Tutte le categorie",
+      "cataloguePageTitle": "Catalogo della panetteria",
       "categories": {
         "bread": {
           "title": "Pane e baguette",
@@ -94,6 +97,7 @@
       "title": "Recensioni dei clienti",
       "intro": "Le vostre parole sono la nostra ricompensa più grande.",
       "ratingLabel": "5 stelle su 5",
+      "googleSummary": "4,4/5 stelle · 117 recensioni Google",
       "reviews": {
         "review1": "Una vera panetteria di quartiere con una rara maestria. I croissant più buoni che abbia mai mangiato!",
         "review2": "Il pane di campagna è eccezionale. Si sentono il lavoro artigianale e il lievito naturale. Lo consiglio vivamente.",
