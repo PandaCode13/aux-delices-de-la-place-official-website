@@ -8,6 +8,7 @@
       "openMenu": "Abrir menu",
       "closeMenu": "Fechar menu",
       "home": "Início",
+      "returnHome": "Voltar à página inicial",
       "history": "História",
       "services": "Serviços",
       "products": "Produtos",
@@ -66,6 +67,8 @@
       "viewMore": "Ver mais",
       "cataloguePrompt": "Quer descobrir tudo?",
       "catalogueLink": "Ir para o catálogo",
+      "allCategories": "Todas as categorias",
+      "cataloguePageTitle": "Catálogo da padaria",
       "categories": {
         "bread": {
           "title": "Pães e baguetes",
@@ -94,6 +97,7 @@
       "title": "Opiniões dos nossos clientes",
       "intro": "As suas palavras são a nossa maior recompensa.",
       "ratingLabel": "5 em 5 estrelas",
+      "googleSummary": "4,4/5 estrelas · 117 avaliações no Google",
       "reviews": {
         "review1": "Uma verdadeira padaria de bairro com um saber-fazer raro. Os melhores croissants que já comi!",
         "review2": "O pão rústico é excecional. Nota-se o trabalho artesanal e a massa-mãe natural. Recomendo vivamente.",

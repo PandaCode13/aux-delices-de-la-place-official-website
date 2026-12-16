@@ -8,6 +8,7 @@
       "openMenu": "Open menu",
       "closeMenu": "Close menu",
       "home": "Home",
+      "returnHome": "Back to home",
       "history": "Our story",
       "services": "Services",
       "products": "Products",
@@ -66,6 +67,8 @@
       "viewMore": "Learn more",
       "cataloguePrompt": "Would you like to discover everything?",
       "catalogueLink": "Browse the catalogue",
+      "allCategories": "All categories",
+      "cataloguePageTitle": "Bakery catalogue",
       "categories": {
         "bread": {
           "title": "Breads & baguettes",
@@ -94,6 +97,7 @@
       "title": "Customer reviews",
       "intro": "Your kind words are our greatest reward.",
       "ratingLabel": "5 out of 5 stars",
+      "googleSummary": "4.4/5 stars · 117 Google reviews",
       "reviews": {
         "review1": "A true neighbourhood bakery with rare craftsmanship. These are the best croissants I have ever had!",
         "review2": "The country loaf is exceptional. You can taste the craftsmanship and natural sourdough. Highly recommended.",

@@ -8,6 +8,7 @@
       "openMenu": "Menüyü aç",
       "closeMenu": "Menüyü kapat",
       "home": "Ana Sayfa",
+      "returnHome": "Ana sayfaya dön",
       "history": "Hikâyemiz",
       "services": "Hizmetler",
       "products": "Ürünler",
@@ -66,6 +67,8 @@
       "viewMore": "Daha fazlası",
       "cataloguePrompt": "Her şeyi keşfetmek ister misiniz?",
       "catalogueLink": "Kataloğa göz atın",
+      "allCategories": "Tüm kategoriler",
+      "cataloguePageTitle": "Fırın kataloğu",
       "categories": {
         "bread": {
           "title": "Ekmek ve baget",
@@ -94,6 +97,7 @@
       "title": "Müşteri yorumları",
       "intro": "Güzel sözleriniz bizim için en büyük ödül.",
       "ratingLabel": "5 üzerinden 5 yıldız",
+      "googleSummary": "4,4/5 yıldız · Google'da 117 yorum",
       "reviews": {
         "review1": "Nadir bir ustalığa sahip, gerçek bir mahalle fırını. Hayatımda yediğim en iyi kruvasanlar!",
         "review2": "Köy ekmeği olağanüstü. El emeği ve doğal ekşi maya hemen hissediliyor. Kesinlikle tavsiye ederim.",

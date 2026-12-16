@@ -8,6 +8,7 @@
       "openMenu": "Ouvrir le menu",
       "closeMenu": "Fermer le menu",
       "home": "Accueil",
+      "returnHome": "Retour à l’accueil",
       "history": "Histoire",
       "services": "Services",
       "products": "Produits",
@@ -66,6 +67,8 @@
       "viewMore": "Voir plus",
       "cataloguePrompt": "Envie de tout découvrir ?",
       "catalogueLink": "Allez dans le catalogue",
+      "allCategories": "Toutes les catégories",
+      "cataloguePageTitle": "Catalogue de la boulangerie",
       "categories": {
         "bread": {
           "title": "Pains & baguettes",
@@ -94,6 +97,7 @@
       "title": "Avis de nos clients",
       "intro": "Vos mots sont notre plus belle récompense.",
       "ratingLabel": "5 étoiles sur 5",
+      "googleSummary": "4,4/5 étoiles · 117 avis Google",
       "reviews": {
         "review1": "Une vraie boulangerie de quartier avec un savoir-faire rare. Les croissants sont les meilleurs que j’aie mangés !",
         "review2": "Le pain de campagne est exceptionnel. On sent le travail artisanal et le levain naturel. Je recommande vivement.",

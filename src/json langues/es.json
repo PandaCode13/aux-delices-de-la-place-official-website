@@ -8,6 +8,7 @@
       "openMenu": "Abrir menú",
       "closeMenu": "Cerrar menú",
       "home": "Inicio",
+      "returnHome": "Volver al inicio",
       "history": "Historia",
       "services": "Servicios",
       "products": "Productos",
@@ -66,6 +67,8 @@
       "viewMore": "Ver más",
       "cataloguePrompt": "¿Quiere descubrirlo todo?",
       "catalogueLink": "Ir al catálogo",
+      "allCategories": "Todas las categorías",
+      "cataloguePageTitle": "Catálogo de la panadería",
       "categories": {
         "bread": {
           "title": "Panes y baguettes",
@@ -94,6 +97,7 @@
       "title": "Opiniones de nuestros clientes",
       "intro": "Sus palabras son nuestra mejor recompensa.",
       "ratingLabel": "5 de 5 estrellas",
+      "googleSummary": "4,4/5 estrellas · 117 reseñas de Google",
       "reviews": {
         "review1": "Una auténtica panadería de barrio con un saber hacer excepcional. ¡Los mejores cruasanes que he probado!",
         "review2": "El pan de campo es excepcional. Se nota el trabajo artesanal y la masa madre natural. Muy recomendable.",

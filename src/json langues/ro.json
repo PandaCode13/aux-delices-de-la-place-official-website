@@ -8,6 +8,7 @@
       "openMenu": "Deschide meniul",
       "closeMenu": "Închide meniul",
       "home": "Acasă",
+      "returnHome": "Înapoi la pagina principală",
       "history": "Istoric",
       "services": "Servicii",
       "products": "Produse",
@@ -66,6 +67,8 @@
       "viewMore": "Află mai multe",
       "cataloguePrompt": "Doriți să descoperiți totul?",
       "catalogueLink": "Accesați catalogul",
+      "allCategories": "Toate categoriile",
+      "cataloguePageTitle": "Catalogul brutăriei",
       "categories": {
         "bread": {
           "title": "Pâine și baghete",
@@ -94,6 +97,7 @@
       "title": "Recenziile clienților noștri",
       "intro": "Cuvintele dumneavoastră sunt cea mai frumoasă răsplată.",
       "ratingLabel": "5 din 5 stele",
+      "googleSummary": "4,4/5 stele · 117 de recenzii Google",
       "reviews": {
         "review1": "O brutărie de cartier autentică, cu o măiestrie rară. Cei mai buni croasanți pe care i-am mâncat vreodată!",
         "review2": "Pâinea rustică este excepțională. Se simt munca artizanală și maiaua naturală. O recomand cu drag.",

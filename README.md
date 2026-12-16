@@ -101,3 +101,19 @@ Aux Délices De La Place
 3 place Jean Claude Abrioux  
 93600 Aulnay-sous-Bois, France  
 [douioubourges@gmail.com](mailto:douioubourges@gmail.com)
+
+## Utiliser Docker
+
+Construire l’image depuis la racine du dépôt :
+
+```bash
+docker build -t boulangerie .
+```
+
+Lancer le conteneur :
+
+```bash
+docker run --rm -p 8080:80 boulangerie
+```
+
+Le site est accessible sur [http://127.0.0.1:8080](http://127.0.0.1:8080). Le conteneur reste actif dans le terminal ; utilisez `Ctrl+C` pour l’arrêter.
