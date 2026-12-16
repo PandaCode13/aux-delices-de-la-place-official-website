@@ -42,7 +42,9 @@ function Testimonials() {
           {translate("testimonials.eyebrow")}
         </p>
         <h2 className="testimonials__title" id="testimonials-title">
-          <span data-i18n="testimonials.title">{translate("testimonials.title")}</span>
+          <span data-i18n="testimonials.title">
+            {translate("testimonials.title")}
+          </span>
         </h2>
         <p className="testimonials__intro" data-i18n="testimonials.intro">
           {translate("testimonials.intro")}
