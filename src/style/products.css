@@ -375,6 +375,20 @@
   font-weight: 500;
 }
 
+.product-card__details {
+  display: grid;
+  gap: 0.6rem;
+  width: 100%;
+  margin: 0 0 1rem;
+  color: rgb(21 21 21 / 76%);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.product-card__detail {
+  margin: 0;
+}
+
 .product-card__allergens {
   position: relative;
   overflow: hidden;
