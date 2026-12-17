@@ -69,6 +69,23 @@
       "catalogueLink": "Przejdź do katalogu",
       "allCategories": "Wszystkie kategorie",
       "cataloguePageTitle": "Katalog piekarni",
+      "catalogue": {
+        "categoriesHeading": "Kategorie",
+        "filterLabel": "Filtruj według kategorii",
+        "displayTitle": "Produkty",
+        "priceOnRequest": "Zapytaj sprzedawcę o cenę",
+        "showAllergens": "Pokaż alergeny",
+        "hideAllergens": "Ukryj alergeny",
+        "allergensOnRequest": "Zapytaj sprzedawcę o alergeny w tym produkcie.",
+        "productsCount": "produktów w katalogu",
+        "categories": {
+          "breadViennoiseries": "Pieczywo i wypieki",
+          "sandwiches": "Kanapki i pizza",
+          "snacks": "Przekąski",
+          "drinks": "Napoje",
+          "desserts": "Desery"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Chleby i bagietki",

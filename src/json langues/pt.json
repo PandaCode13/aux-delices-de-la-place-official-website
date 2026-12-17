@@ -69,6 +69,23 @@
       "catalogueLink": "Ir para o catálogo",
       "allCategories": "Todas as categorias",
       "cataloguePageTitle": "Catálogo da padaria",
+      "catalogue": {
+        "categoriesHeading": "Categorias",
+        "filterLabel": "Filtrar por categoria",
+        "displayTitle": "Produtos",
+        "priceOnRequest": "Pergunte ao vendedor",
+        "showAllergens": "Ver alergénios",
+        "hideAllergens": "Ocultar alergénios",
+        "allergensOnRequest": "Pergunte ao vendedor sobre os alergénios deste produto.",
+        "productsCount": "produtos no catálogo",
+        "categories": {
+          "breadViennoiseries": "Pães e pastelaria",
+          "sandwiches": "Sanduíches e pizzas",
+          "snacks": "Lanches",
+          "drinks": "Bebidas",
+          "desserts": "Sobremesas"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Pães e baguetes",

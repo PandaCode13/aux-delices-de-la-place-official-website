@@ -69,6 +69,23 @@
       "catalogueLink": "Kataloğa göz atın",
       "allCategories": "Tüm kategoriler",
       "cataloguePageTitle": "Fırın kataloğu",
+      "catalogue": {
+        "categoriesHeading": "Kategoriler",
+        "filterLabel": "Kategoriye göre filtrele",
+        "displayTitle": "Ürünler",
+        "priceOnRequest": "Fiyatı satıcıya sorun",
+        "showAllergens": "Alerjenleri göster",
+        "hideAllergens": "Alerjenleri gizle",
+        "allergensOnRequest": "Bu ürünün alerjenleri için lütfen satıcıya danışın.",
+        "productsCount": "ürün katalogda",
+        "categories": {
+          "breadViennoiseries": "Ekmek ve hamur işleri",
+          "sandwiches": "Sandviçler ve pizzalar",
+          "snacks": "Atıştırmalıklar",
+          "drinks": "İçecekler",
+          "desserts": "Tatlılar"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Ekmek ve baget",

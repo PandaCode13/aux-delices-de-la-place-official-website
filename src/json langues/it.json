@@ -69,6 +69,23 @@
       "catalogueLink": "Vai al catalogo",
       "allCategories": "Tutte le categorie",
       "cataloguePageTitle": "Catalogo della panetteria",
+      "catalogue": {
+        "categoriesHeading": "Categorie",
+        "filterLabel": "Filtra per categoria",
+        "displayTitle": "Prodotti",
+        "priceOnRequest": "Chiedere al venditore",
+        "showAllergens": "Mostra gli allergeni",
+        "hideAllergens": "Nascondi gli allergeni",
+        "allergensOnRequest": "Chiedi al venditore informazioni sugli allergeni di questo prodotto.",
+        "productsCount": "prodotti nel catalogo",
+        "categories": {
+          "breadViennoiseries": "Pane e prodotti da forno",
+          "sandwiches": "Panini e pizze",
+          "snacks": "Snack",
+          "drinks": "Bevande",
+          "desserts": "Dessert"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Pane e baguette",

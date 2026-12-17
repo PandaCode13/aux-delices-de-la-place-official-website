@@ -69,6 +69,23 @@
       "catalogueLink": "Pogledajte katalog",
       "allCategories": "Sve kategorije",
       "cataloguePageTitle": "Katalog pekarnice",
+      "catalogue": {
+        "categoriesHeading": "Kategorije",
+        "filterLabel": "Filtriraj po kategoriji",
+        "displayTitle": "Prikaz proizvoda",
+        "priceOnRequest": "Cijenu zatražite od prodavača",
+        "showAllergens": "Prikaži alergene",
+        "hideAllergens": "Sakrij alergene",
+        "allergensOnRequest": "Za informacije o alergenima ovog proizvoda obratite se prodavaču.",
+        "productsCount": "proizvoda u katalogu",
+        "categories": {
+          "breadViennoiseries": "Kruh i peciva",
+          "sandwiches": "Sendviči i pizze",
+          "snacks": "Grickalice",
+          "drinks": "Pića",
+          "desserts": "Deserti"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Kruh i baguette",

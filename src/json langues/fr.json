@@ -69,6 +69,23 @@
       "catalogueLink": "Allez dans le catalogue",
       "allCategories": "Toutes les catégories",
       "cataloguePageTitle": "Catalogue de la boulangerie",
+      "catalogue": {
+        "categoriesHeading": "Catégories",
+        "filterLabel": "Filtrer par catégorie",
+        "displayTitle": "Affichage des produits",
+        "priceOnRequest": "Demandé au vendeur",
+        "showAllergens": "Voir les allergènes",
+        "hideAllergens": "Masquer les allergènes",
+        "allergensOnRequest": "Pour connaître les allergènes de ce produit, demandez au vendeur.",
+        "productsCount": "produits au catalogue",
+        "categories": {
+          "breadViennoiseries": "Pains & viennoiseries",
+          "sandwiches": "Sandwichs & pizzas",
+          "snacks": "Snacks",
+          "drinks": "Boissons",
+          "desserts": "Desserts"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Pains & baguettes",
