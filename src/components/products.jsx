@@ -9,7 +9,7 @@ function Products() {
 
   return (
     <section
-      className="products"
+      className="products products--dark"
       id="products"
       aria-labelledby="products-title"
       dir={language === "ar" ? "rtl" : "ltr"}
@@ -27,13 +27,13 @@ function Products() {
       </header>
 
       <div className="products__grid" id="catalogue-preview">
-        {catalogueCategories.map(({ key, title, image }, index) => (
+        {catalogueCategories.map(({ key, image }, index) => (
           <article className="product-card" key={key}>
             <div className="product-card__image-wrap">
               <img
                 className="product-card__image"
                 src={image}
-                alt={title}
+                alt={translate(`products.catalogue.categories.${key}`)}
                 loading="lazy"
               />
               <span className="product-card__number" aria-hidden="true">
@@ -42,10 +42,10 @@ function Products() {
             </div>
             <div className="product-card__content">
               <h3 className="product-card__title">
-                {title}
+                {translate(`products.catalogue.categories.${key}`)}
               </h3>
               <p className="product-card__description">
-                {products.filter((product) => product.category === key).length} produits au catalogue.
+                {products.filter((product) => product.category === key).length} {translate("products.catalogue.productsCount")}.
               </p>
               <a
                 className="product-card__more"

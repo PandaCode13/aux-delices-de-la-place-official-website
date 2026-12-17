@@ -69,6 +69,23 @@
       "catalogueLink": "Перейти до каталогу",
       "allCategories": "Усі категорії",
       "cataloguePageTitle": "Каталог пекарні",
+      "catalogue": {
+        "categoriesHeading": "Категорії",
+        "filterLabel": "Фільтрувати за категорією",
+        "displayTitle": "Товари",
+        "priceOnRequest": "Уточніть ціну у продавця",
+        "showAllergens": "Показати алергени",
+        "hideAllergens": "Сховати алергени",
+        "allergensOnRequest": "Запитайте продавця про алергени в цьому товарі.",
+        "productsCount": "товарів у каталозі",
+        "categories": {
+          "breadViennoiseries": "Хліб і випічка",
+          "sandwiches": "Сендвічі та піца",
+          "snacks": "Закуски",
+          "drinks": "Напої",
+          "desserts": "Десерти"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Хліб і багети",

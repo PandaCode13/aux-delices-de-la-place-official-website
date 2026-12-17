@@ -1,5 +1,6 @@
 import "../style/hero-section.css";
 import { useLanguage } from "../useLanguage.js";
+import heroImage from "../photos/Hero-section.jpg";
 
 function HeroPage() {
   const { language, translate } = useLanguage();
@@ -11,6 +12,14 @@ function HeroPage() {
       aria-labelledby="hero-title"
       dir={language === "ar" ? "rtl" : "ltr"}
     >
+      <img
+        className="hero-section__image"
+        src={heroImage}
+        alt=""
+        fetchPriority="high"
+        loading="eager"
+        decoding="async"
+      />
       <div className="hero-section__content">
         <p className="hero-section__eyebrow" data-i18n="heroPage.eyebrow">
           {translate("heroPage.eyebrow")}

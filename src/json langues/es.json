@@ -69,6 +69,23 @@
       "catalogueLink": "Ir al catálogo",
       "allCategories": "Todas las categorías",
       "cataloguePageTitle": "Catálogo de la panadería",
+      "catalogue": {
+        "categoriesHeading": "Categorías",
+        "filterLabel": "Filtrar por categoría",
+        "displayTitle": "Productos",
+        "priceOnRequest": "Consultar al vendedor",
+        "showAllergens": "Ver alérgenos",
+        "hideAllergens": "Ocultar alérgenos",
+        "allergensOnRequest": "Pregunte al vendedor por los alérgenos de este producto.",
+        "productsCount": "productos en el catálogo",
+        "categories": {
+          "breadViennoiseries": "Panes y bollería",
+          "sandwiches": "Sándwiches y pizzas",
+          "snacks": "Aperitivos",
+          "drinks": "Bebidas",
+          "desserts": "Postres"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Panes y baguettes",

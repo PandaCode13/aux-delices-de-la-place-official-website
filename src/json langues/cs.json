@@ -69,6 +69,23 @@
       "catalogueLink": "Přejít do katalogu",
       "allCategories": "Všechny kategorie",
       "cataloguePageTitle": "Katalog pekárny",
+      "catalogue": {
+        "categoriesHeading": "Kategorie",
+        "filterLabel": "Filtrovat podle kategorie",
+        "displayTitle": "Zobrazení produktů",
+        "priceOnRequest": "Na cenu se zeptejte prodejce",
+        "showAllergens": "Zobrazit alergeny",
+        "hideAllergens": "Skrýt alergeny",
+        "allergensOnRequest": "Informace o alergenech tohoto produktu získáte od prodejce.",
+        "productsCount": "produktů v katalogu",
+        "categories": {
+          "breadViennoiseries": "Chléb a pečivo",
+          "sandwiches": "Sendviče a pizza",
+          "snacks": "Občerstvení",
+          "drinks": "Nápoje",
+          "desserts": "Dezerty"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Chléb a bagety",

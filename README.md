@@ -2,7 +2,7 @@
 
 Site vitrine responsive de la boulangerie-pâtisserie Aux Délices De La Place, située à Aulnay-sous-Bois. Il présente l’établissement, ses produits, ses services, ses horaires et ses coordonnées.
 
-**Site déployé :** [test-portfolio-uzmj.onrender.com](https://test-portfolio-uzmj.onrender.com/)
+**Site déployé (coté test) :** [test-portfolio-uzmj.onrender.com](https://test-portfolio-uzmj.onrender.com/)
 
 ## Fonctionnalités
 

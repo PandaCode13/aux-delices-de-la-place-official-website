@@ -69,6 +69,23 @@
       "catalogueLink": "Перейти в каталог",
       "allCategories": "Все категории",
       "cataloguePageTitle": "Каталог пекарни",
+      "catalogue": {
+        "categoriesHeading": "Категории",
+        "filterLabel": "Фильтр по категории",
+        "displayTitle": "Товары",
+        "priceOnRequest": "Уточните цену у продавца",
+        "showAllergens": "Показать аллергены",
+        "hideAllergens": "Скрыть аллергены",
+        "allergensOnRequest": "Уточните у продавца, какие аллергены содержатся в этом товаре.",
+        "productsCount": "товаров в каталоге",
+        "categories": {
+          "breadViennoiseries": "Хлеб и выпечка",
+          "sandwiches": "Сэндвичи и пицца",
+          "snacks": "Закуски",
+          "drinks": "Напитки",
+          "desserts": "Десерты"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Хлеб и багеты",

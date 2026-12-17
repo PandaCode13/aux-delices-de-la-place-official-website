@@ -7,6 +7,13 @@
   color: var(--creme);
 }
 
+.testimonials--cream {
+  background:
+    radial-gradient(ellipse at 50% 0, rgb(164 119 79 / 10%), transparent 26rem),
+    var(--creme);
+  color: var(--noir);
+}
+
 .testimonials::before {
   position: absolute;
   top: 0;
@@ -16,6 +23,28 @@
   background: var(--chene);
   content: "";
   transform: translateX(-50%);
+}
+
+.testimonials--cream .testimonials__eyebrow,
+.testimonials--cream .testimonials__title,
+.testimonials--cream .testimonials__intro,
+.testimonials--cream .testimonial-card__review {
+  color: var(--noir);
+}
+
+.testimonials--cream .testimonial-card {
+  border-color: rgb(21 21 21 / 16%);
+  background: rgb(255 255 255 / 55%);
+  box-shadow: 0 8px 24px rgb(21 21 21 / 6%);
+}
+
+.testimonials--cream .testimonial-card__name {
+  border-color: rgb(21 21 21 / 16%);
+  color: var(--sapin);
+}
+
+.testimonials--cream .testimonials__google-summary a:hover {
+  color: var(--noir);
 }
 
 .testimonials__header {
