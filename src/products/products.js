@@ -2,10 +2,12 @@ import breadImage from "../photos/Hero-section.jpg";
 import viennoiseriesImage from "../photos/Viennoiseries.jpg";
 import pastriesImage from "../photos/Patisseries.jpg";
 import treatsImage from "../photos/Gourmandises.jpg";
+import { productImageUrls } from "./productImages.js";
 
 export const catalogueCategories = [
   { key: "breadViennoiseries", image: breadImage },
   { key: "sandwiches", image: viennoiseriesImage },
+  { key: "formulas", image: viennoiseriesImage },
   { key: "snacks", image: treatsImage },
   { key: "drinks", image: pastriesImage },
   { key: "desserts", image: pastriesImage },
@@ -49,9 +51,15 @@ const productRows = [
   ["sandwiches", "Bagnat poulet"],
   ["sandwiches", "Bagnat thon"],
   ["sandwiches", "Bagnat jambon"],
+  ["sandwiches", "Quiche au fromage"],
+  ["sandwiches", "Quiche aux lardons"],
+  ["sandwiches", "Quiche au saumon"],
+
 
   ["snacks", "Sachet de bonbons", "1,00 €"],
   ["snacks", "Malabar rouge / bleu / vert (à l’unité)", "0,35 €"],
+  ["snacks", "Kinder chocolat", "2,50 €"],
+  ["snacks", "Kinder chocolat blanc", "2,50 €"],
 
   ["drinks", "Canette poire-pomme 33 cl", "1,80 €"],
   ["drinks", "Canette Fanta orange 33 cl", "1,80 €"],
@@ -107,11 +115,20 @@ const productRows = [
   ["desserts", "Flan entier — 12 personnes", "12,50 €"],
   ["desserts", "Macaron fraise"],
   ["desserts", "Paris-Brest", "3,80 €"],
+
+  ["formulas", "Formule Panini", "9,90 €", "panini"],
+  ["formulas", "Formule Panini classique", "9,90 €", "paniniClassic"],
+  ["formulas", "Formule Panini salé", "8,80 €", "paniniSalty"],
+  ["formulas", "Formule classique", "7,80 €", "classic"],
+  ["formulas", "Formule traditionnelle", "8,90 €", "traditional"],
+
 ];
 
-export const products = productRows.map(([category, name, price], index) => ({
+export const products = productRows.map(([category, name, price, detailsKey], index) => ({
   id: `product-${index + 1}`,
   category,
   name,
   price: price ?? null,
+  detailsKey: detailsKey ?? null,
+  imageUrl: productImageUrls[`product-${index + 1}`] ?? null,
 }));
