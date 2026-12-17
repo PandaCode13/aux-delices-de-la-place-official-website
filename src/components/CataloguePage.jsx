@@ -17,17 +17,10 @@ function CataloguePage() {
       <Header isCataloguePage />
       <main>
         <section
-          className="products"
+          className="products products--catalogue-page"
           aria-labelledby="catalogue-page-title"
           dir={language === "ar" ? "rtl" : "ltr"}
         >
-          <header className="products__header">
-            <p className="products__eyebrow">{translate("products.eyebrow")}</p>
-            <h1 className="products__title" id="catalogue-page-title">
-              {translate("products.cataloguePageTitle")}
-            </h1>
-            <p className="products__intro">{translate("products.intro")}</p>
-          </header>
           <Catalogue showPrompt={false} />
         </section>
       </main>

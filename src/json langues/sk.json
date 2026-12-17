@@ -69,6 +69,23 @@
       "catalogueLink": "Prejsť do katalógu",
       "allCategories": "Všetky kategórie",
       "cataloguePageTitle": "Katalóg pekárne",
+      "catalogue": {
+        "categoriesHeading": "Kategórie",
+        "filterLabel": "Filtrovať podľa kategórie",
+        "displayTitle": "Produkty",
+        "priceOnRequest": "Cenu si overte u predajcu",
+        "showAllergens": "Zobraziť alergény",
+        "hideAllergens": "Skryť alergény",
+        "allergensOnRequest": "Informácie o alergénoch tohto produktu vám poskytne predajca.",
+        "productsCount": "produktov v katalógu",
+        "categories": {
+          "breadViennoiseries": "Chlieb a pečivo",
+          "sandwiches": "Sendviče a pizza",
+          "snacks": "Občerstvenie",
+          "drinks": "Nápoje",
+          "desserts": "Dezerty"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Chlieb a bagety",

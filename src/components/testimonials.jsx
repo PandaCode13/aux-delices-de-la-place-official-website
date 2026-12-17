@@ -32,7 +32,7 @@ function Testimonials() {
 
   return (
     <section
-      className="testimonials"
+      className="testimonials testimonials--cream"
       id="avis"
       aria-labelledby="testimonials-title"
       dir={language === "ar" ? "rtl" : "ltr"}

@@ -69,6 +69,23 @@
       "catalogueLink": "Ugrás a katalógushoz",
       "allCategories": "Minden kategória",
       "cataloguePageTitle": "A pékség katalógusa",
+      "catalogue": {
+        "categoriesHeading": "Kategóriák",
+        "filterLabel": "Szűrés kategória szerint",
+        "displayTitle": "Termékek",
+        "priceOnRequest": "Az árért kérdezze az eladót",
+        "showAllergens": "Allergének megtekintése",
+        "hideAllergens": "Allergének elrejtése",
+        "allergensOnRequest": "A termék allergénjeiről kérdezze az eladót.",
+        "productsCount": "termék a katalógusban",
+        "categories": {
+          "breadViennoiseries": "Kenyerek és péksütemények",
+          "sandwiches": "Szendvicsek és pizzák",
+          "snacks": "Nassolnivalók",
+          "drinks": "Italok",
+          "desserts": "Desszertek"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Kenyerek és baguette-ek",

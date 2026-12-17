@@ -7,6 +7,22 @@
   scroll-margin-top: var(--space-4);
 }
 
+.contact--cream {
+  background:
+    radial-gradient(ellipse at 50% 0, rgb(164 119 79 / 10%), transparent 34rem),
+    var(--creme);
+  color: var(--noir);
+}
+
+.contact--cream .contact__title {
+  color: var(--noir);
+}
+
+.contact--cream .contact__form {
+  border-color: rgb(21 21 21 / 12%);
+  background: var(--noir);
+}
+
 .contact__title {
   margin: 0 auto var(--space-6);
   color: var(--creme);

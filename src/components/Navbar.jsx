@@ -13,8 +13,6 @@ function Nav({ isOpen, isCataloguePage = false, onNavigate }) {
   );
   const homeAnchor = (anchor) =>
     isCataloguePage ? `/?lang=${language}#${anchor}` : `#${anchor}`;
-  const catalogueUrl =
-    language === "fr" ? "/catalogue/" : `/catalogue/?lang=${language}`;
 
   useEffect(() => {
     if (!languageMenuOpen) {

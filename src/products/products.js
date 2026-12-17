@@ -4,11 +4,11 @@ import pastriesImage from "../photos/Patisseries.jpg";
 import treatsImage from "../photos/Gourmandises.jpg";
 
 export const catalogueCategories = [
-  { key: "breadViennoiseries", title: "Pains & Viennoiseries", image: breadImage },
-  { key: "sandwiches", title: "Sandwich & Pizzas", image: viennoiseriesImage },
-  { key: "snacks", title: "Snacks", image: treatsImage },
-  { key: "drinks", title: "Boissons", image: pastriesImage },
-  { key: "desserts", title: "Dessert", image: pastriesImage },
+  { key: "breadViennoiseries", image: breadImage },
+  { key: "sandwiches", image: viennoiseriesImage },
+  { key: "snacks", image: treatsImage },
+  { key: "drinks", image: pastriesImage },
+  { key: "desserts", image: pastriesImage },
 ];
 
 const productRows = [

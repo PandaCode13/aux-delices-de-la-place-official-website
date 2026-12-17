@@ -69,6 +69,23 @@
       "catalogueLink": "Naar de catalogus",
       "allCategories": "Alle categorieën",
       "cataloguePageTitle": "Catalogus van de bakkerij",
+      "catalogue": {
+        "categoriesHeading": "Categorieën",
+        "filterLabel": "Filteren op categorie",
+        "displayTitle": "Producten",
+        "priceOnRequest": "Vraag de verkoper naar de prijs",
+        "showAllergens": "Allergenen bekijken",
+        "hideAllergens": "Allergenen verbergen",
+        "allergensOnRequest": "Vraag de verkoper naar de allergenen in dit product.",
+        "productsCount": "producten in de catalogus",
+        "categories": {
+          "breadViennoiseries": "Brood en Frans gebak",
+          "sandwiches": "Broodjes en pizza’s",
+          "snacks": "Snacks",
+          "drinks": "Dranken",
+          "desserts": "Desserts"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Brood en baguettes",

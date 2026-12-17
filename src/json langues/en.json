@@ -69,6 +69,23 @@
       "catalogueLink": "Browse the catalogue",
       "allCategories": "All categories",
       "cataloguePageTitle": "Bakery catalogue",
+      "catalogue": {
+        "categoriesHeading": "Categories",
+        "filterLabel": "Filter by category",
+        "displayTitle": "Products",
+        "priceOnRequest": "Ask the seller",
+        "showAllergens": "View allergens",
+        "hideAllergens": "Hide allergens",
+        "allergensOnRequest": "Please ask the seller about this product’s allergens.",
+        "productsCount": "products in the catalogue",
+        "categories": {
+          "breadViennoiseries": "Bread & pastries",
+          "sandwiches": "Sandwiches & pizzas",
+          "snacks": "Snacks",
+          "drinks": "Drinks",
+          "desserts": "Desserts"
+        }
+      },
       "categories": {
         "bread": {
           "title": "Breads & baguettes",

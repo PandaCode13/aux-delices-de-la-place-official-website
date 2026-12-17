@@ -69,6 +69,23 @@
       "catalogueLink": "تصفحوا الكتالوج",
       "allCategories": "كل الفئات",
       "cataloguePageTitle": "كتالوج المخبزة",
+      "catalogue": {
+        "categoriesHeading": "الفئات",
+        "filterLabel": "تصفية حسب الفئة",
+        "displayTitle": "عرض المنتجات",
+        "priceOnRequest": "يرجى سؤال البائع",
+        "showAllergens": "عرض مسببات الحساسية",
+        "hideAllergens": "إخفاء مسببات الحساسية",
+        "allergensOnRequest": "يرجى سؤال البائع عن مسببات الحساسية لهذا المنتج.",
+        "productsCount": "منتجات في الكتالوج",
+        "categories": {
+          "breadViennoiseries": "الخبز والمعجنات الفرنسية",
+          "sandwiches": "السندويشات والبيتزا",
+          "snacks": "وجبات خفيفة",
+          "drinks": "المشروبات",
+          "desserts": "الحلويات"
+        }
+      },
       "categories": {
         "bread": {
           "title": "الخبز والخبز الفرنسي",

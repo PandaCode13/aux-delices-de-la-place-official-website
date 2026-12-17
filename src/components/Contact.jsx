@@ -49,7 +49,7 @@ ${message}`;
 
   return (
     <section
-      className="contact"
+      className="contact contact--cream"
       id="contact"
       aria-labelledby="contact-title"
       dir={language === "ar" ? "rtl" : "ltr"}
