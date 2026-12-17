@@ -1,0 +1,63 @@
+// Photos d'illustration hébergées par Pexels. Les URL restent distantes pour
+// éviter de copier les fichiers dans le dépôt ; les pages source sont indiquées.
+const photos = {
+  croissants: "https://images.pexels.com/photos/14565940/pexels-photo-14565940.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  painAuChocolat: "https://images.pexels.com/photos/30667032/pexels-photo-30667032/free-photo-of-close-up-of-freshly-baked-pain-au-chocolat.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  baguettes: "https://images.pexels.com/photos/38876907/pexels-photo-38876907/free-photo-of-authentic-french-baguettes-in-bakery.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  brioche: "https://images.pexels.com/photos/33541425/pexels-photo-33541425/free-photo-of-freshly-baked-brioche-bread-with-ingredients.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  viennoiseries: "https://images.pexels.com/photos/37020184/pexels-photo-37020184/free-photo-of-assorted-fresh-croissants-and-pastries.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  hamSandwich: "https://images.pexels.com/photos/25048970/pexels-photo-25048970/free-photo-of-close-up-of-a-sandwich.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  baguetteSandwich: "https://images.pexels.com/photos/11390376/pexels-photo-11390376.jpeg?cs=srgb&dl=pexels-theshuttervision-11390376.jpg&fm=jpg",
+  panini: "https://images.pexels.com/photos/1885578/pexels-photo-1885578.jpeg?cs=srgb&dl=pexels-fotios-photos-1885578.jpg&fm=jpg",
+  candy: "https://images.pexels.com/photos/8480925/pexels-photo-8480925.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  drinks: "https://images.pexels.com/photos/18344221/pexels-photo-18344221/free-photo-of-bottles-of-soda-and-cup-on-table.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  coffee: "https://images.pexels.com/photos/19496373/pexels-photo-19496373.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  hotChocolate: "https://images.pexels.com/photos/16698187/pexels-photo-16698187/free-photo-of-cups-of-coffee-and-hot-chocolate-with-foam.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  chocolateCake: "https://images.pexels.com/photos/4841830/pexels-photo-4841830.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  fruitTart: "https://images.pexels.com/photos/7474096/pexels-photo-7474096.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  eclair: "https://images.pexels.com/photos/36673060/pexels-photo-36673060/free-photo-of-elegant-vanilla-eclair-pastry-on-minimalist-background.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  strawberryCake: "https://images.pexels.com/photos/37262556/pexels-photo-37262556/free-photo-of-delicious-strawberry-cake-with-fresh-berries.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  milleFeuille: "https://images.pexels.com/photos/38935570/pexels-photo-38935570/free-photo-of-delicious-strawberry-mille-feuille-dessert.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  donutCookie: "https://images.pexels.com/photos/9501604/pexels-photo-9501604.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  macarons: "https://images.pexels.com/photos/8253100/pexels-photo-8253100.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  muffins: "https://images.pexels.com/photos/4051547/pexels-photo-4051547.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  parisBrest: "https://images.pexels.com/photos/16402083/pexels-photo-16402083/free-photo-of-paris-brest-with-cream.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  cheeseQuiche: "https://images.pexels.com/photos/34318143/pexels-photo-34318143/free-photo-of-delicious-cheese-quiche-with-fresh-tomatoes-and-parsley.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  lardonQuiche: "https://images.pexels.com/photos/29459999/pexels-photo-29459999/free-photo-of-cozy-french-bakery-display-at-christmas-market.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  salmonQuiche: "https://images.pexels.com/photos/6072220/pexels-photo-6072220.jpeg?auto=compress&dpr=1&h=750&w=1260",
+  pastryDisplay: "https://images.pexels.com/photos/30208654/pexels-photo-30208654/free-photo-of-delicious-assorted-pastries-in-bakery-display.jpeg?auto=compress&dpr=1&h=750&w=1260",
+};
+
+const productIdsByPhoto = {
+  croissants: [1, 7],
+  painAuChocolat: [2],
+  baguettes: [3, 4, 13, 18, 19, 20, 21, 22],
+  viennoiseries: [5, 6, 8, 9, 10, 11, 12],
+  brioche: [14, 15, 16, 17],
+  hamSandwich: [23, 24],
+  baguetteSandwich: [25, 26, 27, 28, 29, 30, 34, 35, 36, 98],
+  panini: [31, 32, 33, 95, 96],
+  candy: [37, 38],
+  drinks: [39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58],
+  coffee: [59, 60, 61, 62, 63],
+  hotChocolate: [64, 65],
+  chocolateCake: [66, 67, 69, 70, 71],
+  fruitTart: [68, 75, 76, 77, 87, 88, 89],
+  eclair: [72, 73, 74],
+  strawberryCake: [78],
+  milleFeuille: [79],
+  muffins: [80, 81],
+  donutCookie: [82, 83, 84, 85, 86],
+  macarons: [90],
+  parisBrest: [91],
+  cheeseQuiche: [92, 97],
+  lardonQuiche: [93],
+  salmonQuiche: [94],
+  pastryDisplay: [99],
+};
+
+export const productImageUrls = Object.fromEntries(
+  Object.entries(productIdsByPhoto).flatMap(([photoKey, productNumbers]) =>
+    productNumbers.map((number) => [`product-${number}`, photos[photoKey]]),
+  ),
+);

@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "../useLanguage.js";
 import { catalogueCategories, products } from "../products/products.js";
-import { localizeProductName } from "../products/productTranslations.js";
+import {
+  localizeProductDetails,
+  localizeProductName,
+} from "../products/productTranslations.js";
 
 function Catalogue({ showPrompt = true }) {
   const { language, translate } = useLanguage();
@@ -115,7 +118,12 @@ function Catalogue({ showPrompt = true }) {
 
               <div className="products__grid catalogue-layout__products">
                 {categoryProducts.map((product) => (
-                  <ProductCard key={product.id} product={product} image={image} />
+                  <ProductCard
+                    key={product.id}
+                    product={product}
+                    image={product.imageUrl ?? image}
+                    fallbackImage={image}
+                  />
                 ))}
               </div>
             </section>
@@ -136,10 +144,11 @@ function Catalogue({ showPrompt = true }) {
   );
 }
 
-function ProductCard({ product, image }) {
+function ProductCard({ product, image, fallbackImage }) {
   const { language, translate } = useLanguage();
   const [showAllergens, setShowAllergens] = useState(false);
   const productName = localizeProductName(product.name, language);
+  const productDetails = localizeProductDetails(product.detailsKey, language);
 
   return (
     <article className="product-card catalogue-product-card">
@@ -147,8 +156,13 @@ function ProductCard({ product, image }) {
         <img
           className="product-card__image"
           src={image}
-          alt={translate(`products.catalogue.categories.${product.category}`)}
+          alt=""
           loading="lazy"
+          onError={(event) => {
+            if (image === fallbackImage) return;
+            event.currentTarget.onerror = null;
+            event.currentTarget.src = fallbackImage;
+          }}
         />
       </div>
 
@@ -161,6 +175,16 @@ function ProductCard({ product, image }) {
             </span>
           )}
         </p>
+
+        {productDetails && (
+          <div className="product-card__details">
+            {productDetails.map((detail) => (
+              <p className="product-card__detail" key={detail}>
+                {detail}
+              </p>
+            ))}
+          </div>
+        )}
 
         <button
           className="product-card__allergens"
