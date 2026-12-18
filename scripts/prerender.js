@@ -43,7 +43,7 @@ try {
 
     let pageHtml = html.replace(rootElement, `<div id="root">${renderedApp}</div>`);
     if (isCataloguePage) {
-      const canonicalUrl = "https://test-portfolio-uzmj.onrender.com/catalogue/";
+      const canonicalUrl = "https://auxdelicesdelaplace.onrender.com/catalogue/";
       const title = "Catalogue de la boulangerie — Aux Délices De La Place";
       pageHtml = pageHtml
         .replace(
