@@ -57,3 +57,85 @@ button:focus-visible {
   background: var(--sapin);
   color: var(--creme);
 }
+
+/* Les sections claires deviennent sombres en mode sombre. */
+html[data-theme="dark"] body,
+html[data-theme="dark"] .histoire,
+html[data-theme="dark"] .payment-options,
+html[data-theme="dark"] .products:not(.products--dark),
+html[data-theme="dark"] .testimonials--cream,
+html[data-theme="dark"] .contact--cream,
+html[data-theme="dark"] .catalogue-page {
+  background-color: #202020;
+  color: #f5f1e7;
+}
+
+html[data-theme="dark"] .histoire,
+html[data-theme="dark"] .payment-options,
+html[data-theme="dark"] .testimonials--cream,
+html[data-theme="dark"] .contact--cream {
+  background-image: none;
+}
+
+html[data-theme="dark"] .histoire h2,
+html[data-theme="dark"] .histoire__text p,
+html[data-theme="dark"] .payment-options__title,
+html[data-theme="dark"] .payment-options__available,
+html[data-theme="dark"] .products:not(.products--dark) .products__title,
+html[data-theme="dark"] .products:not(.products--dark) .products__intro,
+html[data-theme="dark"] .testimonials--cream .testimonials__title,
+html[data-theme="dark"] .testimonials--cream .testimonials__intro,
+html[data-theme="dark"] .testimonials--cream .testimonial-card__review,
+html[data-theme="dark"] .contact--cream .contact__title,
+html[data-theme="dark"] .catalogue-page .catalogue-display-title,
+html[data-theme="dark"] .catalogue-page .catalogue-header__eyebrow,
+html[data-theme="dark"] .catalogue-page .catalogue-navigation__heading,
+html[data-theme="dark"] .catalogue-page .product-card__title,
+html[data-theme="dark"] .catalogue-page .product-card__price,
+html[data-theme="dark"] .catalogue-page .product-card__details,
+html[data-theme="dark"] .catalogue-page .product-card__detail,
+html[data-theme="dark"] .catalogue-page .product-card__allergens,
+html[data-theme="dark"] .catalogue-page .product-card__allergen-note,
+html[data-theme="dark"] .catalogue-page .product-card__description,
+html[data-theme="dark"] .catalogue-page .products__catalogue-filter,
+html[data-theme="dark"] .histoire__figure figcaption {
+  color: #f5f1e7;
+}
+
+html[data-theme="dark"] .catalogue-navigation,
+html[data-theme="dark"] .testimonials--cream .testimonial-card,
+html[data-theme="dark"] .contact--cream .contact__form {
+  border-color: #666;
+  background: #292929;
+}
+
+html[data-theme="dark"] .catalogue-page .catalogue-navigation,
+html[data-theme="dark"] .catalogue-page .products__catalogue-filter,
+html[data-theme="dark"] .testimonials--cream .testimonial-card__name {
+  border-color: #777;
+  color: #fff;
+}
+
+html[data-theme="dark"] .catalogue-page .product-card,
+html[data-theme="dark"] .products:not(.products--dark) .product-card {
+  border-color: #777;
+  background: #303030;
+}
+
+html[data-theme="dark"] .catalogue-page .product-card__title,
+html[data-theme="dark"] .catalogue-page .product-card__description,
+html[data-theme="dark"] .products:not(.products--dark) .product-card__title,
+html[data-theme="dark"] .products:not(.products--dark) .product-card__description {
+  color: #fff;
+}
+
+/* Le mode monochrome enlève la couleur et renforce la séparation des tons. */
+html[data-theme="contrast"] #root {
+  filter: grayscale(1) contrast(1.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

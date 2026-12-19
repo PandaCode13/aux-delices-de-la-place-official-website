@@ -3,6 +3,56 @@ import "../style/navbar.css";
 import { languageOptions } from "../languageResources.js";
 import { useLanguage } from "../useLanguage.js";
 
+const appearanceOptions = [
+  { value: "light", label: "Clair" },
+  { value: "dark", label: "Sombre" },
+  { value: "contrast", label: "Noir et blanc" },
+];
+
+function AppearancePicker() {
+  const [appearance, setAppearance] = useState("light");
+
+  useEffect(() => {
+    const savedAppearance = window.localStorage.getItem("site-appearance");
+    if (appearanceOptions.some(({ value }) => value === savedAppearance)) {
+      setAppearance(savedAppearance);
+    }
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = appearance;
+    window.localStorage.setItem("site-appearance", appearance);
+  }, [appearance]);
+
+  return (
+    <fieldset className="navigation__appearance">
+      <legend>Apparence</legend>
+      <select
+        className="navigation__appearance-select"
+        aria-label="Apparence"
+        value={appearance}
+        onChange={(event) => setAppearance(event.target.value)}
+      >
+        {appearanceOptions.map(({ value, label }) => (
+          <option key={value} value={value}>{label}</option>
+        ))}
+      </select>
+      <div className="navigation__appearance-options">
+        {appearanceOptions.map(({ value, label }) => (
+          <button
+            key={value}
+            type="button"
+            aria-pressed={appearance === value}
+            onClick={() => setAppearance(value)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
 function Nav({ isOpen, isCataloguePage = false, onNavigate }) {
   const { language, changeLanguage, translate } = useLanguage();
   const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
@@ -93,6 +143,7 @@ function Nav({ isOpen, isCataloguePage = false, onNavigate }) {
           </a>
         </>
       )}
+      <AppearancePicker />
       <div className="navigation__language">
         <span
           className="navigation__language-label"
