@@ -17,7 +17,23 @@ function Catalogue({ showPrompt = true }) {
   );
 
   useEffect(() => {
-    const category = pendingScrollTarget.current;
+    const hashPrefix = "#catalogue-";
+    if (!window.location.hash.startsWith(hashPrefix)) return;
+
+    const categoryFromHash = window.location.hash.slice(hashPrefix.length);
+    if (!catalogueCategories.some(({ key }) => key === categoryFromHash)) return;
+
+    const frame = window.requestAnimationFrame(() => {
+      pendingScrollTarget.current = categoryFromHash;
+      setActiveCategory(categoryFromHash);
+    });
+
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
+
+  useEffect(() => {
+    const category = pendingScrollTarget.current
+      ?? (activeCategory === "all" ? null : activeCategory);
     if (!category) return;
 
     pendingScrollTarget.current = null;

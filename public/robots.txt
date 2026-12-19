@@ -10,4 +10,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://test-portfolio-uzmj.onrender.com/sitemap.xml
+Sitemap: https://auxdelicesdelaplace.onrender.com/sitemap.xml
