@@ -54,7 +54,7 @@ function Footer({ isCataloguePage = false }) {
               3 place Jean Claude Abrioux<br />
               93600 Aulnay-sous-Bois
             </a>
-            <a href="tel:+33983475537">09 83 47 55 37</a>
+            <a href="tel:+33751587790">07 51 58 77 90</a>
             <a href="mailto:douioubourges@gmail.com">douioubourges@gmail.com</a>
           </address>
         </section>
@@ -131,7 +131,7 @@ function Footer({ isCataloguePage = false }) {
           </div>
           <div>
             <dt>{translate("footer.legal.phone")}</dt>
-            <dd><a href="tel:+33983475537">09 83 47 55 37</a></dd>
+            <dd><a href="tel:+33751587790">07 51 58 77 90</a></dd>
           </div>
           <div>
             <dt>{translate("footer.legal.email")}</dt>
