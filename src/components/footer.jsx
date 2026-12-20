@@ -130,6 +130,14 @@ function Footer({ isCataloguePage = false }) {
             <dd>Aux Délices De La Place</dd>
           </div>
           <div>
+            <dt>{translate("footer.legal.owner")}</dt>
+            <dd>Rachid &amp; Doriane</dd>
+          </div>
+          <div>
+            <dt>{translate("footer.legal.businessType")}</dt>
+            <dd>Boulangerie</dd>
+          </div>
+          <div>
             <dt>{translate("footer.legal.phone")}</dt>
             <dd><a href="tel:+33751587790">07 51 58 77 90</a></dd>
           </div>
@@ -138,24 +146,20 @@ function Footer({ isCataloguePage = false }) {
             <dd><a href="mailto:douioubourges@gmail.com">douioubourges@gmail.com</a></dd>
           </div>
           <div>
-            <dt>{translate("footer.legal.taxNumber")}</dt>
-            <dd>Fr45838606721</dd>
-          </div>
-          <div>
             <dt>{translate("footer.legal.registrationAuthority")}</dt>
-            <dd>Bobigny</dd>
+            <dd>Bobigny, Seine-Saint-Denis</dd>
           </div>
           <div>
-            <dt>{translate("footer.legal.manager")}</dt>
-            <dd>Douiou</dd>
+            <dt>{translate("footer.legal.registrationNumber")}</dt>
+            <dd>838 606 720</dd>
           </div>
           <div>
             <dt>{translate("footer.legal.address")}</dt>
-            <dd>3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois</dd>
+            <dd>3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, France</dd>
           </div>
           <div>
-            <dt>{translate("footer.legal.shareCapital")}</dt>
-            <dd>5 000</dd>
+            <dt>{translate("footer.legal.host")}</dt>
+            <dd>Render Services, Inc. — <a href="https://render.com" target="_blank" rel="noreferrer">render.com</a></dd>
           </div>
         </dl>
         <form method="dialog" className="legal-dialog__actions">
