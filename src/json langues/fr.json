@@ -73,7 +73,7 @@
         "categoriesHeading": "Catégories",
         "filterLabel": "Filtrer par catégorie",
         "displayTitle": "Affichage des produits",
-        "priceOnRequest": "Demandé au vendeur",
+        "priceOnRequest": "Prix à confirmer en boutique",
         "showAllergens": "Voir les allergènes",
         "hideAllergens": "Masquer les allergènes",
         "allergensOnRequest": "Pour connaître les allergènes de ce produit, demandez au vendeur.",
@@ -207,14 +207,15 @@
       "privacyLink": "Protection des données",
       "backToTop": "Retour en haut",
       "legal": {
-        "nameForm": "Nom et forme juridique de l’entreprise",
+        "nameForm": "Nom commercial",
+        "owner": "Propriétaires",
+        "businessType": "Activité",
         "phone": "Numéro de téléphone",
         "email": "Adresse e-mail",
-        "taxNumber": "Numéro fiscal local",
-        "registrationAuthority": "Autorité d’enregistrement",
-        "manager": "Responsable",
+        "registrationAuthority": "Autorité d’immatriculation",
+        "registrationNumber": "Numéro d’immatriculation (SIREN)",
         "address": "Adresse",
-        "shareCapital": "Capital social"
+        "host": "Hébergeur"
       },
       "close": "Fermer",
       "privacy": {
@@ -222,7 +223,7 @@
         "generalText": "Ce site est exploité par Aux Délices De La Place, située au 3 place Jean Claude Abrioux, 93600 Aulnay-sous-Bois, France. Pour toute question relative à la protection des données, vous pouvez nous contacter à",
         "verification": "Les informations et données présentées sur ce site peuvent être vérifiées directement auprès des propriétaires de l’établissement.",
         "dataHeading": "Données traitées",
-        "hostingData": "Lors de la consultation du site, l’hébergeur peut traiter des données techniques nécessaires à la sécurité et au fonctionnement du service, comme l’adresse IP, la date et l’heure de la requête, le navigateur, le système d’exploitation et les pages consultées. Le nom et les coordonnées de l’hébergeur devront être précisés dans cette déclaration.",
+        "hostingData": "Le site est hébergé par Render Services, Inc. (Render), 525 Brannan Street, Suite 300, San Francisco, CA 94107, États-Unis. Lors de la consultation, l’hébergeur peut traiter des données techniques nécessaires à la sécurité et au fonctionnement du service, comme l’adresse IP, la date et l’heure de la requête, le navigateur, le système d’exploitation et les pages consultées.",
         "formData": "Si vous utilisez le formulaire de contact, les informations que vous saisissez (nom, prénom, adresse e-mail, motif et message) sont placées dans l’adresse de composition Gmail afin de préparer votre demande. Google reçoit ces informations lorsque cette page s’ouvre, même si vous n’envoyez pas le message. Si vous l’envoyez, Google traite également le message dans le cadre de son service Gmail.",
         "googlePrivacy": "Consulter la politique de confidentialité de Google",
         "dataUse": "Les données communiquées sont utilisées pour répondre à votre demande et ne sont pas conservées plus longtemps que nécessaire, sous réserve des obligations légales applicables.",
