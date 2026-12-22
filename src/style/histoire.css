@@ -44,7 +44,7 @@
   display: block;
   width: 100%;
   aspect-ratio: 5 / 4;
-  border-radius: 4px;
+  border-radius: var(--radius-panel);
   object-fit: cover;
   box-shadow: 0 16px 40px rgb(21 21 21 / 16%);
 }

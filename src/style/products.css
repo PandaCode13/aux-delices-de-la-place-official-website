@@ -211,7 +211,7 @@
   min-height: 42px;
   padding: 0.6rem 1rem;
   border: 1px solid rgb(118 81 59 / 42%);
-  border-radius: 2px;
+  border-radius: var(--radius-pill);
   background: transparent;
   color: var(--sapin);
   cursor: pointer;
@@ -299,7 +299,7 @@
   flex-direction: column;
   overflow: hidden;
   border: 1px solid rgb(21 21 21 / 11%);
-  border-radius: 2px;
+  border-radius: var(--radius-card);
   background: rgb(255 255 255 / 38%);
   transition: border-color 180ms ease, background-color 180ms ease;
 }
@@ -397,7 +397,7 @@
   margin-top: auto;
   padding: 0.65rem 0.75rem;
   border: 1px solid rgb(118 81 59 / 55%);
-  border-radius: 2px;
+  border-radius: var(--radius-control);
   background: transparent;
   color: var(--sapin);
   cursor: pointer;
@@ -522,6 +522,7 @@
   gap: 0.75rem;
   padding: 0.7rem 1.1rem;
   border: 1px solid var(--noir);
+  border-radius: var(--radius-control);
   background: var(--noir);
   color: var(--creme);
   font-size: 0.85rem;
