@@ -73,6 +73,7 @@
 .infos-pratiques__panel {
   padding: clamp(var(--space-4), 4vw, var(--space-6));
   border: 1px solid rgb(245 241 231 / 14%);
+  border-radius: var(--radius-panel);
   background: rgb(245 241 231 / 3%);
 }
 
@@ -101,6 +102,7 @@
   gap: var(--space-1);
   padding: var(--space-3);
   border: 1px solid rgb(245 241 231 / 12%);
+  border-radius: var(--radius-card);
   color: var(--creme);
   font-size: 14px;
   line-height: 1.55;

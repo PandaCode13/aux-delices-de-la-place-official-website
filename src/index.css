@@ -11,6 +11,10 @@
   --noir: #151515;
   --sapin: #76513B;
   --chene: #A4774F;
+  --radius-control: 6px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+  --radius-pill: 999px;
   --space-1: 0.5rem;
   --space-2: 0.75rem;
   --space-3: 1rem;
